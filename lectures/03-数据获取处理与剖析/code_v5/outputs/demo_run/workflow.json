@@ -1,0 +1,82 @@
+{
+  "task": "读快照 → 数据卡 → 同式记录判别 → 决策日志",
+  "acceptance": [
+    "7 列齐全且数值有限",
+    "379 行全部保留、原始 ID 不丢",
+    "误名列不作稳定性/收敛使用",
+    "投影核对通过或明确 not_checked",
+    "决策日志 ≥3 条且可复核"
+  ],
+  "input": {
+    "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\mp_be_snapshot.csv",
+    "sha256": "4d99dbbfddb763ffe45e8c206b6d02848f28810ad1692049c6699fadd9fee68b",
+    "rows": 379
+  },
+  "code": {
+    "file": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\audit_snapshot.py",
+    "version": "1.2.0",
+    "sha256": "22d2094ac0cfe2a1e54db3ba9690800142bedfcd01226d271089297bfee6b857"
+  },
+  "environment": {
+    "python": "3.14.5",
+    "packages": "standard library only"
+  },
+  "invocation": {
+    "argv": [
+      "python",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\audit_snapshot.py",
+      "--input",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\mp_be_snapshot.csv",
+      "--output",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\outputs\\demo_run",
+      "--projection",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\nomad_eg_gap.csv"
+    ],
+    "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5",
+    "projection": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\nomad_eg_gap.csv"
+  },
+  "results": {
+    "status": "ok",
+    "unique_entry_id": 379,
+    "formulas": 14,
+    "projection_status": "ok",
+    "band_gap_bins": {
+      "note": "教学分箱，不是物相标签或官方标准",
+      "lt_1e_6": 36,
+      "le_1_5": 107,
+      "le_3_2": 146,
+      "gt_3_2": 90
+    }
+  },
+  "outputs": [
+    {
+      "name": "audit.json",
+      "bytes": 5307,
+      "sha256": "07c59265dd6c3212b46cad9ae85b9af03c13ce0aad15801bff8f96dc4b6ecbae"
+    },
+    {
+      "name": "data_with_ids.csv",
+      "bytes": 58404,
+      "sha256": "fa8924640d9d3347da7afa262870ee96cd407013ba4a86af8e9b77e81c50cfff"
+    },
+    {
+      "name": "formula_audit.csv",
+      "bytes": 1281,
+      "sha256": "fdb65a08c2f4e2cda80b388995ca321797fde4abe9887cba4f9e676156c0c4b9"
+    },
+    {
+      "name": "data_card.md",
+      "bytes": 1751,
+      "sha256": "1d3ec3150e1f4ac9ca2a2d7a6c8a2c79e57b541d85a737d3ef4abc7a276c7739"
+    },
+    {
+      "name": "clean_log.md",
+      "bytes": 800,
+      "sha256": "16778bf0869de30d57f1770362d5b42d29f0e2aa38589081656cc20f3218af04"
+    }
+  ],
+  "split": "本讲未执行数据划分；划分在第 8 讲",
+  "independent_check": "待学生填写：核对了哪个数字、用什么方法、结论是否一致",
+  "failures": [],
+  "modified_versions": []
+}

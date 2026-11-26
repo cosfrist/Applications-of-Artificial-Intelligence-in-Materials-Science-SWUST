@@ -1,0 +1,203 @@
+{
+  "contract": "lec3-audit-v1",
+  "tool_version": "1.2.0",
+  "generated_at": "2026-10-25T17:11:05+08:00",
+  "python": "3.14.5",
+  "input": {
+    "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\mp_be_snapshot.csv",
+    "sha256": "4d99dbbfddb763ffe45e8c206b6d02848f28810ad1692049c6699fadd9fee68b",
+    "bytes": 30672,
+    "rows": 379,
+    "columns": 7,
+    "header": [
+      "formula",
+      "band_gap",
+      "density",
+      "energy_above_hull",
+      "symmetry",
+      "spg_number",
+      "entry_id"
+    ]
+  },
+  "checks": {
+    "header_has_required": true,
+    "duplicate_conflicts": 0,
+    "empty_required_total": 0,
+    "status": "ok"
+  },
+  "keys": {
+    "empty_required": {
+      "formula": 0,
+      "entry_id": 0
+    },
+    "empty_rows_sample": [],
+    "rows": 379,
+    "unique_entry_id": 379,
+    "id_identical_duplicate_rows": 0,
+    "id_conflict_ids": [],
+    "full_row_duplicate_rows": 0,
+    "full_row_distinct": 379
+  },
+  "duplicates": {
+    "id_identical": 0,
+    "id_conflicts": [],
+    "full_row_duplicates": 0,
+    "projection_two_columns": {
+      "same_formula_and_gap_groups": 48,
+      "extra_rows_beyond_first": 79,
+      "note": "仅两列投影相同；entry_id 不同，不能判为重复导入，默认保留全部行"
+    }
+  },
+  "projection": {
+    "checked": true,
+    "projection_path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\nomad_eg_gap.csv",
+    "projection_sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3",
+    "columns": [
+      "formula",
+      "band_gap",
+      "density",
+      "entry_id"
+    ],
+    "rows": 379,
+    "main_rows": 379,
+    "status": "ok",
+    "rowwise_equal": true,
+    "mismatch_count": 0,
+    "mismatch_sample": []
+  },
+  "formulas": {
+    "count": 14,
+    "top": [
+      {
+        "formula": "GaN",
+        "n": 63,
+        "gap_min": 0.0,
+        "gap_max": 2.91939,
+        "gap_mean": 1.771279,
+        "gap_sd_ddof0": 0.689136,
+        "n_zero_lt_1e_6": 6
+      },
+      {
+        "formula": "CSi",
+        "n": 57,
+        "gap_min": 0.0,
+        "gap_max": 3.37672,
+        "gap_mean": 2.212828,
+        "gap_sd_ddof0": 0.82915,
+        "n_zero_lt_1e_6": 4
+      },
+      {
+        "formula": "AsGa",
+        "n": 53,
+        "gap_min": 0.0,
+        "gap_max": 0.89093,
+        "gap_mean": 0.322847,
+        "gap_sd_ddof0": 0.252685,
+        "n_zero_lt_1e_6": 9
+      },
+      {
+        "formula": "GaP",
+        "n": 53,
+        "gap_min": 0.0,
+        "gap_max": 2.34962,
+        "gap_mean": 1.370513,
+        "gap_sd_ddof0": 0.662744,
+        "n_zero_lt_1e_6": 9
+      },
+      {
+        "formula": "AlN",
+        "n": 50,
+        "gap_min": 3.30516,
+        "gap_max": 5.42951,
+        "gap_mean": 4.224962,
+        "gap_sd_ddof0": 0.615776,
+        "n_zero_lt_1e_6": 0
+      },
+      {
+        "formula": "BN",
+        "n": 30,
+        "gap_min": 4.45979,
+        "gap_max": 7.04652,
+        "gap_mean": 5.63214,
+        "gap_sd_ddof0": 0.678131,
+        "n_zero_lt_1e_6": 0
+      }
+    ]
+  },
+  "columns": {
+    "formula": {
+      "missing": 0
+    },
+    "band_gap": {
+      "missing": 0,
+      "present": 379,
+      "finite": 379,
+      "min": 0.0,
+      "max": 9.58694,
+      "mean": 2.1458015493
+    },
+    "density": {
+      "missing": 0,
+      "present": 379,
+      "finite": 379,
+      "min": 0.4731472894,
+      "max": 6.9113287411,
+      "mean": 4.3885575987
+    },
+    "energy_above_hull": {
+      "missing": 374,
+      "present": 5,
+      "finite": 5,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0
+    },
+    "symmetry": {
+      "missing": 1
+    },
+    "spg_number": {
+      "missing": 1,
+      "present": 378,
+      "finite": 378,
+      "min": 156.0,
+      "max": 227.0,
+      "mean": 181.5343915344
+    },
+    "entry_id": {
+      "missing": 0
+    }
+  },
+  "band_gap_bins": {
+    "note": "教学分箱，不是物相标签或官方标准",
+    "lt_1e_6": 36,
+    "le_1_5": 107,
+    "le_3_2": 146,
+    "gt_3_2": 90
+  },
+  "space_groups": {
+    "distinct_non_empty": 6,
+    "counts": {
+      "186.0": 123,
+      "156.0": 137,
+      "216.0": 94,
+      "unknown": 1,
+      "206.0": 2,
+      "160.0": 20,
+      "227.0": 2
+    }
+  },
+  "misnamed_column": {
+    "column": "energy_above_hull",
+    "mapped_from": "results.properties.geometry_optimization.final_energy_difference",
+    "issue": "末两步总能差（J），且在单位换算前被归零；不是每原子凸包能，原值不可恢复",
+    "status": "excluded_from_stability_and_convergence",
+    "present_values": 5,
+    "all_present_zero": true
+  },
+  "warnings": [
+    "band_gap 与 density 已按 eV / g·cm-3 给出，本工具不做二次换算。",
+    "energy_above_hull 为历史误名列：保留原值，但不得用于稳定性、收敛或模型特征。",
+    "同一 entry_id 只代表同一条存档记录；ID 不同也不证明样本相互独立。",
+    "两列投影相同不等于重复导入；默认保留全部行。"
+  ]
+}

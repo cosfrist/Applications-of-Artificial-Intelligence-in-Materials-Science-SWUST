@@ -1,0 +1,99 @@
+{
+  "task": "化学式 → 原子分数 → 四列成分特征（mean_Z, var_Z, mean_EN, range_EN）",
+  "acceptance": [
+    "受支持的化学式全部解析成功，未知元素/非法片段/空式显式失败",
+    "四个特征列顺序固定：mean_Z, var_Z, mean_EN, range_EN",
+    "Al2O3 = 10 / 6 / 2.708 / 1.83（总体方差，除以 1）",
+    "同一成分的多条记录输出相同四列，但全部保留、不合并",
+    "输出目录不得已存在；失败不留半套结果"
+  ],
+  "input": {
+    "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\data\\examples.csv",
+    "sha256": "427cc6773b4c3f5eb9601d5d4f859f542aa50fb923874e462eeac56a4a73bbde",
+    "rows": 8
+  },
+  "elements": {
+    "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\data\\element_properties.csv",
+    "sha256": "69dec7de5ab8245d16ffc614fe5f66077c0f69ce89ad97cf9c7279bba9f306fe",
+    "count": 19
+  },
+  "code": {
+    "file": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\featurize_composition.py",
+    "version": "1.3.0",
+    "sha256": "4965152a81c2507240c09c41bd46e499f775f7e2f488735b5d746779ada57949"
+  },
+  "environment": {
+    "python": "3.14.5",
+    "packages": "standard library only"
+  },
+  "invocation": {
+    "argv": [
+      "python",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\featurize_composition.py",
+      "--input",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\data\\examples.csv",
+      "--elements",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\data\\element_properties.csv",
+      "--out",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5\\outputs\\demo_run",
+      "--snapshot",
+      "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\mp_be_snapshot.csv"
+    ],
+    "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第4讲 成分特征化\\code_v5"
+  },
+  "results": {
+    "rows": 8,
+    "duplicate_ids": [],
+    "features": [
+      "mean_Z",
+      "var_Z",
+      "mean_EN",
+      "range_EN"
+    ],
+    "al2o3": {
+      "mean_Z": 10.0,
+      "var_Z": 6.0,
+      "mean_EN": 2.708,
+      "range_EN": 1.83
+    }
+  },
+  "outputs": [
+    {
+      "name": "features.csv",
+      "bytes": 461,
+      "sha256": "5116ce8be632941dc0dbeb098ad43dcbe586696e120c7205dc4fc17ab2f9d074"
+    },
+    {
+      "name": "column_definitions.md",
+      "bytes": 1430,
+      "sha256": "8a757a2f0ea0bbfe936253fd9d88899c88c294ebc8be9eb8cc66eeb4d417bbe4"
+    },
+    {
+      "name": "handcheck.md",
+      "bytes": 586,
+      "sha256": "6f2d893aad4262d5f5c2fdfbc32fe593d59b4f241c871ed0ef45715a8199c398"
+    },
+    {
+      "name": "snapshot_379x4.csv",
+      "bytes": 25707,
+      "sha256": "4d97917d29cf5a66b795b741a7dfc2959aafe32e4de4f2087e4da3387a7094e3"
+    },
+    {
+      "name": "snapshot_check.md",
+      "bytes": 441,
+      "sha256": "51f9a6d64566e898e1dd6c2e74b4195d1e73840c7d6e502afdf53880c79b0450"
+    }
+  ],
+  "snapshot": {
+    "provided": true,
+    "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第3讲 数据获取处理与剖析\\code_v5\\data\\mp_be_snapshot.csv",
+    "sha256": "4d99dbbfddb763ffe45e8c206b6d02848f28810ad1692049c6699fadd9fee68b",
+    "rows": 379,
+    "unique_ids": 379,
+    "formulas": 14,
+    "same_formula_same_features": true
+  },
+  "independent_check": "待学生填写：核对了哪个数字、用什么方法、结论是否一致",
+  "failures": [],
+  "modified_versions": []
+}

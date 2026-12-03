@@ -1,0 +1,20 @@
+﻿element,Z,electronegativity_pauling,source_version,comment
+Be,4,1.57,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+B,5,2.04,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+C,6,2.55,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+N,7,3.04,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+O,8,3.44,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Al,13,1.61,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Si,14,1.90,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+P,15,2.19,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+S,16,2.58,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Zn,30,1.65,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Ga,31,1.81,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+As,33,2.18,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Se,34,2.55,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Cd,48,1.69,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+In,49,1.78,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+Te,52,2.10,lec4-core-v1,继承第4讲教学表；EN 为 Pauling 标度近似值，非权威数据源
+H,1,2.20,lec4-core-v1-extra,为 Ca(OH)2 / CuSO4·5H2O 补充；沿用第4讲教学表近似值
+Ca,20,1.00,lec4-core-v1-extra,为 Ca(OH)2 补充；沿用第4讲教学表近似值
+Cu,29,1.90,lec4-core-v1-extra,为 CuSO4·5H2O 补充；沿用第4讲教学表近似值

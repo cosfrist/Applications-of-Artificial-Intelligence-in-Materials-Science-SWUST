@@ -1,0 +1,26 @@
+{
+  "dim": 1,
+  "lattice": [
+    2.0
+  ],
+  "unit": "angstrom",
+  "nodes": [
+    {
+      "id": "A",
+      "frac": [
+        0.0
+      ],
+      "feature": 1.0
+    },
+    {
+      "id": "B",
+      "frac": [
+        0.5
+      ],
+      "feature": 2.0
+    }
+  ],
+  "name": "chain_1d_rcut1p0",
+  "cutoff": 1.0,
+  "note": "截断恰好等于最近邻距离 1.0 Å：严格 0 < d < r_cut，因此 0 条边。"
+}

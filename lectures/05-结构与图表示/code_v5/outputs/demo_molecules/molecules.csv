@@ -1,0 +1,5 @@
+﻿id,name,notation,formula,heavy_atoms,all_atoms,ring_rank,o_heavy_degree,max_heavy_degree,fp1_bits,fp2_bits,fp2_sha16
+ethanol,乙醇,CCO,C2H6O,3,9,0,1,2,5,6,6170898467e02159
+dimethyl_ether,二甲醚,COC,C2H6O,3,9,0,2,2,3,3,daa463825cd94102
+methanol,甲醇,CO,CH4O,2,6,0,1,1,4,4,db010a77e8b60f1f
+propane,丙烷,CCC,C3H8,3,11,0,,2,3,4,28fef850ae748369

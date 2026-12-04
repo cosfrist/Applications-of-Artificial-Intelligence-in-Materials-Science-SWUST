@@ -1,0 +1,91 @@
+{
+  "code": {
+    "name": "graph_core.py",
+    "version": "1.1.0",
+    "sha256": "ccea20e15505e9b9b6c08fa0d31e5edc70978f41d17eb535785df300c6cc11a5"
+  },
+  "input": {
+    "name": "chain_1d.json",
+    "bytes": 333,
+    "sha256": "f6aba04c526f334b6fc5e0f22fc8c72fbd275487beb6d1dba5030d005df80131"
+  },
+  "parameters": {
+    "dim": 1,
+    "unit": "angstrom",
+    "lattice_angstrom": 2.0,
+    "cutoff_angstrom": 1.1,
+    "shift_range": 2,
+    "self_image_policy": "只排除 i == j 且 n == 0 的零距离自环；n == 0 的 i≠j 边与 n≠0 的边都保留",
+    "edge_rule": "0 < d < r_cut, directed (center, neighbor, n)",
+    "perm": {
+      "source": "默认循环置换",
+      "map": {
+        "A": "B",
+        "B": "A"
+      }
+    },
+    "limits": {
+      "max_nodes": 2000,
+      "max_edges": 200000,
+      "max_candidate_checks": 2000000,
+      "max_cutoff_angstrom": 100.0
+    }
+  },
+  "results": {
+    "nodes": 2,
+    "directed_edges": 4,
+    "undirected_edges": 2,
+    "mean_distance_angstrom": 1.0,
+    "degrees": {
+      "A": 2,
+      "B": 2
+    },
+    "message_sum_readout": 9.0,
+    "renumber_equivalent": true,
+    "renumber_edges_equal": true,
+    "renumber_feature_map_equal": true,
+    "renumber_message_equivariant": true,
+    "renumber_readout_equal": true
+  },
+  "failure_modes": {
+    "no_pbc_edges": 2,
+    "dedup_ij_edges": 2
+  },
+  "outputs": [
+    {
+      "name": "nodes.csv",
+      "bytes": 51,
+      "sha256": "354b01f7951a650386d2220699e3a67b3fc9b7b8c6a4ee457f153576bf3ff50b"
+    },
+    {
+      "name": "edges.csv",
+      "bytes": 75,
+      "sha256": "02ba8cf7efed00e1ef8d7004468befd1c726a9d937b6bef4dba4c472117aaa8b"
+    },
+    {
+      "name": "edges_undirected.csv",
+      "bytes": 54,
+      "sha256": "e6c91bd37507bae4732110db52788bbd7736ce19401b811530490994e8ede0cd"
+    },
+    {
+      "name": "messages.csv",
+      "bytes": 46,
+      "sha256": "50ba967f8a44bda6d840d201e0dcebf67542b5aef86b1dac4914a5c81b5bc0af"
+    },
+    {
+      "name": "renumber.md",
+      "bytes": 975,
+      "sha256": "d095699335b13ee73112c8e95aa3bee6898121fb2462ed2c06e93b22fc1dd500"
+    },
+    {
+      "name": "failures.md",
+      "bytes": 898,
+      "sha256": "3b27751a86fabbd3a8924556071089ab9c592a13ecc2cb55c878c2eea694e0e7"
+    },
+    {
+      "name": "run.md",
+      "bytes": 1097,
+      "sha256": "ff43fdffa50ee2a3c3e4ca99387743fa1f5fbeca530c4b9f367babe62229af0e"
+    }
+  ]
+}

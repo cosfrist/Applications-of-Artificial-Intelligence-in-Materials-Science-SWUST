@@ -1,0 +1,26 @@
+{
+  "dim": 1,
+  "lattice": [
+    2.0
+  ],
+  "unit": "angstrom",
+  "nodes": [
+    {
+      "id": "A",
+      "frac": [
+        0.0
+      ],
+      "feature": 1.0
+    },
+    {
+      "id": "B",
+      "frac": [
+        0.5
+      ],
+      "feature": 2.0
+    }
+  ],
+  "name": "chain_1d_r2p1",
+  "cutoff": 2.1,
+  "note": "截断 2.1 Å：A/B 互邻各 2 条，加上自身 ±1 像各 2 条，共 8 条有向边。"
+}

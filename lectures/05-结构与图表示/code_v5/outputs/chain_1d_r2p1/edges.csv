@@ -1,0 +1,9 @@
+﻿src,dst,shift_n,distance_angstrom
+A,A,-1,2
+A,A,1,2
+A,B,-1,1
+A,B,0,1
+B,A,0,1
+B,A,1,1
+B,B,-1,2
+B,B,1,2

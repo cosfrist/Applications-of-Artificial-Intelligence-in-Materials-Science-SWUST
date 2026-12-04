@@ -1,0 +1,12 @@
+{
+  "name": "chain_1d_default",
+  "note": "一维教学链：a = 2.0 Å，A 在 0.0 Å，B 在 1.0 Å；默认截断 1.1 Å 只覆盖最近邻。",
+  "dim": 1,
+  "lattice": [2.0],
+  "unit": "angstrom",
+  "cutoff": 1.1,
+  "nodes": [
+    {"id": "A", "frac": [0.0], "feature": 1.0},
+    {"id": "B", "frac": [0.5], "feature": 2.0}
+  ]
+}

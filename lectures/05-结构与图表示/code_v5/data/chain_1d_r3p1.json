@@ -1,0 +1,26 @@
+{
+  "dim": 1,
+  "lattice": [
+    2.0
+  ],
+  "unit": "angstrom",
+  "nodes": [
+    {
+      "id": "A",
+      "frac": [
+        0.0
+      ],
+      "feature": 1.0
+    },
+    {
+      "id": "B",
+      "frac": [
+        0.5
+      ],
+      "feature": 2.0
+    }
+  ],
+  "name": "chain_1d_r3p1",
+  "cutoff": 3.1,
+  "note": "截断 3.1 Å：需要 n ∈ [−2, 2] 才能覆盖 ±2 像，共 12 条有向边。"
+}

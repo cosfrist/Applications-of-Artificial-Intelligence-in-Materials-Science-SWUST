@@ -1,0 +1,88 @@
+{
+  "code": {
+    "name": "molecule_core.py",
+    "version": "1.1.0",
+    "sha256": "f6969e4b1131e128d50dab59bf47896da0ee96029fed5b460f0024001dc7cde8"
+  },
+  "input": {
+    "name": "molecules.json",
+    "bytes": 2785,
+    "sha256": "9ace175a217033bf7be33f3b14d900681ffb092badfafe47a94600374f8f7c1a"
+  },
+  "parameters": {
+    "fingerprint": "teaching-layer-shell-fnv1a",
+    "radius": [
+      1,
+      2
+    ],
+    "bits": 128,
+    "bit_definition": "位向量长度；fp2_bits 为置 1 位数",
+    "not_morgan": true,
+    "smiles_parser": false,
+    "excludes": [
+      "charge",
+      "chirality",
+      "isotope",
+      "aromaticity"
+    ],
+    "shell_summary_limit": "不含同层内部边，非完整诱导子图"
+  },
+  "results": {
+    "molecules": 4,
+    "heavy_atoms": {
+      "ethanol": 3,
+      "dimethyl_ether": 3,
+      "methanol": 2,
+      "propane": 3
+    },
+    "formulas": {
+      "ethanol": "C2H6O",
+      "dimethyl_ether": "C2H6O",
+      "methanol": "CH4O",
+      "propane": "C3H8"
+    },
+    "fp2_popcount": {
+      "ethanol": 6,
+      "dimethyl_ether": 3,
+      "methanol": 4,
+      "propane": 4
+    }
+  },
+  "outputs": [
+    {
+      "name": "molecules.csv",
+      "bytes": 357,
+      "sha256": "b45583063e8c7ce9fa7b88a519bf3d5b757b42fa1604474a9fa33715fe89cd41"
+    },
+    {
+      "name": "atoms.csv",
+      "bytes": 613,
+      "sha256": "633a0b5a641484774bb5ccc8e9e15a2f655b5fffd79bce62a10db05d99817248"
+    },
+    {
+      "name": "bonds.csv",
+      "bytes": 550,
+      "sha256": "df9ec788db707e1ace49b4db80e43a34be6fceb3fdc4dd48e857cfb1b683d047"
+    },
+    {
+      "name": "fingerprint_bits.csv",
+      "bytes": 1734,
+      "sha256": "b5643cc119262b7be8790c103248feb0046c52482ad587c0b302fed3fb562ed7"
+    },
+    {
+      "name": "compare.md",
+      "bytes": 615,
+      "sha256": "88eb8aba5a50e44afd86708ed3020efe0d3639a131644d64aeaf0dfbd43f8098"
+    },
+    {
+      "name": "representations.md",
+      "bytes": 1201,
+      "sha256": "6cf4fc940939847744acee71ddb1cab2913f4eaf92cdafc109938272e734d134"
+    },
+    {
+      "name": "run.md",
+      "bytes": 1027,
+      "sha256": "fb525f9798da39a67d84024fb54f8b594a55d6e0ef3c7a617b75f4b1136671b6"
+    }
+  ]
+}

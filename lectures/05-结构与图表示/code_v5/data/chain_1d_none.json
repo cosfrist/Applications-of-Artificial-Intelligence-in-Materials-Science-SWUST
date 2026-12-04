@@ -1,0 +1,26 @@
+{
+  "dim": 1,
+  "lattice": [
+    2.0
+  ],
+  "unit": "angstrom",
+  "nodes": [
+    {
+      "id": "A",
+      "frac": [
+        0.0
+      ],
+      "feature": 1.0
+    },
+    {
+      "id": "B",
+      "frac": [
+        0.5
+      ],
+      "feature": 2.0
+    }
+  ],
+  "name": "chain_1d_none",
+  "cutoff": 0.5,
+  "note": "截断 0.5 Å，无任何邻居：空图、度 0、平均距离未定义。"
+}

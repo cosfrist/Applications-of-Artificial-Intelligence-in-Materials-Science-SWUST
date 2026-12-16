@@ -1,0 +1,37 @@
+{
+  "run_at": "2026-10-26 09:03:35",
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 2026,
+  "lambda_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "kkt_tol": 1e-07,
+  "n_records": 379,
+  "n_formulas": 14,
+  "gap_range_eV": [
+    0.0,
+    9.586940000000002
+  ],
+  "sha256": {
+    "nomad_snapshot.csv": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3",
+    "element_properties.csv": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce"
+  },
+  "selected_model": "ridge",
+  "lambda_ridge": 0.1,
+  "lambda_lasso": 0.1,
+  "n_train_tuning": 289,
+  "n_val": 17,
+  "n_fit_final": 306,
+  "n_test": 73,
+  "lasso_fits": 14,
+  "lasso_max_kkt": 7.500597365428519e-13,
+  "perturb_test": null,
+  "elapsed_s": 0.16
+}

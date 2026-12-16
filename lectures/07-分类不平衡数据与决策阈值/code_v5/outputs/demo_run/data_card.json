@@ -1,0 +1,52 @@
+{
+  "dataset": "photovoltaic_synthetic.csv",
+  "n_records": 600,
+  "n_batches": 30,
+  "features": [
+    "temperature_C",
+    "precursor_ratio",
+    "thickness_nm"
+  ],
+  "label": {
+    "name": "qualified",
+    "positive": 1,
+    "meaning": "教学合成情景中的「合格状态」标签（1=合格，0=不合格）"
+  },
+  "seed_data": 2027,
+  "seed_split": 2028,
+  "n_by_split": {
+    "train": 360,
+    "val": 120,
+    "test": 120
+  },
+  "pos_by_split": {
+    "train": 66,
+    "val": 23,
+    "test": 26
+  },
+  "ratio_by_split": {
+    "train": 0.18333333333333332,
+    "val": 0.19166666666666668,
+    "test": 0.21666666666666667
+  },
+  "ranges": {
+    "temperature_C": {
+      "min": 80.004,
+      "max": 179.438,
+      "unit": "摄氏度"
+    },
+    "precursor_ratio": {
+      "min": 0.801,
+      "max": 1.1999,
+      "unit": "无量纲"
+    },
+    "thickness_nm": {
+      "min": 250.04,
+      "max": 649.87,
+      "unit": "nm"
+    }
+  },
+  "sha256": "f244c24a516e33167d67c4e9a11f76731785bfa742368fb89db25503351c09e1",
+  "perturbed_test_labels": false,
+  "note": "教学合成数据：数值与关系无物理验证，不可当作真实工艺建议"
+}

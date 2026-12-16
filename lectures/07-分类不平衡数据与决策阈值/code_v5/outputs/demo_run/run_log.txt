@@ -1,0 +1,14 @@
+data=E:\我的坚果云\SWUST\Courses\AI在材料科学中的应用\课件\第7讲 分类不平衡数据与决策阈值\code_v5\data\photovoltaic_synthetic.csv
+output=E:\我的坚果云\SWUST\Courses\AI在材料科学中的应用\tmp\ppt_v4\workbuddy\lec7_v5_public\.prod_run_03.tmp-8w1blxa3
+numpy=2.4.6 python=3.14.5
+n train/val/test=360/120/120 ; pos=66/23/26
+lambda=0.1 iters=6 final|grad|=3.478e-15
+baseline class=0 rate=0.1833
+selected t=0.2 val cost=92.0
+val brier=0.1287 logloss=0.4027 auc=0.8570 ap=0.5165
+test:
+  majority_baseline    cost=260 acc=0.783 prec=NA rec=0.000 F1=0.000
+  logreg_t0.5          cost=260 acc=0.783 prec=NA rec=0.000 F1=0.000
+  logreg_val_t         cost=118 acc=0.742 prec=0.442 rec=0.731 F1=0.551
+  all_pass             cost=188 acc=0.217 prec=0.217 rec=1.000 F1=0.356
+  all_reject           cost=260 acc=0.783 prec=NA rec=0.000 F1=0.000

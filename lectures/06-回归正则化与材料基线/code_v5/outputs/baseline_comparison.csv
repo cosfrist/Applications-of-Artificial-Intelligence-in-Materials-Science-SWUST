@@ -1,0 +1,5 @@
+model,lambda,train_MAE_eV,val_MAE_eV,test_MAE_eV,test_RMSE_eV,test_R2,n_train_tuning,n_val,n_fit_final,n_test,selected,stage_note
+mean,,1.456881,1.886223,1.014325,1.178300,-1.618468,289,17,306,73,no,train/val = 选模阶段；test = train+val 重拟合后评价
+ols,,0.640998,0.986490,1.684697,1.844300,-5.415028,289,17,306,73,no,train/val = 选模阶段；test = train+val 重拟合后评价
+ridge,0.1,0.661536,0.737966,1.379892,1.490096,-3.187589,289,17,306,73,yes,train/val = 选模阶段；test = train+val 重拟合后评价
+lasso,0.1,0.675658,0.831096,1.358235,1.464235,-3.043494,289,17,306,73,no,train/val = 选模阶段；test = train+val 重拟合后评价

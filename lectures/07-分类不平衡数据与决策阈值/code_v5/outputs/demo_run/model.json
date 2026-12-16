@@ -1,0 +1,38 @@
+{
+  "features": [
+    "temperature_C",
+    "precursor_ratio",
+    "thickness_nm"
+  ],
+  "lambda": 0.1,
+  "penalize_intercept": false,
+  "scaler": {
+    "mean": [
+      130.96959722222203,
+      1.0040755555555556,
+      452.18222222222226
+    ],
+    "scale": [
+      28.686859710627346,
+      0.11457931974654174,
+      116.13680945120788
+    ],
+    "fit_on": "train"
+  },
+  "coef_standardized": {
+    "intercept": -1.6110951597039966,
+    "temperature_C": 0.3527487887383611,
+    "precursor_ratio": 0.2123679638754028,
+    "thickness_nm": -0.4495015003281368
+  },
+  "coef_original_units": {
+    "temperature_C": 0.012296528525486588,
+    "precursor_ratio": 1.8534580615871785,
+    "thickness_nm": -0.003870448158961902
+  },
+  "threshold": 0.2,
+  "threshold_rule": "min val cost 2FP+10FN; tie -> larger t",
+  "majority_baseline_class": 0,
+  "baseline_positive_rate": 0.18333333333333332,
+  "frozen": "same train-fitted scaler/coefs/threshold; no refit after threshold selection"
+}

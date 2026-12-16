@@ -1,0 +1,128 @@
+{
+  "lecture": 6,
+  "entry": "run_v5.py",
+  "wrapper_version": "1.0.1",
+  "wrapper_sha256": "ebccf611f1982eff47dd0b02ad03aa71d74638ba20bd5bb3483b802d5b0c41ef",
+  "wrapper_command": {
+    "entry": "run_v5.py",
+    "argv": [
+      "run_v5.py",
+      "--out",
+      "tmp/ppt_v4/workbuddy/lec6_v5_public/prod_run_20261026_0915"
+    ]
+  },
+  "core_command": [
+    "lec6_baselines.py"
+  ],
+  "command": [
+    "run_v5.py",
+    "--out",
+    "tmp/ppt_v4/workbuddy/lec6_v5_public/prod_run_20261026_0915"
+  ],
+  "out_dir": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\tmp\\ppt_v4\\workbuddy\\lec6_v5_public\\prod_run_20261026_0915",
+  "started_at": "2026-10-26 09:03:35",
+  "finished_at": "2026-10-26 09:03:35",
+  "elapsed_s": 0.22,
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "core": {
+    "path": "lec6_baselines.py",
+    "bytes": 27073,
+    "sha256": "51f27207885177c6b91f14d4e4c5343700978649d984cd8ce5dfacc6413147c3"
+  },
+  "data": {
+    "nomad_snapshot.csv": {
+      "bytes": 25758,
+      "sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3"
+    },
+    "element_properties.csv": {
+      "bytes": 1458,
+      "sha256": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce"
+    }
+  },
+  "split": {
+    "train": {
+      "formulas": [
+        "CSi",
+        "AsGa",
+        "CdTe",
+        "GaN",
+        "SZn",
+        "AlN",
+        "BN",
+        "InN"
+      ],
+      "records": 289,
+      "seed": 2026,
+      "n_formula": 8
+    },
+    "val": {
+      "formulas": [
+        "Be2Si",
+        "BeO",
+        "SeZn"
+      ],
+      "records": 17,
+      "seed": 2026,
+      "n_formula": 3
+    },
+    "test": {
+      "formulas": [
+        "CdS",
+        "Be3N2",
+        "GaP"
+      ],
+      "records": 73,
+      "seed": 2026,
+      "n_formula": 3
+    }
+  },
+  "outputs": {
+    "baseline_comparison.csv": {
+      "bytes": 671,
+      "sha256": "590e7f2c04af6bb5fda1afe1b867ce547045489612a9c62aeb1bd624a0dddcdd"
+    },
+    "coef_stability.csv": {
+      "bytes": 330,
+      "sha256": "106b74652b41fcb1be9105194fa3d0fcc292f7a3d2abc41c9414f5e7d4f8a0e4"
+    },
+    "convergence_log.csv": {
+      "bytes": 785,
+      "sha256": "4c47dbb9c832da4ab918d644d46f74671faeebe0d6e4b59f8bd4072cb2e7a770"
+    },
+    "lasso_path.csv": {
+      "bytes": 299,
+      "sha256": "2d47bc1f64a4a92d8af3aa9b440b8841c0f8c01dbe935336562becbf6b7dee69"
+    },
+    "residual_plot.html": {
+      "bytes": 14050,
+      "sha256": "c28dbaa5b74055134ede37a57f9974ccbbe661c68df3044fbf385a8283345a9d"
+    },
+    "ridge_path.csv": {
+      "bytes": 299,
+      "sha256": "ba929f1d0c79a29cc88031a26dad598576cdf7f2c40aa6ece80027f26542dcc1"
+    },
+    "run_log.txt": {
+      "bytes": 1041,
+      "sha256": "370a2757535d349a00d64893376f943af426c141f72c36e11f8e28c5cdecfb81"
+    },
+    "split_manifest.csv": {
+      "bytes": 289,
+      "sha256": "c2bdc59fb2afe9ce6ccf2a7bc639e28bbf75fae3bf36b26c060274119e116dd3"
+    },
+    "test_predictions.csv": {
+      "bytes": 4533,
+      "sha256": "18a268e521e4866c3f67093864312e9e7c2590a1b3529554a4fe859c1fbcb85d"
+    },
+    "val_curves.csv": {
+      "bytes": 305,
+      "sha256": "e38ea651aac348f13b3e90a020d5ad3503708b2b14209c5f293b80fcd9708f3b"
+    },
+    "versions.json": {
+      "bytes": 844,
+      "sha256": "00f94bb29a4246fff98015624511c69ae59bed439c0c98e1fb823f0e09ed27c7"
+    }
+  },
+  "note": "command 与 wrapper_command.argv 是学生实际执行的入口命令；core_command 是包装器内部调用；workflow.json 不含自身 SHA。"
+}

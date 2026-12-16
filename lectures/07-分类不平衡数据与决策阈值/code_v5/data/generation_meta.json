@@ -1,0 +1,21 @@
+{
+  "file": "photovoltaic_synthetic.csv",
+  "seed": 2027,
+  "n_batch": 30,
+  "n_per_batch": 20,
+  "n_records": 600,
+  "n_positive": 115,
+  "positive_ratio": 0.191667,
+  "sha256": "f244c24a516e33167d67c4e9a11f76731785bfa742368fb89db25503351c09e1",
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "columns": [
+    "sample_id",
+    "batch_id",
+    "temperature_C",
+    "precursor_ratio",
+    "thickness_nm",
+    "qualified"
+  ],
+  "note": "教学合成数据，非实验测量、非真实工艺结论"
+}

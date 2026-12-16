@@ -1,0 +1,6 @@
+resample,sampled_groups,mean_Z,var_Z,mean_EN,range_EN
+B1,AlN|AsGa|CdTe|GaN|SZn,-0.0213,-0.8161,-0.4795,1.7448
+B2,AlN|AsGa|BN|CSi|SZn,0.4195,0.3260,1.8768,0.5123
+B3,AsGa|BN|CSi|CdTe|GaN|SZn,0.0982,-2.8890,0.7223,2.0549
+B4,AlN|AsGa|BN|CSi|CdTe,0.8527,2.8551,2.2273,0.5209
+B5,AsGa|CSi|CdTe|InN|SZn,1.0983,-1.8034,2.8344,1.2939

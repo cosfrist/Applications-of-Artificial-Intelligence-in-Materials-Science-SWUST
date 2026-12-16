@@ -1,0 +1,15 @@
+split,formula,n_records,seed
+train,CSi,57,2026
+train,AsGa,53,2026
+train,CdTe,11,2026
+train,GaN,63,2026
+train,SZn,17,2026
+train,AlN,50,2026
+train,BN,30,2026
+train,InN,8,2026
+val,Be2Si,2,2026
+val,BeO,2,2026
+val,SeZn,13,2026
+test,CdS,18,2026
+test,Be3N2,2,2026
+test,GaP,53,2026

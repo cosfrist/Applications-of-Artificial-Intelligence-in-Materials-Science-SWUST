@@ -1,0 +1,208 @@
+{
+  "lecture": 7,
+  "entry": "run_v5.py",
+  "wrapper_version": "1.0.1",
+  "wrapper_sha256": "964eea158872b0a3fab31da3dc118cda043f78bea36d72be0cad7be036820b4c",
+  "command": [
+    "C:\\Python314\\python.exe",
+    "-X",
+    "utf8",
+    "课件/第7讲 分类不平衡数据与决策阈值/code_v5/run_v5.py",
+    "--out",
+    "tmp/ppt_v4/workbuddy/lec7_v5_public/prod_run_03"
+  ],
+  "invocation": {
+    "via": "cli",
+    "entry": "run_v5.py",
+    "entry_path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第7讲 分类不平衡数据与决策阈值\\code_v5\\run_v5.py",
+    "command": [
+      "C:\\Python314\\python.exe",
+      "-X",
+      "utf8",
+      "课件/第7讲 分类不平衡数据与决策阈值/code_v5/run_v5.py",
+      "--out",
+      "tmp/ppt_v4/workbuddy/lec7_v5_public/prod_run_03"
+    ],
+    "argv": [
+      "--out",
+      "tmp/ppt_v4/workbuddy/lec7_v5_public/prod_run_03"
+    ],
+    "orig_argv": [
+      "C:\\Python314\\python.exe",
+      "-X",
+      "utf8",
+      "课件/第7讲 分类不平衡数据与决策阈值/code_v5/run_v5.py",
+      "--out",
+      "tmp/ppt_v4/workbuddy/lec7_v5_public/prod_run_03"
+    ],
+    "python": "C:\\Python314\\python.exe",
+    "utf8_mode": true,
+    "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用",
+    "exit_code": 0,
+    "note": "command 为实际入口命令（CLI 取 sys.orig_argv）；exit_code=0 表示包装器成功返回。失败时本文件不发布；程序内调用时 orig_argv 为 null。"
+  },
+  "wrapper_command": {
+    "entry": "run_v5.py",
+    "argv": [
+      "--out",
+      "tmp/ppt_v4/workbuddy/lec7_v5_public/prod_run_03"
+    ],
+    "exit_code": 0
+  },
+  "core_command": [
+    "C:\\Python314\\python.exe",
+    "-X",
+    "utf8",
+    "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第7讲 分类不平衡数据与决策阈值\\code_v5\\core\\lec7_classification.py",
+    "--data",
+    "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第7讲 分类不平衡数据与决策阈值\\code_v5\\data\\photovoltaic_synthetic.csv",
+    "--output-dir",
+    "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\tmp\\ppt_v4\\workbuddy\\lec7_v5_public\\.prod_run_03.tmp-8w1blxa3"
+  ],
+  "out_dir": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\tmp\\ppt_v4\\workbuddy\\lec7_v5_public\\prod_run_03",
+  "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用",
+  "started_at": "2026-10-26 19:07:57",
+  "finished_at": "2026-10-26 19:07:57",
+  "elapsed_s": 0.55,
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "core": {
+    "path": "core/lec7_classification.py",
+    "bytes": 28094,
+    "sha256": "7e3615318b4b1310642c982e8529defe63624f22c1b00e1a31b2bb52363655be"
+  },
+  "data": {
+    "path": "data/photovoltaic_synthetic.csv",
+    "bytes": 20952,
+    "sha256": "f244c24a516e33167d67c4e9a11f76731785bfa742368fb89db25503351c09e1"
+  },
+  "split": {
+    "train": {
+      "n_batches": 18,
+      "n_records": 360,
+      "n_positive": 66,
+      "batches": [
+        "B21",
+        "B14",
+        "B16",
+        "B26",
+        "B15",
+        "B12",
+        "B23",
+        "B19",
+        "B22",
+        "B06",
+        "B13",
+        "B04",
+        "B27",
+        "B05",
+        "B11",
+        "B24",
+        "B25",
+        "B28"
+      ]
+    },
+    "val": {
+      "n_batches": 6,
+      "n_records": 120,
+      "n_positive": 23,
+      "batches": [
+        "B03",
+        "B30",
+        "B09",
+        "B17",
+        "B20",
+        "B01"
+      ]
+    },
+    "test": {
+      "n_batches": 6,
+      "n_records": 120,
+      "n_positive": 26,
+      "batches": [
+        "B29",
+        "B18",
+        "B07",
+        "B08",
+        "B02",
+        "B10"
+      ]
+    }
+  },
+  "outputs": {
+    "convergence_log.json": {
+      "bytes": 1169,
+      "sha256": "a2c3f1deb1252bcc0cdd160f06c90afdf683221141316a214f6091dd7703602c"
+    },
+    "data_card.json": {
+      "bytes": 1206,
+      "sha256": "dd5c4fb0f4049da3116a602d43c358040151bd5fcdae6b76e284b17062e062ed"
+    },
+    "model.json": {
+      "bytes": 1017,
+      "sha256": "41ac69971d50bc3842187010fbd59cf3eb7cba177cccbb89216d390bef1dbb18"
+    },
+    "reliability.svg": {
+      "bytes": 2903,
+      "sha256": "d9aac30ea4d88ddcea7cb3b8ee7bd645ca962d38f4f652c28582712679f17283"
+    },
+    "run_log.txt": {
+      "bytes": 885,
+      "sha256": "99c18e7d36559204f238294291456ebb2ccc3764097a67066f6895accebc22fd"
+    },
+    "split_manifest.csv": {
+      "bytes": 502,
+      "sha256": "fd2b9aa0bfd9223b17682eed19f5a2439950af989a52ed6409f3f98ff0991cc1"
+    },
+    "test_predictions.csv": {
+      "bytes": 4255,
+      "sha256": "da254522c8e76da17221bc62f300d9337ca6734b12d9480f388fbd8801129abe"
+    },
+    "test_strategy_comparison.csv": {
+      "bytes": 570,
+      "sha256": "3b213525fc465e0b2a4c550eb325a91767d67a15bf736793c8d70cf210ba3a3b"
+    },
+    "threshold_cost.svg": {
+      "bytes": 2751,
+      "sha256": "d3537a0a7642675f33e2814f9c42093f8dc2ac3a710614dc909e52abb607e652"
+    },
+    "val_calibration_bins.csv": {
+      "bytes": 238,
+      "sha256": "c5eed1924d144a4452e9fe5176baa4bdfb43585198855abe8cd26c0a73860f80"
+    },
+    "val_cost_sensitivity.csv": {
+      "bytes": 191,
+      "sha256": "03fae65091cfb68fe26a0eaec16b86b21dae33551b14f0ce91d294b7fe183679"
+    },
+    "val_predictions.csv": {
+      "bytes": 4253,
+      "sha256": "60d9cec0b98cd7d738662a10bffa35d1c2db983ffce3543500a02e606237e658"
+    },
+    "val_roc_pr.csv": {
+      "bytes": 5271,
+      "sha256": "975d5fa151cf9f078b219d4e30a54052b12d57f043ed1ee29935613392926553"
+    },
+    "val_threshold_cost.csv": {
+      "bytes": 1706,
+      "sha256": "9292f921f1abb8c739fa9dc8d3e508239c79e821f9b78d6e08c6053a50bbe467"
+    },
+    "versions.json": {
+      "bytes": 792,
+      "sha256": "a9274828842fb8bcf157a74b85133e358186dcf1a3548e8f070a57d251df4cfd"
+    }
+  },
+  "task": {
+    "lecture": 7,
+    "protocol": "train fit（λ=0.1，截距不罚）→ val 网格 0,0.05,…,1.00,1.01 选 t（min 2·FP+10·FN，平分取大）→ 同模型冻结 → test 只评一次",
+    "acceptance": "四格计数与代价可逐条复算；阈值只来自 val；test 不参与选择"
+  },
+  "manual_changes": [
+    "V5 只新增包装器与文档：核心与数据按原 SHA 原样复制，模型/参数/协议未改。",
+    "旧默认命令会覆盖 outputs、gen_data 会覆盖 data；V5 学生入口只写 --out 指定目录。",
+    "1.0.1：核心子进程显式 -X utf8 + PYTHONIOENCODING=utf-8，读取编码同为 utf-8（原先 UTF-8 模式的父进程按 utf-8 读 GBK 输出，后台 _readerthread 报错）。",
+    "1.0.1：workflow 记真实入口命令（sys.orig_argv）、解释器与 utf8 标志、成功退出码；原先只记 --out 之后的 argv 尾段。"
+  ],
+  "note": "workflow.json 不含自身 SHA；输出清单里也不含上级清单与 ZIP。",
+  "independent_review": "待 Codex 独立复核（本文件不预写「已通过」）"
+}

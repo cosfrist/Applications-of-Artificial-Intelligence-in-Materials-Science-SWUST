@@ -1,0 +1,133 @@
+{
+ "spec_name": "lec12-generation-eval-v1",
+ "candidates": [
+  {
+   "id": "g1",
+   "label": "A",
+   "valid": true
+  },
+  {
+   "id": "g2",
+   "label": "A",
+   "valid": true
+  },
+  {
+   "id": "g3",
+   "label": "B",
+   "valid": true
+  },
+  {
+   "id": "g4",
+   "label": "C",
+   "valid": true
+  },
+  {
+   "id": "g5",
+   "label": "D",
+   "valid": true
+  },
+  {
+   "id": "g6",
+   "label": "E",
+   "valid": true
+  },
+  {
+   "id": "g7",
+   "label": null,
+   "valid": false
+  },
+  {
+   "id": "g8",
+   "label": null,
+   "valid": false
+  }
+ ],
+ "reference_train": [
+  "A",
+  "B",
+  "Z"
+ ],
+ "label_universe": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "validity": {
+  "num": 6,
+  "den": 8,
+  "value": 0.75,
+  "status": "defined"
+ },
+ "unique_valid": {
+  "num": 5,
+  "den": 6,
+  "value": 0.8333333333333334,
+  "status": "defined",
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ]
+ },
+ "novelty": {
+  "num": 3,
+  "den": 5,
+  "value": 0.6,
+  "status": "defined",
+  "labels": [
+   "C",
+   "D",
+   "E"
+  ],
+  "definition": "唯一教学有效标记候选相对参考训练集的补集"
+ },
+ "coverage": {
+  "num": 5,
+  "den": 8,
+  "value": 0.625,
+  "status": "defined",
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "reference_set": "spec.label_universe 给定的教学标签全集"
+ },
+ "proxy": {
+  "num": 2,
+  "den": 3,
+  "value": 0.6666666666666666,
+  "status": "defined",
+  "scores": {
+   "C": 0.2,
+   "D": 0.7,
+   "E": 0.4
+  },
+  "threshold": 0.5,
+  "scored": [
+   "C",
+   "D",
+   "E"
+  ],
+  "passed": [
+   "C",
+   "E"
+  ],
+  "unit": "无量纲教学分数，不是能量/稳定性/合成概率"
+ },
+ "unevaluated": {
+  "stability": "未评估",
+  "synthesizability": "未评估",
+  "experiment": "未评估"
+ },
+ "note": "valid 只是预先给定的教学布尔标记，不是真实化学语法/结构解析；覆盖不是高维分布完整覆盖；新颖不等于可合成。"
+}

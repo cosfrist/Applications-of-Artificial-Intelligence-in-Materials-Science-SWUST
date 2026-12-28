@@ -1,0 +1,17 @@
+data=E:\我的坚果云\SWUST\Courses\AI在材料科学中的应用\课件\第9讲 集成学习核方法与模型解释\code_v5\core\data\nomad_snapshot.csv
+output=E:\我的坚果云\SWUST\Courses\AI在材料科学中的应用\tmp\ppt_v4\workbuddy\lec9_v5_public\final_run2\.run_v5_f834d700_vnc022dv\out
+n=379 formulas=14
+python=3.14.5 numpy=2.4.6
+protocols=random,group outer=5 inner=3 trees=32
+  random mean  n=379 MAE=1.3318 RMSE=1.7260 R2=-0.0099 macro=1.8162
+  random ridge n=379 MAE=0.7580 RMSE=0.9605 R2=0.6872 macro=0.9348
+  random rf    n=379 MAE=0.4404 RMSE=0.6626 R2=0.8512 macro=0.6694
+  group  mean  n=379 MAE=1.3661 RMSE=1.7926 R2=-0.0894 macro=1.8782
+  group  ridge n=379 MAE=1.2768 RMSE=1.5259 R2=0.2107 macro=1.3021
+  group  rf    n=379 MAE=1.2126 RMSE=1.6224 R2=0.1077 macro=1.3753
+dev: group outer0/inner0 train=194 eval=90 rf=d2-l10-m2 base_MAE=0.8279
+  perm mean_Z    dMAE=+0.3181 sd=0.0713 range=[+0.2065,+0.4544]
+  perm var_Z     dMAE=+0.0347 sd=0.0045 range=[+0.0269,+0.0437]
+  perm mean_EN   dMAE=-0.1364 sd=0.0288 range=[-0.1874,-0.0955]
+  perm range_EN  dMAE=+0.0003 sd=0.0002 range=[+0.0000,+0.0007]
+elapsed=18.044s

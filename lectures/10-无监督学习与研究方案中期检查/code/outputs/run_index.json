@@ -1,0 +1,104 @@
+{
+  "protocol_version": "v1",
+  "generated_at_beijing": "2026-10-23 18:43:54 +0800",
+  "branches": {
+    "records_raw": {
+      "n_fit": 379,
+      "pve": [
+        0.9868390713159471,
+        0.013146920048350533,
+        1.2996149773144632e-05,
+        1.01248592922448e-06
+      ],
+      "pve1": 0.9868390713159471,
+      "pve2": 0.013146920048350533,
+      "cum2": 0.9999859913642976,
+      "rss2_over_tss": 1.4008635702369113e-05,
+      "inertia": 447034.1819658263,
+      "selected_start": 4,
+      "selected_iterations": 3,
+      "valid_starts": 20,
+      "n_unique": 14
+    },
+    "records_standardized": {
+      "n_fit": 379,
+      "pve": [
+        0.5875097983605395,
+        0.2957713074137115,
+        0.08071874051891796,
+        0.0360001537068311
+      ],
+      "pve1": 0.5875097983605395,
+      "pve2": 0.2957713074137115,
+      "cum2": 0.883281105774251,
+      "rss2_over_tss": 0.11671889422574894,
+      "inertia": 495.40389130766505,
+      "selected_start": 0,
+      "selected_iterations": 4,
+      "valid_starts": 20,
+      "n_unique": 14
+    },
+    "formula_equal_raw": {
+      "n_fit": 14,
+      "pve": [
+        0.989775409497445,
+        0.01021248217545774,
+        1.0940850769015269e-05,
+        1.1674763282207314e-06
+      ],
+      "pve1": 0.989775409497445,
+      "pve2": 0.01021248217545774,
+      "cum2": 0.9999878916729028,
+      "rss2_over_tss": 1.2108327097236e-05,
+      "inertia": 13069.969138226712,
+      "selected_start": 5,
+      "selected_iterations": 2,
+      "valid_starts": 20,
+      "n_unique": 14
+    },
+    "formula_equal_standardized": {
+      "n_fit": 14,
+      "pve": [
+        0.5291182075892042,
+        0.31024584340756883,
+        0.10729200461774073,
+        0.05334394438548617
+      ],
+      "pve1": 0.5291182075892042,
+      "pve2": 0.31024584340756883,
+      "cum2": 0.839364050996773,
+      "rss2_over_tss": 0.1606359490032269,
+      "inertia": 20.534519413355113,
+      "selected_start": 4,
+      "selected_iterations": 3,
+      "valid_starts": 20,
+      "n_unique": 14
+    }
+  },
+  "branch_dirs": {
+    "records_raw": "records_raw",
+    "records_standardized": "records_standardized",
+    "formula_equal_raw": "formula_equal_raw",
+    "formula_equal_standardized": "formula_equal_standardized"
+  },
+  "ari_379_records_raw_vs_standardized": 0.3361736818577825,
+  "ari_14_formula_equal_raw_vs_standardized": 0.24251968503937008,
+  "ari_379_records_vs_formula_equal": {
+    "raw": 0.5233464619992508,
+    "standardized": 0.6964581252797404
+  },
+  "comparison_files": [
+    "contingency.csv",
+    "contingency_formula_equal.csv",
+    "scale_comparison.csv",
+    "formula_equal_comparison.csv",
+    "pve_comparison.csv"
+  ],
+  "notes": [
+    "fit 对象是这批输入（描述性探索），不是封存验证，不产生监督性能结论。",
+    "PCA 与 K-means 使用同一个 4 维 A；2 维仅投影，不在 2PC 上重聚类。",
+    "inertia 单位随尺度改变，不能跨尺度比较优劣。",
+    "ARI(14) 用 14 个化学式的真实分区；ARI(379) 用全部记录成员，两者样本数不同。",
+    "formula_equal 为 fit14 等权对照，不与 379 主结果混用。"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seeds": {
+    "outer_random": 2029,
+    "outer_group": 2030,
+    "inner_base": 2031,
+    "bootstrap": 2032
+  },
+  "lambda_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "n_outer": 5,
+  "n_inner": 3,
+  "n_records": 379,
+  "n_formula": 14,
+  "elapsed_s": 0.277,
+  "input_file": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第8讲 可信评估数据划分与外推\\code_v5\\core\\data\\nomad_snapshot.csv",
+  "data_sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3",
+  "element_properties_sha256": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce"
+}

@@ -1,0 +1,171 @@
+{
+ "lecture": 13,
+ "protocol_version": "lec13-gp-v1",
+ "protocol": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\protocol.json",
+  "sha256": "0e140767fcce49db85d02c5c3213d843664f6653da3a531bed082b59fe52a6dd"
+ },
+ "task": {
+  "path": "教学文件/第13讲-Codex设计与WorkBuddy制作任务书-V5.md",
+  "sha256": "60c0ee296720a1f143f79d135dc38704d0f6e64a48700f35cf50b0ad5eac5d71",
+  "bytes": 25604,
+  "packaged": false,
+  "meta_path": "code/meta.json",
+  "note": "发布前冻结元数据；运行不依赖外部任务书"
+ },
+ "meta": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\meta.json",
+  "sha256": "ae90eeb91893dc2b70402beba55aad88fdff7679700e9c1424f7e6e8cb581079"
+ },
+ "code": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\run.py",
+   "sha256": "414a16eaee67fe24f04511b9b5cd580593bd76da05f8b46f311dc4a6ec0df952"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\update.py",
+   "sha256": "05107e84e28a38fd2446f7653d81d35f8c4fafe6ef4ec9b5b4478770131efb93"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\sensitivity.py",
+   "sha256": "d31911a68beea6cc4c91c30b82ab661f8ee0f6bbfddad5160e30354939b9a2b3"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\check.py",
+   "sha256": "b8a51b0c895d96249fb6eb6a1cfafe4c8e10d7e103b9e591056bf736ed78a9ca"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\make_data.py",
+   "sha256": "15b0de6dd0f49d6cbcb613968405dbea6ec693e09e4032d18c2ee5ef991aaeb9"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\core\\lec13_core.py",
+   "sha256": "de7a01499037cd891c3881abd1442709047257443ef62c074778525b999b5e4e"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\core\\lec13_data.py",
+   "sha256": "92efdbb9ac66d7a951b6c21de7545f473f9760a786270df59edf8f06b851c710"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\core\\plot_svg.py",
+   "sha256": "0f65076e0eda7edab2f15ab8198949fb3b894888a3b449641504fbddc9a779e1"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\core\\entry_workflow.py",
+   "sha256": "88c8ced17fab79594dade12feb7e15646ddca9e75e2aa9db53520ae48b3d9b85"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\protocol.json",
+   "sha256": "0e140767fcce49db85d02c5c3213d843664f6653da3a531bed082b59fe52a6dd"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\meta.json",
+   "sha256": "ae90eeb91893dc2b70402beba55aad88fdff7679700e9c1424f7e6e8cb581079"
+  }
+ ],
+ "data": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\data\\training_initial.csv",
+   "sha256": "fb92cf489baaae981b20d6bbec965bb9ce632b1b76bb0bf222d954468a7f08b6"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\data\\new_observation.csv",
+   "sha256": "25b3181761a559efb2b60458efe9fac4aad5e23fcafdbccf437356f9715df3ca"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性\\code\\data\\diagnostic_grid.csv",
+   "sha256": "ccfbfdf7492ca2aa0bfcf2f10b9e411d80123558bd9d6061c777deb738bb2dce"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "conjugate.json",
+   "bytes": 18336,
+   "sha256": "5c86be2969ff1bc13df124ae792e1fe37ca9c1a28d76455c20254a1c52ac1a19"
+  },
+  {
+   "name": "coverage.csv",
+   "bytes": 2366,
+   "sha256": "03c1e08d375b3c80abe05996294023c63a0bcca6132d53ee213004761264f273"
+  },
+  {
+   "name": "extrapolation.csv",
+   "bytes": 9059,
+   "sha256": "dda5956e8aca40046431fdc40a7e7512e7067b1649f2377cba092a14fbea37cc"
+  },
+  {
+   "name": "gp_initial.csv",
+   "bytes": 18967,
+   "sha256": "625b8a36920dc19ba6e1a37108d2f827ff8450c952b209f0a432ab8dfe341ff2"
+  },
+  {
+   "name": "gp_updated.csv",
+   "bytes": 18959,
+   "sha256": "ae5d40fd3f8a1b0ef4c3f6464438a32516b708c078ed4725764088a880db389d"
+  },
+  {
+   "name": "kernel_comparison.csv",
+   "bytes": 884,
+   "sha256": "3fe30fb881ebb5eca58bd3ecb1eccd59cbc98abe6a3f842b04e67b9db7a111d0"
+  },
+  {
+   "name": "kernel_curves.csv",
+   "bytes": 10875,
+   "sha256": "676e996d3fb16aee50cad7c977599ecfa2a786cf86d636bf9eb9998490e0dde9"
+  },
+  {
+   "name": "lml.csv",
+   "bytes": 307,
+   "sha256": "40537d32806301af9d68fbcc6699da32f0e2b72e3d881979b6a5309350b313d1"
+  },
+  {
+   "name": "lml.json",
+   "bytes": 727,
+   "sha256": "5a227fb18aa72a812598aab2bf331966b89da148641133e32d97dd0a2c94338f"
+  },
+  {
+   "name": "mismatch.csv",
+   "bytes": 15674,
+   "sha256": "6c29de7f8bd8b10880d0793c62b8a5758992ae0a45680fecb79349fe529fb9c7"
+  },
+  {
+   "name": "noise_comparison.csv",
+   "bytes": 644,
+   "sha256": "4a6eea74d9d8fec0265d092546745d2eaec242afea82cce5fe5e09e24cceb994"
+  },
+  {
+   "name": "samples_posterior.csv",
+   "bytes": 4264,
+   "sha256": "91afcec848a711d0ca70c7f88a3a069513b81a6e757080887f96b465a1fa007b"
+  },
+  {
+   "name": "samples_prior.csv",
+   "bytes": 3531,
+   "sha256": "bcde00894d83b358d5f7f486703039c0c268d614d18b34b484b240024d680237"
+  },
+  {
+   "name": "sensitivity_curves.csv",
+   "bytes": 46249,
+   "sha256": "20acd10e25d7d2596d2953735fe740b1bd350563392af053f480b63ee6dde2e3"
+  },
+  {
+   "name": "summary.json",
+   "bytes": 8368,
+   "sha256": "e3822d55734781795a6364015c05af556347cab8a1cbfa80d9d2ca24e72af928"
+  }
+ ],
+ "environment": {
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dtype": "float64"
+ },
+ "command": "python.exe code/run.py --out ..\\..\\tmp\\ppt_v4\\workbuddy\\lec13\\final06\\formal",
+ "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第13讲 贝叶斯推断高斯过程与不确定性",
+ "started_at": "2026-10-28T23:55:21.525989+08:00",
+ "finished_at": "2026-10-28T23:55:21.782419+08:00",
+ "elapsed_seconds": 0.25646649999544024,
+ "failures": [],
+ "manual_modifications": [],
+ "isolation": "私有暂存后一次 rename 发布；目标必须不存在"
+}

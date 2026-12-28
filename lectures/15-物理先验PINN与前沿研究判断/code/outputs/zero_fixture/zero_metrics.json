@@ -1,0 +1,25 @@
+{
+ "role": "analytical failure test function v=0; NOT a training result",
+ "theta": "all zeros (65)",
+ "metrics": {
+  "interior_pde_rms_K_per_s": 0.0,
+  "interior_pde_maxabs_K_per_s": 0.0,
+  "interior_pde_rms_dimensionless": 0.0,
+  "interior_pde_maxabs_dimensionless": 0.0,
+  "interior_ref_rmse_K": 9.338866783073874,
+  "interior_ref_maxabs_K": 19.535497893896036,
+  "interior_relative_L2": 1.0,
+  "ic_rmse_K": 14.48116411034038,
+  "ic_maxabs_K": 19.986656967404787,
+  "bc_left_rmse_K": 0.0,
+  "bc_left_maxabs_K": 0.0,
+  "bc_right_rmse_K": 0.0,
+  "bc_right_maxabs_K": 0.0,
+  "bc_all_rmse_K": 0.0,
+  "bc_all_maxabs_K": 0.0,
+  "n_interior": 861,
+  "n_ic": 41,
+  "n_bc": 42
+ },
+ "note": "PDE 与 BC 恰为 0，但 IC 误差为 20*sin(pi*xi)，不能据此称模型学会了解"
+}

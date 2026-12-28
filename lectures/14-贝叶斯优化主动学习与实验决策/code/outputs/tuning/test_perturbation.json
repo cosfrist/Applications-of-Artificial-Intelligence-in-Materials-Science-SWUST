@@ -1,0 +1,8 @@
+{
+ "selection_lambda": 0.0,
+ "dev_predictions_unchanged": true,
+ "test_mse_original": 0.004140160771227445,
+ "test_mse_perturbed": 0.0435495879431404,
+ "delta_test_mse": 0.03940942717191295,
+ "note": "只改最终 test 指标；trial/选择/开发预测不变"
+}

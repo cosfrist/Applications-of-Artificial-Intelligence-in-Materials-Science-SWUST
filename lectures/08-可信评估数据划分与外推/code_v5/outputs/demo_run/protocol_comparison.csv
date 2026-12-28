@@ -1,0 +1,5 @@
+﻿protocol,model,n,pooled_mae,rmse,r2,macro_formula_mae,n_formula
+random,mean,379,1.3318,1.7260,-0.0099,1.8162,14
+random,ridge,379,0.7580,0.9605,0.6872,0.9348,14
+group,mean,379,1.3661,1.7926,-0.0894,1.8782,14
+group,ridge,379,1.2768,1.5259,0.2107,1.3021,14

@@ -1,0 +1,142 @@
+{
+  "protocol_version": "lec13-gp-v1",
+  "lecture": 13,
+  "title": "贝叶斯推断、高斯过程与不确定性",
+  "frozen_design": {
+    "task_path": "教学文件/第13讲-Codex设计与WorkBuddy制作任务书-V5.md",
+    "task_sha256": "60c0ee296720a1f143f79d135dc38704d0f6e64a48700f35cf50b0ad5eac5d71",
+    "task_bytes": 25604,
+    "frozen_before_any_gp_run": true,
+    "rule": "本文件为任务书第4节的同版转写；任何数值运行前写定，不得据结果改 seed/观测/核/网格/噪声"
+  },
+  "numeric": {
+    "dtype": "float64",
+    "z95": 1.959963984540054,
+    "tau_rule": "1e-10 * max(1, sigma_f**2)",
+    "jitter_rule": "sigma_f**2 * [1e-12, 1e-10, 1e-8] 依次尝试，超过上限拒绝",
+    "negative_variance_rule": "特征值/方差低于 -tau 报错；仅 [-tau, 0) 裁剪为 0 并记录 max 与数量",
+    "psd_rule": "对称残差在 tau 内对称化，否则报错"
+  },
+  "conjugate": {
+    "theta_prior": {"mean": 0.5, "std": 0.2, "variance": 0.04},
+    "observation": {"model": "y|theta ~ N(theta, 0.1**2)", "std": 0.1, "variance": 0.01},
+    "observations": [
+      {"order": 1, "id": "y1", "value": 0.7},
+      {"order": 2, "id": "y2", "value": 0.55}
+    ],
+    "units": "无量纲教学性能水平",
+    "report": ["posterior_mean", "posterior_variance", "posterior_std", "ci95", "predictive_mean", "predictive_variance", "predictive_ci95", "evidence_density_y1"]
+  },
+  "data": {
+    "seed": 202613,
+    "true_sigma": 0.08,
+    "true_function": "f(x) = 0.4 + 0.6*sin(2*pi*x) + 0.3*x",
+    "x_unit": "无量纲工艺坐标 [0,1]",
+    "temperature_map": "T = 400 + 200*x (degC)，预先给定，不参与模型拟合/标准化",
+    "output_role": "无量纲性能代理，不是 eV / DFT / 实测带隙 / 器件 PCE",
+    "rng_call_order": "先生成 6 个 standard_normal（初始5 + 新增1），再生成 101 个 standard_normal（诊断新观测）",
+    "training_initial": {
+      "ids": ["O01", "O02", "O03", "O04", "O05"],
+      "x": [0.10, 0.25, 0.50, 0.75, 0.90],
+      "role": "training_initial"
+    },
+    "new_observation": {"id": "O06", "x": 0.60, "role": "new_observation", "policy": "预定课堂新增教学观测，非最优采集或真实实验"},
+    "diagnostic_grid": {
+      "ids": "D000-D100",
+      "rule": "x_j = j/100, j = 0..100",
+      "n": 101,
+      "role": "diagnostic_grid",
+      "labels": "f_grid 为真函数；y_new_grid = f_grid + 0.08*eps_grid 为独立新带噪观测；不是封存泛化 test，不用于核选择"
+    },
+    "files": {
+      "training_initial": "code/data/training_initial.csv",
+      "new_observation": "code/data/new_observation.csv",
+      "diagnostic_grid": "code/data/diagnostic_grid.csv"
+    },
+    "columns": ["id", "source_row", "role", "x", "T_degC", "y", "true_f", "noise_eps", "noise_std"]
+  },
+  "gp": {
+    "mean": 0.5,
+    "mean_policy": "固定均值，不拟合、不中心化标签",
+    "x_policy": "直接使用 [0,1]，不做全数据缩放",
+    "kernel_main": "rbf",
+    "sigma_f": 0.8,
+    "sigma_f_variance": 0.64,
+    "length_scale": 0.2,
+    "sigma_n": 0.08,
+    "sigma_n_variance": 0.0064,
+    "kernel_definitions": {
+      "rbf": "k(x,x') = sigma_f**2 * exp(-(x-x')**2 / (2*length_scale**2))",
+      "matern32": "k(x,x') = sigma_f**2 * (1 + sqrt(3)*r/length_scale) * exp(-sqrt(3)*r/length_scale)"
+    }
+  },
+  "sensitivity": {
+    "base": {"mean": 0.5, "sigma_f": 0.8, "sigma_n": 0.08, "length_scale": 0.2, "kernel": "rbf"},
+    "kernel": {
+      "rbf_length_scales": [0.08, 0.2, 0.6],
+      "matern32_length_scale": 0.2,
+      "fixed": {"sigma_f": 0.8, "sigma_n": 0.08}
+    },
+    "noise": {
+      "sigma_n": [0.02, 0.08, 0.20],
+      "fixed": {"kernel": "rbf", "length_scale": 0.2, "sigma_f": 0.8}
+    },
+    "report_schemes": "main_initial, main_updated, 6 个唯一敏感性方案（RBF 0.08/0.2/0.6、Matern32 0.2、噪声 0.02/0.20；RBF 0.2 与主方案共用）"
+  },
+  "samples": {
+    "grid_n": 51,
+    "x_rule": "x_j = j/50, j = 0..50",
+    "count": 3,
+    "seeds": {"prior": 20261301, "posterior": 20261302},
+    "eigh_rule": "对称协方差 eigh；小负特征值仅在 tau 内置 0 并记录数量与最大值；采样不加物理噪声",
+    "label": "模型抽样，不是真实材料曲线"
+  },
+  "oracle": {
+    "mean": 0.0,
+    "sigma_f": 1.0,
+    "length_scale": 1.0,
+    "sigma_n": 0.5,
+    "kernel": "rbf",
+    "X": [[0.0]],
+    "y": [1.0],
+    "points": [0.0, 1.0],
+    "expected": {
+      "at_0": {"latent_mean": 0.8, "latent_variance": 0.2, "future_variance": 0.45},
+      "at_1": {"r": "exp(-0.5)", "latent_mean": "0.8*r", "latent_variance": "1 - 0.8*r**2"}
+    },
+    "two_point": {"X": [[0.0], [1.0]], "y": [1.0, -1.0], "method": "2x2 行列式手算，不用同一 solve 自证"}
+  },
+  "mismatch": {
+    "jump": 0.7,
+    "jump_at": 0.58,
+    "function": "f_jump(x) = f(x) + 0.7 * I(x >= 0.58)",
+    "same_points": true,
+    "same_eps": true,
+    "model": {"kernel": "rbf", "length_scale": 0.6, "sigma_f": 0.8, "sigma_n": 0.02, "mean": 0.5},
+    "true_sigma": 0.08,
+    "band_region": [0.50, 0.70]
+  },
+  "extrapolation": {"x_min": -0.5, "x_max": 1.5, "n": 101, "model": "main_updated", "note": "仅均值/variance，无实测标签；高方差不等于可靠 OOD 识别"},
+  "lml": {
+    "formula": "-0.5*r^T*alpha - sum(log(diag(L))) - 0.5*n*log(2*pi)",
+    "candidates": [0.08, 0.2, 0.6],
+    "kernel": "rbf",
+    "fixed": {"sigma_f": 0.8, "sigma_n": 0.08},
+    "training_set": "updated 6 points",
+    "tie_rule": "精确平局按 [0.08, 0.2, 0.6] 顺序"
+  },
+  "coverage": {
+    "z": 1.959963984540054,
+    "objects": ["latent_f_grid", "future_y_new_grid"],
+    "denominator": 101,
+    "rule": "固定网格、单条确定函数、一次噪声实现的诊断比例；不是总体95%保证，也不是联合同时带",
+    "metrics": ["covered", "coverage_ratio", "mean_width", "mae", "rmse"]
+  },
+  "policies": {
+    "zero_noise_duplicate": "σ_n=0 且重复输入一律拒绝（不论 y 是否一致）",
+    "positive_noise_duplicate": "σ_n>0 允许重复位置，ID 仍须唯一",
+    "role_isolation": "fit 只读 training_initial；诊断文件不参与训练/核选择",
+    "jitter": "仅训练数值稳定化，不当测量噪声；不向未来再加，不重复训练噪声",
+    "selection": "核/超参只用训练边际似然或训练数据；诊断标签不参与"
+  }
+}

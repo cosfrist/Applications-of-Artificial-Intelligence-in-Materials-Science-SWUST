@@ -1,0 +1,406 @@
+{
+ "protocol_version": "lec14-bo-v1",
+ "frozen_at": "2026-10-29T04:11:19.797527+08:00",
+ "frozen_design": {
+  "task_path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\教学文件\\第14讲-Codex设计与WorkBuddy制作任务书-V5.md",
+  "task_sha256": "6746fd47314c976c89f0168c1bdc9a52f07844bc425eb5cf8abbc223ed407109",
+  "task_bytes": 31696,
+  "numerical_results_seen": false,
+  "formal_authoring": "WorkBuddy desktop",
+  "pages": 56
+ },
+ "identity": {
+  "lecture": 14,
+  "title": "贝叶斯优化、主动学习与实验决策",
+  "task_identity": "薄膜工艺教学合成性能代理",
+  "not_claimed": [
+   "PCE",
+   "eV",
+   "真实实验",
+   "DFT",
+   "NOMAD 拼接"
+  ],
+  "units": {
+   "x": "无量纲工艺坐标",
+   "T": "°C",
+   "f_y": "无量纲代理",
+   "cost": "教学成本单位"
+  }
+ },
+ "candidates": {
+  "ids": "C000—C040",
+  "n": 41,
+  "index_rule": "i=0..40, x=i/40",
+  "x_rule": "i/40",
+  "T_rule": "400+200*x",
+  "feasible_T_min": 420,
+  "feasible_T_max": 580,
+  "feasible_ids": [
+   "C004",
+   "C005",
+   "C006",
+   "C007",
+   "C008",
+   "C009",
+   "C010",
+   "C011",
+   "C012",
+   "C013",
+   "C014",
+   "C015",
+   "C016",
+   "C017",
+   "C018",
+   "C019",
+   "C020",
+   "C021",
+   "C022",
+   "C023",
+   "C024",
+   "C025",
+   "C026",
+   "C027",
+   "C028",
+   "C029",
+   "C030",
+   "C031",
+   "C032",
+   "C033",
+   "C034",
+   "C035",
+   "C036"
+  ],
+  "n_feasible": 33,
+  "public_features": [
+   "id",
+   "source_row",
+   "x",
+   "T",
+   "feasible",
+   "unit_cost"
+  ],
+  "oracle_columns": [
+   "id",
+   "x",
+   "T",
+   "f",
+   "eps",
+   "y",
+   "feasible"
+  ]
+ },
+ "oracle": {
+  "f_rule": "0.4 + 0.6*sin(2*pi*x) + 0.3*x",
+  "noise_std": 0.08,
+  "noise_seed": 202614,
+  "noise_draw": "default_rng(202614).standard_normal(41) 按 C000→C040 顺序一次生成",
+  "y_rule": "f + 0.08*eps",
+  "single_realization": true,
+  "visibility": "oracle 文件仅供服务与事后评估器；策略接口不接收未查询标签；学生离线包可人为打开，不宣称密码学保密"
+ },
+ "initial_designs": [
+  {
+   "group": 1,
+   "ids": [
+    "C004",
+    "C020",
+    "C036"
+   ],
+   "random_seed": 20261401
+  },
+  {
+   "group": 2,
+   "ids": [
+    "C006",
+    "C018",
+    "C032"
+   ],
+   "random_seed": 20261402
+  },
+  {
+   "group": 3,
+   "ids": [
+    "C008",
+    "C022",
+    "C034"
+   ],
+   "random_seed": 20261403
+  },
+  {
+   "group": 4,
+   "ids": [
+    "C010",
+    "C024",
+    "C030"
+   ],
+   "random_seed": 20261404
+  },
+  {
+   "group": 5,
+   "ids": [
+    "C011",
+    "C026",
+    "C035"
+   ],
+   "random_seed": 20261405
+  }
+ ],
+ "budget": {
+  "requests_per_strategy": 12,
+  "initial_requests": 3,
+  "adaptive_requests": 9,
+  "unit_cost": 1,
+  "total_budget": 12,
+  "charged_includes": [
+   "initial",
+   "failed"
+  ],
+  "pending_holds_budget": true,
+  "failure_charged": true,
+  "failure_trains": false,
+  "auto_retry": false
+ },
+ "service": {
+  "predeclared_failure_ids": [
+   "C012"
+  ],
+  "failure_reason": "预冻教学服务失败（不产生标签、不自动重试）",
+  "delay_ticks": {
+   "C028": 2,
+   "default": 1
+  },
+  "tick_rule": "request_tick=t 记 pending 并扣费；available_tick=t+delay 才记录标签/失败；串行等待，下一 request_tick=available_tick+1",
+  "fixture_ids": [
+   "C012",
+   "C028"
+  ],
+  "fixture_note": "强制 fixture 即使自然策略未选到也实跑，分列，不并入主公平曲线"
+ },
+ "strategies": [
+  "ucb",
+  "ei",
+  "pi",
+  "random"
+ ],
+ "random_policy": {
+  "rng": "numpy.random.default_rng(seed)",
+  "seed_source": "每组预冻 random_seed",
+  "rule": "当前 eligible 的 ID 升序列表，rng.integers(len(pool)) 取索引；每次自适应选择只消耗一次 RNG；初始不消耗",
+  "no_global_state": "不使用 np.random 全局状态"
+ },
+ "gp": {
+  "mean": 0.5,
+  "sigma_f": 0.8,
+  "sigma_f_var": 0.64,
+  "length_scale": 0.2,
+  "sigma_n": 0.08,
+  "sigma_n_var": 0.0064,
+  "kernel": "rbf",
+  "cholesky": true,
+  "jitter_base": "sigma_f^2",
+  "jitter_scales": [
+   1e-12,
+   1e-10,
+   1e-08
+  ],
+  "jitter_note": "只做数值稳定；失败后按 0→1e-12→1e-10→1e-8 有界递增，记录实际值；不当物理噪声、不重复加到 future var",
+  "tau": "1e-10*max(1, sigma_f^2)",
+  "future_var": "var_f + sigma_n^2（只加一次）",
+  "inherit": "数值核继承第13讲已核 lec13_core.py，本讲独立命名并保留来源与字节指纹；不改第13讲源文件"
+ },
+ "acquisition": {
+  "maximize": true,
+  "utility": "u=y；最小化时 u=-y（mu 取反，std 不变）",
+  "ucb": "mu + kappa*sigma",
+  "lcb": "mu - kappa*sigma，取 argmin",
+  "kappa": 2.0,
+  "ei_xi": 0.01,
+  "xi_note": "xi 是改进裕量（输出单位），不是观测噪声 std",
+  "incumbent": "b=max_{已 available 成功 ID} mu_t(x_i)（当前后验均值在已测点中的最大值，随重新拟合可变）",
+  "best_observed_y_separate": true,
+  "h_rule": "h=b+xi",
+  "delta_rule": "Delta=mu-h（必须先算 h 再相减，不得重排为 mu-b-xi）",
+  "ei": "Delta*Phi(z)+sigma*phi(z), z=Delta/sigma",
+  "pi": "Phi(z)",
+  "zero_sigma": {
+   "threshold": 1e-12,
+   "ei": "max(Delta,0)",
+   "pi": "1[Delta>0]（相等为 0）",
+   "ucb": "mu"
+  },
+  "erfc_tail": "尾部用 erfc 计算 Phi(z)，避免 1+erf 负尾抵消",
+  "tie_abs_tol": 1e-12,
+  "tie_rule": "分数与最大值绝对差 ≤1e-12 的候选中取字典序最小 ID；保留真实分数，不按展示取整选点"
+ },
+ "objective": {
+  "mode": "maximize",
+  "utility": "y",
+  "pool": "feasible C004—C036"
+ },
+ "metrics": {
+  "axis": "累计已收费请求/成本（含 3 初始与失败），0—12",
+  "best_curve": "每个请求完成后取最大已 available y；失败保持；pending 无新标签；第 0 次为 null",
+  "regret": "response_simple_regret = y_pool_max - best_observed_y",
+  "regret_pool": "feasible C004—C036 除 C012",
+  "aggregate": "5 组 mean / sample sd (ddof=1) / median / min / max；分母为 5，不作显著性宣称",
+  "no_latent_regret": "初版不报 latent regret，避免混算"
+ },
+ "pareto": {
+  "objectives": {
+   "strength": {
+    "direction": "maximize",
+    "unit": "MPa",
+    "teaching_synthetic": true
+   },
+   "cost": {
+    "direction": "minimize",
+    "unit": "教学成本单位",
+    "teaching_synthetic": true
+   }
+  },
+  "points": [
+   [
+    "P1",
+    500,
+    2
+   ],
+   [
+    "P2",
+    600,
+    3
+   ],
+   [
+    "P3",
+    550,
+    4
+   ],
+   [
+    "P4",
+    650,
+    5
+   ],
+   [
+    "P5",
+    600,
+    3
+   ],
+   [
+    "P6",
+    700,
+    7
+   ]
+  ],
+  "hard_constraint": "cost <= 5（先排 P6）",
+  "dominance": "a 支配 b 当 strength_a>=strength_b 且 cost_a<=cost_b 且至少一项严格",
+  "tolerance": 0.0,
+  "duplicates_kept": [
+   "P2",
+   "P5"
+  ],
+  "front_expected": [
+   "P1",
+   "P2",
+   "P4",
+   "P5"
+  ],
+  "p3_dominated_by": [
+   "P2",
+   "P5"
+  ],
+  "hypervolume": "仅补充：有限参考点与已知方向；不实现为全员任务"
+ },
+ "tuning": {
+  "name": "NumPy 验证隔离协议复现",
+  "not_optuna": "本机无 Optuna，不安装；不称已跑 TPE/GP sampler",
+  "n_rows": 60,
+  "ids": "H000—H059",
+  "groups": 20,
+  "rows_per_group": 3,
+  "row_rule": "row=3g+r, g=0..19, r=0..2",
+  "x_rule": "row/59",
+  "y_rule": "0.5 + 1.2x - 0.7x^2 + 0.05*eps",
+  "noise_seed": 20261499,
+  "noise_draw": "default_rng(20261499).standard_normal(60) 一次生成",
+  "features": [
+   "x",
+   "x^2"
+  ],
+  "dev_groups": [
+   0,
+   15
+  ],
+  "dev_rows": 48,
+  "test_groups": [
+   16,
+   19
+  ],
+  "test_rows": 12,
+  "folds": 4,
+  "fold_rule": "g % 4 = k；每折验证 12 行/4 组、训练 36 行/12 组（开发 48 行/16 组）",
+  "scaler": "每折只在 36 训练行计算两列均值/总体 std (ddof=0)，y 均值",
+  "ridge": "截距不惩罚；lambda=0 用 lstsq 防病态",
+  "lambdas": [
+   0,
+   0.001,
+   0.01,
+   0.1,
+   1,
+   10
+  ],
+  "fits_cv": 24,
+  "fits_final_refit": 1,
+  "fits_total": 25,
+  "objective": "四折 MSE 等权平均最小化",
+  "tie_abs_tol": 1e-12,
+  "tie_rule": "按 trial 顺序（lambda 列表顺序）取先",
+  "test_once": "选定 lambda 冻结后，用开发 48 重拟合 scaler/模型，最终 test 12 只评一次",
+  "perturbation": "独立扰动 test 标签不改变 trial/选择/开发预测，只改变最终 test 指标",
+  "cost_unit": "每次折拟合/最终重拟合费用 1；test 评价不计训练拟合"
+ },
+ "manual_fill": {
+  "schema": [
+   "request_id",
+   "candidate_id",
+   "measurement_id",
+   "status",
+   "request_tick",
+   "available_tick",
+   "value",
+   "unit",
+   "cost",
+   "source",
+   "operator_verified",
+   "note"
+  ],
+  "statuses": [
+   "pending",
+   "available",
+   "failed"
+  ],
+  "rules": [
+   "ID/候选一致",
+   "时间顺序 request<=available",
+   "available 才有有限 y 与单位",
+   "pending/failed 无 y",
+   "failed 原因保留",
+   "只有 validated available 才训练",
+   "改值留修订来源",
+   "重复 measurement_id 拒绝"
+  ],
+  "fixtures": "data/manual_fill_legal.csv 与 data/manual_fill_bad.csv，输出真实验证结果",
+  "not_new_experiment": "流程演示，不是新实验验证"
+ },
+ "deliverables": {
+  "pages": 56,
+  "main_pages": "P1—50",
+  "supplement_pages": "P51—56",
+  "minutes": {
+   "read_nav": 12,
+   "constraints_pareto": 8,
+   "acquisition": 20,
+   "independent": 30,
+   "optuna": 10,
+   "engineering": 10
+  }
+ }
+}

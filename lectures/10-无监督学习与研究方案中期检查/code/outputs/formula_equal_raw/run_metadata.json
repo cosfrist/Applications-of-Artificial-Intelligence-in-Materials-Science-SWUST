@@ -1,0 +1,82 @@
+{
+  "lecture": "第10讲 无监督学习与研究方案中期检查",
+  "protocol_version": "v1",
+  "generated_at_utc": "2026-10-23T10:43:54Z",
+  "generated_at_beijing": "2026-10-23 18:43:54 +0800",
+  "mode": "formula_equal",
+  "mode_code": 1,
+  "scale": "raw",
+  "scale_code": 0,
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "versions_note": "NumPy 跨版本只承诺数值容差与分区等价，不承诺逐字节一致",
+  "data": {
+    "nomad_snapshot.csv": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3",
+    "element_properties.csv": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce",
+    "data_dir": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第10讲 无监督学习与研究方案中期检查\\code\\data"
+  },
+  "n_records_total": 379,
+  "n_formula": 14,
+  "n_fit": 14,
+  "fit_scope": "14 个 formula 字典序首条、每式等权（仅作输入权重敏感性对照）",
+  "fit_entry_ids_head": [
+    "kkFt2kZqo02HgR_ruX_eerN--5pq",
+    "GIElKFad1JJePQ6b9poSjECFXdzq",
+    "R37Jqn_cqttAet7SI6gtsjtoC2ae",
+    "oz1IbUGNsNQVdBUqBDglZJjmJWB5",
+    "ftfuqjZk7mQMJ2lA4luMVNiMdgB-"
+  ],
+  "fit_entry_ids_count": 14,
+  "display_projection_note": "formula_projection.csv / pca_figure_points.csv 为 14 个化学式展示坐标；全部 fit 行的 score 在 scores.csv，全部成员 label 在 assignments.csv",
+  "feature_names": [
+    "mean_Z",
+    "var_Z",
+    "mean_EN",
+    "range_EN"
+  ],
+  "feature_names_zh": [
+    "平均原子序数 mean_Z",
+    "原子序数加权方差 var_Z",
+    "平均电负性 mean_EN",
+    "电负性极差 range_EN"
+  ],
+  "feature_order": "固定，不因数据或标签调整",
+  "mu": [
+    20.25238095238095,
+    72.67015873015873,
+    2.1791428571428573,
+    0.9371428571428572
+  ],
+  "sigma": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "sigma_ddof": null,
+  "zero_sigma_columns": [],
+  "transform": "A = X - mu（仅中心化）",
+  "precision_note": "μ/σ 等模型量保存完整 float；展示位数在 PPT/讲义中另行格式化",
+  "band_gap": {
+    "used_for_fit": false,
+    "used_for_column_selection": false,
+    "used_for_k": false,
+    "used_for_seed": false,
+    "note": "band_gap 已是 eV 计算带隙，本讲不参与任何 fit/选择；如需着色仅为事后描述"
+  },
+  "k": 3,
+  "n_init": 20,
+  "max_iter": 300,
+  "seed": {
+    "base": 10010,
+    "scheme": "SeedSequence([10010, mode_code, scale_code, r])"
+  },
+  "timings_sec": {
+    "load_data_sec": 0.01,
+    "branch_total_sec": 0.01
+  },
+  "cost_note": "单分支 CPU 离线运行，耗时见 timings_sec；无网络调用"
+}

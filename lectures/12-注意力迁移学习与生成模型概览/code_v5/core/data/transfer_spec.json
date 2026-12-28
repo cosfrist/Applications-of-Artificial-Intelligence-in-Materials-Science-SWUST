@@ -1,0 +1,45 @@
+{
+ "name": "lec12-transfer-v1",
+ "dimensionless": true,
+ "data_file": "transfer_data.csv",
+ "seeds": {
+  "data": 20261227,
+  "init": 202612
+ },
+ "n": {
+  "source": 160,
+  "target": 60,
+  "target_train": 24,
+  "target_val": 12,
+  "target_test": 24
+ },
+ "formulas": {
+  "srcA": "sin(2*x1)+0.5*x2",
+  "srcB": "sin(3*x2)-0.5*x1",
+  "target": "0.8*sin(2*x1)+0.3*x2+0.2+0.03*cos(7*x1+3*x2)"
+ },
+ "nn": {
+  "arch": "2-6-1 tanh",
+  "params": 25,
+  "init_std": 0.3,
+  "src_steps": 800,
+  "tgt_steps": 300,
+  "eta": 0.03,
+  "loss": "sum(res^2)/(2n)"
+ },
+ "ridge": {
+  "lambda": 0.01,
+  "intercept_penalized": false
+ },
+ "schemes": [
+  "mean",
+  "ridge",
+  "scratch",
+  "freeze_A",
+  "finetune_A",
+  "freeze_B",
+  "finetune_B"
+ ],
+ "selection": "val MAE, earliest step on exact tie",
+ "delta_eps": 1e-12
+}

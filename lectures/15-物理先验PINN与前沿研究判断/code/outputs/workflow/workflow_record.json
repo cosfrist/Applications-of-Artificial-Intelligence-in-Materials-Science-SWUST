@@ -1,0 +1,199 @@
+{
+ "task": "为诊断输出增加 K/s 列且保持冻结物理/划分",
+ "acceptance": [
+  "K/s 列存在",
+  "861 行",
+  "逐行 r_K_per_s = 20*R（t0=1 s）",
+  "不改协议/点表/权重"
+ ],
+ "fixture_role": "教学构造；bad 版故意漏 20/t0 尺度，用于课堂审查，不是真实科研失败",
+ "input_weights": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json",
+  "bytes": 1868,
+  "sha256": "8f817e076bc3fe19c009076fc594b72fe7ba2a1b4701d0695df6ab0db0c37be7"
+ },
+ "protocol_sha256": "5e9721e3c0a1f11a0ee91adc19633040ec0b2643582b4f3317165dbab59f2c00",
+ "data_points": [
+  {
+   "path": "data/diagnostic_bc.csv",
+   "sha256": "00c90b1f32eb5bbd2d2e536f3f537c2f000cae107514342ed257fc8d1462a6aa"
+  },
+  {
+   "path": "data/diagnostic_ic.csv",
+   "sha256": "428a01b959076ed7ea108029604f74678c7c377579113aa0c9fa6a90facdef2b"
+  },
+  {
+   "path": "data/diagnostic_interior.csv",
+   "sha256": "6c81a9f7e76fb8df2355d5ab2cfd7395319c22160701d840ae8b72bc79ee335e"
+  },
+  {
+   "path": "data/training_points.csv",
+   "sha256": "72d3b4bd12e7d1682aecc7164bbf8a2e4042b4520175589c5bc1b4349589aabb"
+  }
+ ],
+ "runs": {
+  "before": {
+   "source": {
+    "path": "workflow_fixture/before/diagnose_export.py",
+    "bytes": 2478,
+    "sha256": "0ab4a4d14220546dad80ce719e9218750197fec0abd9e163637f5a1861ab6611"
+   },
+   "run": {
+    "command": "C:\\Python314\\python.exe -X utf8 \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\before\\diagnose_export.py\" --weights \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json\" --out runs/before",
+    "argv": [
+     "C:\\Python314\\python.exe",
+     "-X",
+     "utf8",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\before\\diagnose_export.py",
+     "--weights",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json",
+     "--out",
+     "runs/before"
+    ],
+    "exit": 0,
+    "stdout": [
+     "wrote runs/before/diagnostics_export.csv rows=861"
+    ],
+    "stderr": [],
+    "elapsed_s": 0.421
+   },
+   "test": {
+    "command": "C:\\Python314\\python.exe -X utf8 \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\tests\\test_export.py\" --csv runs/before/diagnostics_export.csv",
+    "argv": [
+     "C:\\Python314\\python.exe",
+     "-X",
+     "utf8",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\tests\\test_export.py",
+     "--csv",
+     "runs/before/diagnostics_export.csv"
+    ],
+    "exit": 1,
+    "stdout": [],
+    "stderr": [
+     "FAIL 缺列 ['r_K_per_s']（现有列 ['id', 'xi', 'tau', 'R']）"
+    ],
+    "elapsed_s": 0.217
+   },
+   "csv": {
+    "path": "runs/before/diagnostics_export.csv",
+    "bytes": 56735,
+    "sha256": "4ee35d96d63b8c03c55a8cb19d1d840aa97840fc53bb473413b22e19608e316f"
+   },
+   "expected": "run 0, test 1（缺 K/s 列）"
+  },
+  "after_good": {
+   "source": {
+    "path": "workflow_fixture/after_good/diagnose_export.py",
+    "bytes": 2542,
+    "sha256": "a37d2989f3ba827b226b9cc912299509e35720dee90abcca6077a88794cf39c2"
+   },
+   "run": {
+    "command": "C:\\Python314\\python.exe -X utf8 \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\after_good\\diagnose_export.py\" --weights \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json\" --out runs/after_good",
+    "argv": [
+     "C:\\Python314\\python.exe",
+     "-X",
+     "utf8",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\after_good\\diagnose_export.py",
+     "--weights",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json",
+     "--out",
+     "runs/after_good"
+    ],
+    "exit": 0,
+    "stdout": [
+     "wrote runs/after_good/diagnostics_export.csv rows=861"
+    ],
+    "stderr": [],
+    "elapsed_s": 0.429
+   },
+   "test": {
+    "command": "C:\\Python314\\python.exe -X utf8 \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\tests\\test_export.py\" --csv runs/after_good/diagnostics_export.csv",
+    "argv": [
+     "C:\\Python314\\python.exe",
+     "-X",
+     "utf8",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\tests\\test_export.py",
+     "--csv",
+     "runs/after_good/diagnostics_export.csv"
+    ],
+    "exit": 0,
+    "stdout": [
+     "PASS rows=861 max_abs_diff=0"
+    ],
+    "stderr": [],
+    "elapsed_s": 0.212
+   },
+   "csv": {
+    "path": "runs/after_good/diagnostics_export.csv",
+    "bytes": 73864,
+    "sha256": "f79005b1b506de9679ecd01fefbbd7a03e182b3f56f15cdf7adb9bf714e93611"
+   },
+   "expected": "run 0, test 0"
+  },
+  "after_bad": {
+   "source": {
+    "path": "workflow_fixture/after_bad/diagnose_export.py",
+    "bytes": 2599,
+    "sha256": "de71473a8a63f7ca77087f5bddc0bb7b9f308d6cc5a9509a624b90f82f0eef5e"
+   },
+   "run": {
+    "command": "C:\\Python314\\python.exe -X utf8 \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\after_bad\\diagnose_export.py\" --weights \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json\" --out runs/after_bad",
+    "argv": [
+     "C:\\Python314\\python.exe",
+     "-X",
+     "utf8",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\after_bad\\diagnose_export.py",
+     "--weights",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\outputs\\train\\weights\\step5000_balanced.json",
+     "--out",
+     "runs/after_bad"
+    ],
+    "exit": 0,
+    "stdout": [
+     "wrote runs/after_bad/diagnostics_export.csv rows=861"
+    ],
+    "stderr": [],
+    "elapsed_s": 0.437
+   },
+   "test": {
+    "command": "C:\\Python314\\python.exe -X utf8 \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\tests\\test_export.py\" --csv runs/after_bad/diagnostics_export.csv",
+    "argv": [
+     "C:\\Python314\\python.exe",
+     "-X",
+     "utf8",
+     "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\workflow_fixture\\tests\\test_export.py",
+     "--csv",
+     "runs/after_bad/diagnostics_export.csv"
+    ],
+    "exit": 1,
+    "stdout": [],
+    "stderr": [
+     "FAIL r_K_per_s != 20*R，max abs diff 3.17454（行 D0848）"
+    ],
+    "elapsed_s": 0.216
+   },
+   "csv": {
+    "path": "runs/after_bad/diagnostics_export.csv",
+    "bytes": 74989,
+    "sha256": "8b6b61abf4f90974cf57dd296f96b9310591c9c945728e4fedeff172cae0a763"
+   },
+   "expected": "run 0, test 1（数值漏 20/t0；不是运行失败）"
+  }
+ },
+ "diffs": {
+  "before_to_bad.diff": {
+   "bytes": 754,
+   "sha256": "f2c8178d5953c3d68c645539aa846753c5dce0c4134605404431c977d5f541bd"
+  },
+  "before_to_good.diff": {
+   "bytes": 697,
+   "sha256": "5183f2afd2daeaa3ea3b17b659d70cfad5e32a5ad5f4d7e362e97ede5610bdd3"
+  }
+ },
+ "tool_versions": {
+  "python": "3.14.5",
+  "numpy": "2.4.6"
+ },
+ "environment": "Windows CPU, offline, no GitHub/HPC/robot/account",
+ "limits": "测试只核列与 20 倍关系；不核 PDE 物理正确性、不核训练是否收敛"
+}

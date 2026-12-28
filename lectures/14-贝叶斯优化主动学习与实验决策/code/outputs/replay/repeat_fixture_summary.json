@@ -1,0 +1,71 @@
+{
+ "rows": [
+  {
+   "sample_id": "S020",
+   "measurement_id": "R020-1",
+   "candidate_id": "C020",
+   "x": "0.5",
+   "T": "500",
+   "unit": "无量纲代理",
+   "y": "0.58",
+   "cost": "1",
+   "request_tick": "0",
+   "available_tick": "1",
+   "same_condition": "1"
+  },
+  {
+   "sample_id": "S020",
+   "measurement_id": "R020-2",
+   "candidate_id": "C020",
+   "x": "0.5",
+   "T": "500",
+   "unit": "无量纲代理",
+   "y": "0.62",
+   "cost": "1",
+   "request_tick": "2",
+   "available_tick": "3",
+   "same_condition": "1"
+  },
+  {
+   "sample_id": "S020",
+   "measurement_id": "R020-3",
+   "candidate_id": "C020",
+   "x": "0.5",
+   "T": "500",
+   "unit": "无量纲代理",
+   "y": "0.55",
+   "cost": "1",
+   "request_tick": "4",
+   "available_tick": "5",
+   "same_condition": "1"
+  },
+  {
+   "sample_id": "S026",
+   "measurement_id": "R026-1",
+   "candidate_id": "C026",
+   "x": "0.65",
+   "T": "530",
+   "unit": "无量纲代理",
+   "y": "0.41",
+   "cost": "1",
+   "request_tick": "6",
+   "available_tick": "7",
+   "same_condition": "0"
+  }
+ ],
+ "same_condition_n": 3,
+ "same_candidate": [
+  "C020"
+ ],
+ "same_x_T": [
+  [
+   "0.5",
+   "500"
+  ]
+ ],
+ "mean": 0.5833333333333334,
+ "sd_ddof1": 0.035118845842842444,
+ "unit": "无量纲代理",
+ "cost_each": 1,
+ "note": "独立教学重复 fixture；不重抽主 oracle，不免费，不把异条件均值当真重复"
+}

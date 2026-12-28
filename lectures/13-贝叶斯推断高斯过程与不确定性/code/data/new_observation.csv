@@ -1,0 +1,2 @@
+id,source_row,role,x,T_degC,y,true_f,noise_eps,noise_std
+O06,1,new_observation,0.6,520.0,0.19015640869749273,0.2273288486245162,-0.464655499087793,0.08

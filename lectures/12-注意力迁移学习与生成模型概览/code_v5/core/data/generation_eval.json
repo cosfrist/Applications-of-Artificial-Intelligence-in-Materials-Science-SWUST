@@ -1,0 +1,18 @@
+{
+  "name": "lec12-generation-eval-v1",
+  "candidates": [
+    {"id": "g1", "label": "A", "valid": true},
+    {"id": "g2", "label": "A", "valid": true},
+    {"id": "g3", "label": "B", "valid": true},
+    {"id": "g4", "label": "C", "valid": true},
+    {"id": "g5", "label": "D", "valid": true},
+    {"id": "g6", "label": "E", "valid": true},
+    {"id": "g7", "label": null, "valid": false},
+    {"id": "g8", "label": null, "valid": false}
+  ],
+  "reference_train": ["A", "B", "Z"],
+  "label_universe": ["A", "B", "C", "D", "E", "F", "G", "H"],
+  "proxy_scores": {"C": 0.2, "D": 0.7, "E": 0.4},
+  "proxy_threshold": 0.5,
+  "unevaluated": {"stability": "未评估", "synthesizability": "未评估", "experiment": "未评估"}
+}

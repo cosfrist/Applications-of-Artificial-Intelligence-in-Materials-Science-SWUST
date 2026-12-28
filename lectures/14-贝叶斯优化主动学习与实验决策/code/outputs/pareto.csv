@@ -1,0 +1,7 @@
+id,strength_MPa,cost_unit,hard_feasible,on_front,dominated_by
+P1,500,2,1,1,
+P2,600,3,1,1,
+P3,550,4,1,0,P2|P5
+P4,650,5,1,1,
+P5,600,3,1,1,
+P6,700,7,0,0,

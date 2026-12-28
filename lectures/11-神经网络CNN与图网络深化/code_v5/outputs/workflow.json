@@ -1,0 +1,213 @@
+{
+ "schema": "lec11-run/1.1",
+ "lecture": 11,
+ "task": "core4+hw3_offline_log",
+ "entry": "run_v5.py",
+ "entry_version": "1.2.0",
+ "python": "3.14.5",
+ "numpy": "2.4.6",
+ "platform": "win32",
+ "cpu_only": true,
+ "torch_used": false,
+ "network_used": false,
+ "started_at_local": "2026-10-27T15:06:03+0800",
+ "finished_at_local": "2026-10-27T15:06:04+0800",
+ "elapsed_s": 0.167416,
+ "hw3_cpu_s": 0.052996,
+ "inputs": [
+  {
+   "path": "code_v5/core/data/chain_1d.json",
+   "bytes": 333,
+   "sha256": "f6aba04c526f334b6fc5e0f22fc8c72fbd275487beb6d1dba5030d005df80131"
+  },
+  {
+   "path": "code_v5/core/data/gnn_spec.json",
+   "bytes": 621,
+   "sha256": "df9b94b87db0ab698041b7b7cd3e13993923f46ad9d3ce3ddcdd9f6d56b1e098"
+  },
+  {
+   "path": "code_v5/core/data/lec5/graph_core.py",
+   "bytes": 27900,
+   "sha256": "ccea20e15505e9b9b6c08fa0d31e5edc70978f41d17eb535785df300c6cc11a5"
+  },
+  {
+   "path": "code_v5/core/data/lec5/chain_1d_r2p1.json",
+   "bytes": 431,
+   "sha256": "54d58ee8c3cdca21e1dfbfdb7b4e65813935033575eb87e6bc7184d4f944171d"
+  },
+  {
+   "bytes": 17578,
+   "sha256": "6ce933db74e336442d33445cf2ce5c5dcd03ca6269e1220e78c2b27c0b459f72",
+   "path": "code_v5/core/data/author/crabnet/model.py"
+  },
+  {
+   "bytes": 12084,
+   "sha256": "59b31cf673943f51cd272ab1f6d5f4574a178ef93bed6cf408632ad87b9de4f4",
+   "path": "code_v5/core/data/author/data/benchmark_data/aflow__ael_shear_modulus_vrh/test.csv"
+  },
+  {
+   "bytes": 56363,
+   "sha256": "ca0017fafc2558e8b9ca9ef11089755e7492d90797a8d38df1530b6d2ddaf1f3",
+   "path": "code_v5/core/data/author/data/benchmark_data/aflow__ael_shear_modulus_vrh/train.csv"
+  },
+  {
+   "bytes": 12106,
+   "sha256": "7b58dc465d09e1340b20a49b1c1b994d47eb8349904eb2d7487c465c3f5152b3",
+   "path": "code_v5/core/data/author/data/benchmark_data/aflow__ael_shear_modulus_vrh/val.csv"
+  },
+  {
+   "bytes": 1128,
+   "sha256": "fa5ec26308b1458d0480f897d9fa8be3afe8e436b81aa5e1d94f890864e0169b",
+   "path": "code_v5/core/data/author/LICENSE.md"
+  },
+  {
+   "bytes": 3244,
+   "sha256": "c7aaee8c92c2bd01c106e743cc18b183ac7303c940684df7086027bd85233852",
+   "path": "code_v5/core/data/author/publication_CrabNet/benchmark_rf.py"
+  },
+  {
+   "bytes": 8131,
+   "sha256": "c2f34e829d8b53774c1c8be09b461b847ba2dd2b404fb9e6427d49879ddf0160",
+   "path": "code_v5/core/data/author/publication_CrabNet/Paper_TABLE_2.py"
+  },
+  {
+   "bytes": 11352,
+   "sha256": "0a01338ccfe07b4a39b1fdf8309d1a3b3c2cbde2b5e8957fbf21683c0059f1a3",
+   "path": "code_v5/core/data/author/publication_CrabNet/retrain_rf.py"
+  },
+  {
+   "bytes": 5421,
+   "sha256": "1f12932ed3f3cbb2d89094b03ef1a0a8851228e3be7c8996f251f1c0fe3bfd0d",
+   "path": "code_v5/core/data/author/publication_CrabNet/train_crabnet.py"
+  },
+  {
+   "bytes": 46342,
+   "sha256": "f83160df8e4fd05708d9cc9940dc68b72c70b2ac607ed4e4c45323f841ab1be3",
+   "path": "code_v5/core/data/author/publication_predictions/mat2vec_benchmark__predictions/aflow__ael_shear_modulus_vrh_test_output.csv"
+  },
+  {
+   "bytes": 49004,
+   "sha256": "04415fff37f4379e7dcc4d084bf0770fc193c58288bfb0998b4f734799f27134",
+   "path": "code_v5/core/data/author/publication_predictions/mat2vec_benchmark__predictions/aflow__ael_shear_modulus_vrh_val_output.csv"
+  },
+  {
+   "bytes": 46331,
+   "sha256": "40f050a51a933ed6475f37e9f84dc61f57c1f1efe0e0150b58d428a4eb50b388",
+   "path": "code_v5/core/data/author/publication_predictions/onehot_benchmark__predictions/aflow__ael_shear_modulus_vrh_test_output.csv"
+  },
+  {
+   "bytes": 49033,
+   "sha256": "ffa204e5b4df0c38cb7cb00d27e76cf3a7ec9e8db876e48bc8c6d99734198480",
+   "path": "code_v5/core/data/author/publication_predictions/onehot_benchmark__predictions/aflow__ael_shear_modulus_vrh_val_output.csv"
+  },
+  {
+   "bytes": 25694,
+   "sha256": "e105455753ceeaf175f08221d991dd267424d62d73c6ceb4c1d5c483f16d7de8",
+   "path": "code_v5/core/data/author/publication_predictions/rf_benchmark__predictions/aflow__ael_shear_modulus_vrh_test_output.csv"
+  },
+  {
+   "bytes": 6819,
+   "sha256": "81b883664441c63c3513a4bbd7872c903c846458cb44c442d9da44b2b747624e",
+   "path": "code_v5/core/data/author/README_CrabNet.md"
+  },
+  {
+   "bytes": 11670,
+   "sha256": "d756543862ca50d0f0e366383a3f59723ad60621933bd99c4c6b1c07a8893755",
+   "path": "code_v5/core/data/author/utils/composition.py"
+  },
+  {
+   "bytes": 29767,
+   "sha256": "e845eb360c579ca79d2afd2e63193c3b48f744f69241c9796d9c0670e7fd1f2b",
+   "path": "code_v5/core/data/author/utils/utils.py"
+  }
+ ],
+ "code": [
+  {
+   "path": "code_v5/run_v5.py",
+   "bytes": 9638,
+   "sha256": "8b34b9f3e30504b33d46b5e16b9e8bd60a4ff5d8e8c24424eb14f15f36a807de"
+  },
+  {
+   "path": "code_v5/check_v5.py",
+   "bytes": 26296,
+   "sha256": "d4f8462ac8626046307ad43f6ab769a8e8eb5cdfd2736779b398990490d00226"
+  },
+  {
+   "path": "code_v5/graph_entry.py",
+   "bytes": 6402,
+   "sha256": "2297185adc907cc6827af544b202d0bcfe56f768a36a3f78cccdde91fedb532b"
+  },
+  {
+   "path": "code_v5/core/lec11_core.py",
+   "bytes": 34102,
+   "sha256": "5d6e2dcdb7f6e53a204bd2e240adea4fd4b8437d068935b4d561c4baa99fa00e"
+  },
+  {
+   "path": "code_v5/core/hw3_core.py",
+   "bytes": 14718,
+   "sha256": "e6a4db6ae07451bf6a81a30a8005374901707fbc10fdf3e8c72a781a6298be19"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "mlp_example.json",
+   "bytes": 2271,
+   "sha256": "ac0a2fec355e784ed8a16a8f31b26bdd45e0eddbf979519d1ed31baec2944e0c"
+  },
+  {
+   "name": "autodiff.json",
+   "bytes": 701,
+   "sha256": "8ab0b64abbe3fbee376f0db99678c9970db72a8a90b081c41ce3563640cc9877"
+  },
+  {
+   "name": "cnn_example.json",
+   "bytes": 1529,
+   "sha256": "5f68704bf39cd030d063c5c458be94b045279010e322bce7efeeb57d38422aeb"
+  },
+  {
+   "name": "gnn_example.json",
+   "bytes": 9159,
+   "sha256": "a00f6138f545933551b5ca5d3b1e653770ea654388e378f0c56590510ed6f05e"
+  },
+  {
+   "name": "train_curve.csv",
+   "bytes": 17749,
+   "sha256": "3ed76bbe8981657a0beb356d6177b25d9533c5e5aa03d5cfbc20d1ac68a7e30c"
+  },
+  {
+   "name": "train_summary.json",
+   "bytes": 329,
+   "sha256": "f7f2c36bf38f6ff03bb7e4fa012ee8214f6ed24d8592a84cecfacf4e4cadd080"
+  },
+  {
+   "name": "hw3_report.json",
+   "bytes": 6890,
+   "sha256": "dd87cb3e0084107ca7a5bc3a3dcec5ae8cc021c922c89a9131eb91b10e552827"
+  },
+  {
+   "name": "hw3_align.csv",
+   "bytes": 45897,
+   "sha256": "c078d7ef343f23da25030edac15e1e557695def802c460ae001d0be1567ac0c0"
+  },
+  {
+   "name": "hw3_missing.csv",
+   "bytes": 361,
+   "sha256": "f5f98c0adceaab25ada4c215c21ee27a5e832ba9967e385b51a3eaab5711502b"
+  }
+ ],
+ "counts": {
+  "train_curve_rows": 401,
+  "gnn_edges": 4,
+  "hw3_test_aligned": 732,
+  "data_files": 9
+ },
+ "acceptance": "pending_independent_review",
+ "manual_changes": [
+  "日志按唯一 formula 映射回原始 0 基行号（行号硬配只对 339）",
+  "自动微分改为完整 9 参数图并修正 sub/neg",
+  "HW3 主均值改用 drop_unary 后 3390 训练对象",
+  "日志集合必须等于过滤后集合；缺多元素记录即 exit 2",
+  "图默认边由 lattice/cutoff/frac 真实枚举；显式原/新整数边索引",
+  "参数 Wm/Ws/u/b/readout/offset 严格数值/有限/形状校验"
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "cases": [
+  {
+   "case": "A",
+   "mu": 0.6,
+   "sigma": 0.1,
+   "b": 0.5,
+   "xi": 0.01,
+   "kappa": 2.0,
+   "h": 0.51,
+   "delta": 0.08999999999999997,
+   "z": 0.8999999999999997,
+   "ucb": 0.8,
+   "ei": 0.10004311370866711,
+   "pi": 0.8159398746532405,
+   "ei_integral": 0.10004311367673689,
+   "ei_abs_err": 3.193022235503662e-11,
+   "branch": "normal",
+   "next_ucb": "B",
+   "next_ei": "A",
+   "next_pi": "C"
+  },
+  {
+   "case": "B",
+   "mu": 0.45,
+   "sigma": 0.3,
+   "b": 0.5,
+   "xi": 0.01,
+   "kappa": 2.0,
+   "h": 0.51,
+   "delta": -0.06,
+   "z": -0.2,
+   "ucb": 1.05,
+   "ei": 0.09206839075898295,
+   "pi": 0.42074029056089696,
+   "ei_integral": 0.09206839080590855,
+   "ei_abs_err": 4.692560229280218e-11,
+   "branch": "normal",
+   "next_ucb": "B",
+   "next_ei": "A",
+   "next_pi": "C"
+  },
+  {
+   "case": "C",
+   "mu": 0.55,
+   "sigma": 0.0,
+   "b": 0.5,
+   "xi": 0.01,
+   "kappa": 2.0,
+   "h": 0.51,
+   "delta": 0.040000000000000036,
+   "z": null,
+   "ucb": 0.55,
+   "ei": 0.040000000000000036,
+   "pi": 1.0,
+   "ei_integral": 0.040000000000000036,
+   "ei_abs_err": 0.0,
+   "branch": "zero_sigma",
+   "next_ucb": "B",
+   "next_ei": "A",
+   "next_pi": "C"
+  },
+  {
+   "case": "D",
+   "mu": 0.51,
+   "sigma": 0.0,
+   "b": 0.5,
+   "xi": 0.01,
+   "kappa": 2.0,
+   "h": 0.51,
+   "delta": 0.0,
+   "z": null,
+   "ucb": 0.51,
+   "ei": 0.0,
+   "pi": 0.0,
+   "ei_integral": 0.0,
+   "ei_abs_err": 0.0,
+   "branch": "zero_sigma",
+   "next_ucb": "B",
+   "next_ei": "A",
+   "next_pi": "C"
+  },
+  {
+   "case": "E",
+   "mu": 0.4,
+   "sigma": 0.0,
+   "b": 0.5,
+   "xi": 0.01,
+   "kappa": 2.0,
+   "h": 0.51,
+   "delta": -0.10999999999999999,
+   "z": null,
+   "ucb": 0.4,
+   "ei": 0.0,
+   "pi": 0.0,
+   "ei_integral": 0.0,
+   "ei_abs_err": 0.0,
+   "branch": "zero_sigma",
+   "next_ucb": "B",
+   "next_ei": "A",
+   "next_pi": "C"
+  }
+ ],
+ "checks": [
+  {
+   "name": "ei.integral_A",
+   "passed": true,
+   "detail": "formula=0.100043113709 integral=0.100043113677"
+  },
+  {
+   "name": "ei.integral_B",
+   "passed": true,
+   "detail": "formula=0.092068390759 integral=0.092068390806"
+  },
+  {
+   "name": "zero.D_ei",
+   "passed": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "zero.D_pi",
+   "passed": true,
+   "detail": "0.0"
+  },
+  {
+   "name": "zero.C_pi",
+   "passed": true,
+   "detail": "1.0"
+  },
+  {
+   "name": "zero.C_ei",
+   "passed": true,
+   "detail": "0.040000000000000036"
+  },
+  {
+   "name": "tiny.sigma_branch",
+   "passed": true,
+   "detail": "ei=np.float64(0.08999999999999997) delta=np.float64(0.08999999999999997) pi=np.float64(1.0)"
+  },
+  {
+   "name": "tiny.ucb_mu",
+   "passed": true,
+   "detail": "[0.6, 0.4]"
+  },
+  {
+   "name": "negative.argmax",
+   "passed": true,
+   "detail": "pick=n1 best=-0.1"
+  },
+  {
+   "name": "tie.smallest_id",
+   "passed": true,
+   "detail": "tied=['C002', 'C010']"
+  },
+  {
+   "name": "infeasible.excluded",
+   "passed": true,
+   "detail": "['C001']"
+  },
+  {
+   "name": "empty.pool_stop",
+   "passed": true,
+   "detail": "no eligible -> stop_reason"
+  },
+  {
+   "name": "budget.excluded",
+   "passed": true,
+   "detail": "cost > remaining -> stop"
+  },
+  {
+   "name": "reject.nan",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.neg_sigma",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.length",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.empty",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.bool_mu",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.str_mu",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.bool_sigma",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.str_sigma",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.h_overflow",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.select_tol_negative",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.select_duplicate_id",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.pareto_duplicate_id",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.pareto_tol_negative",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.select_length_mismatch",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.select_nonfinite_score",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.pareto_short_point",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.pareto_nonfinite",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.delta_overflow",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.ucb_overflow",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "reject.b_nonfinite",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "name": "pareto.duplicate_vector_kept",
+   "passed": true,
+   "detail": "['P1', 'P2', 'P4', 'P5']"
+  },
+  {
+   "name": "continuous.delta0_pi",
+   "passed": true,
+   "detail": "pi=0.5"
+  },
+  {
+   "name": "continuous.delta0_ei",
+   "passed": true,
+   "detail": "ei=0.039894228040143274"
+  },
+  {
+   "name": "inherit.normal_pdf_3args",
+   "passed": true,
+   "detail": ""
+  }
+ ],
+ "passed": 37,
+ "total": 37,
+ "note": "教学手算例，不是真实 GP 候选；EI 以独立积分核对"
+}

@@ -1,0 +1,90 @@
+{
+ "command": "python.exe code/tuning.py --out ../../tmp/ppt_v4/workbuddy/lec14/final14/T0",
+ "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code",
+ "started": "2026-10-29T09:52:02.037126+08:00",
+ "elapsed_s": 0.07435490004718304,
+ "python": "3.14.5",
+ "numpy": "2.4.6",
+ "protocol": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\protocol.json",
+  "sha256": "66fa330677004cb62c496c407fff979bc9c3999bf72ea0fab999e02fe7d5c2fc"
+ },
+ "inputs": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\tuning_dev.csv",
+   "sha256": "8c54adb826ec37184854c8f0e62030e31f31366e08bf1c446b71b21dcbcf1fb7"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\tuning_test.csv",
+   "sha256": "d663888cb0624ee5aa8bfbdfe0dcd3f762e8b01a9202067edc9561c62dc3ffe7"
+  }
+ ],
+ "code": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\tuning.py",
+   "sha256": "a3cba03ba38396110cf0ed7971cb1dc9f6c0f9af262d1e9b2f5c01e295a124b7"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\core\\lec14_core.py",
+   "sha256": "269ecb28152b45197619d4e867f69c66257088d24caab386f4da57c25941df38"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\core\\plot_svg.py",
+   "sha256": "4ab766bf0eaff30e7f8ce627b3ad3d1697346fd55e35faa61df73a9b4ff375aa"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "costs.csv",
+   "bytes": 605,
+   "sha256": "1ea7058e1e2a5ab164f098d931c960e3779a49b2f2c1e0506d7dd3be74cace58"
+  },
+  {
+   "name": "failure_fixture.json",
+   "bytes": 478,
+   "sha256": "a39877294378f2d1acee73440994178257849cd931fa0d92d75bf8dc856f7c04"
+  },
+  {
+   "name": "final_test.json",
+   "bytes": 3605,
+   "sha256": "a68d08ec1549c58384893328398c54c9c3b5908084b506c288a44ca59695aa43"
+  },
+  {
+   "name": "final_test_predictions.csv",
+   "bytes": 1079,
+   "sha256": "de30980c822e4b4dd01cfadd8c4d8fd2e77a83b5e75fff1c9d68cb80b34a9c7a"
+  },
+  {
+   "name": "folds.csv",
+   "bytes": 9238,
+   "sha256": "000b197e5321b4c7b225d3d5ae0d709e1b7fe501fdb56ff746e70909a031bb8f"
+  },
+  {
+   "name": "selection.json",
+   "bytes": 243,
+   "sha256": "e6ce7661218c4c2f4016e96ef22f6ed17326655d20f3cc36eb98b71a62bb7f14"
+  },
+  {
+   "name": "selection_seal.json",
+   "bytes": 734,
+   "sha256": "e0e4838095fbe295b18a2de3467e7008682f0303da3354bd9e990b8495688f1e"
+  },
+  {
+   "name": "test_perturbation.json",
+   "bytes": 269,
+   "sha256": "15e53b463940826faf6be5664259eb1ea744e96a5fed28bdf98bba3eb2776287"
+  },
+  {
+   "name": "trials.csv",
+   "bytes": 239,
+   "sha256": "c28db0bc0697c51091551fcccc618a20c8af833feeb89d8a774f7de1f48aaed5"
+  },
+  {
+   "name": "tuning_cv.svg",
+   "bytes": 3274,
+   "sha256": "78db7dfd93d13dd6bed10d6d87cb1d035e397dcd684d57a87f36852c9c748ab4"
+  }
+ ],
+ "failures": [],
+ "manual_changes": []
+}

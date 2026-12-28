@@ -1,0 +1,115 @@
+{
+ "command": "python.exe code/replay.py --out ../../tmp/ppt_v4/workbuddy/lec14/final14/replay",
+ "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code",
+ "started": "2026-10-29T09:52:01.353527+08:00",
+ "elapsed_s": 0.10589569993317127,
+ "python": "3.14.5",
+ "numpy": "2.4.6",
+ "protocol": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\protocol.json",
+  "sha256": "66fa330677004cb62c496c407fff979bc9c3999bf72ea0fab999e02fe7d5c2fc"
+ },
+ "meta": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\meta.json",
+  "sha256": "cc4b08192aa8f6804c0c881d509185a7d20144b957b4c65f9e68163c1ed3e79e"
+ },
+ "inputs": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\candidates.csv",
+   "sha256": "e3fad3cec6141bc134afa4a716725f14adc9a7ead69e4e55721a759924945c49"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\oracle.csv",
+   "sha256": "2636f860ebe80d13aa0db68ec7bf1283c1b307c69a0d5913d4b88cef6eaaf051"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\initial_designs.csv",
+   "sha256": "8e0ebe39c6322939ecb7b84ea28911487d61a3bfbdf0714c8c156a4106d33eef"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\repeat_fixture.csv",
+   "sha256": "be077d51015d61c052796c38363e5efb7672533426a3d9fa3229f4274370ee3a"
+  }
+ ],
+ "code": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\replay.py",
+   "sha256": "17d2d326bab0d91bdf39397050e16296080672c03934c9c63aaf20799dba3bf2"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\run.py",
+   "sha256": "540aa5601c6111e69d4df87ca6684409665b40875345dc66cdf7025739473ef5"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\core\\lec14_core.py",
+   "sha256": "269ecb28152b45197619d4e867f69c66257088d24caab386f4da57c25941df38"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\core\\lec14_data.py",
+   "sha256": "c6796d1eb2ba5c96808d756c1ea323d91e913856b781ead5ee9043d43ad5ae1c"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\core\\lec14_bo.py",
+   "sha256": "87b4024293acb60257e73d8a0c7d6dffc6fda82f68ab4d7c3d5c4fe43e45186d"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "acquisition_cases.csv",
+   "bytes": 519,
+   "sha256": "75f65d1bdf89cb40c754dfe51373b875f1f3dc6dc8445430536f3b8c28ba278c"
+  },
+  {
+   "name": "best_curves.csv",
+   "bytes": 1645,
+   "sha256": "c253c856da90752171cf68a06f918f4faedc703bbbd28e92e56bef18f38ad740"
+  },
+  {
+   "name": "campaigns.csv",
+   "bytes": 10249,
+   "sha256": "91751851c95f9f955a5ae79bd5ddc800d0e09daf542184929ec72393f15a8dfa"
+  },
+  {
+   "name": "eligible_scores.csv",
+   "bytes": 110024,
+   "sha256": "e3c7a75e69253306893a20d426d3742a9495044d8981a8e8a42834764b9dd9a4"
+  },
+  {
+   "name": "events.csv",
+   "bytes": 5792,
+   "sha256": "f06ba324a7c2ff684312e9bc52187e4f00c2d3b45c5ebe70a18fcf07b1716709"
+  },
+  {
+   "name": "fixture.csv",
+   "bytes": 273,
+   "sha256": "ce471a0d07a8d629e1f7808a8f8784a29ac7b94d568429d9cc01276dd5beb56d"
+  },
+  {
+   "name": "pareto.csv",
+   "bytes": 158,
+   "sha256": "4bfcf17bf3621bcb5ee0fe7bb8ee8402281ca8f326a8c06f6c5ed16b58221118"
+  },
+  {
+   "name": "repeat_fixture_summary.json",
+   "bytes": 1441,
+   "sha256": "51383ee9d660a5dbc12746430f67472f435dd640030b02a237c0c8e75287d993"
+  },
+  {
+   "name": "stats.csv",
+   "bytes": 1087,
+   "sha256": "cbdf170ff4ddda5030dd49ab484827ff111b9bad1501f97cea10e2e0f36aba37"
+  },
+  {
+   "name": "summary.json",
+   "bytes": 13675,
+   "sha256": "42fd14ec6478d7b00856ed42da7203d5c16b387a60bd46f2e8d4c83f20f03885"
+  },
+  {
+   "name": "teaching_state.csv",
+   "bytes": 7144,
+   "sha256": "cc6f48aea3fedb10397d1b1585ad1831d143d568cc5e5ddd3bdf49ad93a079b3"
+  }
+ ],
+ "failures": [],
+ "manual_changes": []
+}

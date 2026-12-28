@@ -1,0 +1,5 @@
+request_id,candidate_id,measurement_id,status,request_tick,available_tick,value,unit,cost,source,operator_verified,note
+R001,C004,M001,available,0,1,0.52,无量纲代理,1,L14课堂回放,yes,
+R002,C020,M002,available,2,3,0.60,无量纲代理,1,L14课堂回放,yes,
+R003,C012,M003,failed,4,5,,,1,预设服务失败,yes,教学协议预冻失败，不重试
+R004,C028,M004,pending,6,8,,,1,L14课堂回放,yes,2 tick 延迟，未出标签

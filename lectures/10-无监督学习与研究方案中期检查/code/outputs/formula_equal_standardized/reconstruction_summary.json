@@ -1,0 +1,10 @@
+{
+  "n_pc_used": 2,
+  "rss2": 8.995613144180705,
+  "tss": 55.99999999999999,
+  "rss2_over_tss": 0.1606359490032269,
+  "one_minus_pve12": 0.16063594900322692,
+  "identity_abs_diff": 2.7755575615628914e-17,
+  "original_space_note": "raw：A 的原坐标 = 重建坐标 + mu（混合量纲，不标 eV）；standardized：还需乘 sigma 还原",
+  "n_fit": 14
+}

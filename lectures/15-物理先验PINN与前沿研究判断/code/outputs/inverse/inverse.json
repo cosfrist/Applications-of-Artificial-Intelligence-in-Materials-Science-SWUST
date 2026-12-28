@@ -1,0 +1,47 @@
+{
+ "assumption": "x=L/2, single sine mode, exact alpha, two noiseless times",
+ "formula": "-L^2*log(u2/u1)/(pi^2*(t2-t1))",
+ "t1_s": 0.2,
+ "t2_s": 0.8,
+ "L_m": 0.001,
+ "alpha_true_m2_s": 1e-07,
+ "alpha_est_m2_s": 9.999999999999997e-08,
+ "rel_error": -2.220446049250313e-16,
+ "noisy": {
+  "case": "noise_0.02K",
+  "u1_K": 16.38132531578034,
+  "u2_K": 9.123901755037076,
+  "alpha_m2_s": 9.882943384635193e-08,
+  "rel_error": -0.011705661536480672,
+  "note": "固定 seed 加 0.02 K 噪声，仅示敏感度"
+ },
+ "near_zero_note": "t=0.98 s 时 u≈7.60 K，已明显低于 20 K 初值，但并非“接近零”；当 u2/u1→1（衰减很小）或 u2→0（信噪比极低）时 log(u2/u1) 对噪声极敏感，反演不可辨识。本讲不伪造该时间域的点作为近零算例。",
+ "rejects": [
+  {
+   "case": "u2_zero",
+   "rejected": true,
+   "message": "u2 必须 > 0，得到 0.0"
+  },
+  {
+   "case": "u2_negative",
+   "rejected": true,
+   "message": "u2 必须 > 0，得到 -1.0"
+  },
+  {
+   "case": "t_reverse",
+   "rejected": true,
+   "message": "反演要求 t2 > t1"
+  },
+  {
+   "case": "u2_greater_than_u1",
+   "rejected": true,
+   "message": "u2=16.417374348310798 > u1=9.080814774544901：升温比与无源衰减模型不相容，会得到负 alpha，拒绝发布物性负值"
+  },
+  {
+   "case": "u2_equal_u1",
+   "rejected": true,
+   "message": "u2 == u1：零衰减无法确定 alpha（log(1)=0）"
+  }
+ ],
+ "boundary": "低 loss/单点反演不保证唯一物性；未知边界、噪声与模型失配会破坏可辨识性"
+}

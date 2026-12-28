@@ -1,0 +1,90 @@
+{
+  "development": {
+    "protocol": "group",
+    "outer_fold": 0,
+    "inner_fold": 0,
+    "n_train": 194,
+    "n_eval": 90,
+    "eval_groups": [
+      "Be2Si",
+      "CSi",
+      "CdS",
+      "SeZn"
+    ],
+    "rf_params": {
+      "max_depth": 2,
+      "min_leaf": 10,
+      "mtry": 2
+    },
+    "rf_label": "d2-l10-m2",
+    "inner_scores": {
+      "d2-l10-m2": 1.001600361060213,
+      "d2-l10-m4": 1.2759359962799732,
+      "d2-l3-m2": 1.01632120388924,
+      "d2-l3-m4": 1.2776278092191569,
+      "d4-l10-m2": 1.0164948007915728,
+      "d4-l10-m4": 1.3724352318504163,
+      "d4-l3-m2": 1.0569238669766343,
+      "d4-l3-m4": 1.501026668731158
+    },
+    "seed_base": 9043,
+    "inner_slot": 0,
+    "base_mae_eV": 0.8279382584990017,
+    "permutation_repeats": 10,
+    "permutation_seed": 9042,
+    "pdp_quantiles": [
+      0.05,
+      0.14,
+      0.22999999999999998,
+      0.32,
+      0.41,
+      0.49999999999999994,
+      0.5900000000000001,
+      0.68,
+      0.77,
+      0.86,
+      0.95
+    ],
+    "pdp_n_grid": 4,
+    "note": "解释模型只用 group 外层 0 的 inner0 train 训练、在其 inner0 eval 上诊断；这些标签参与过内层选型，因此是开发诊断，不是独立性能验证；该模型也不是外层全训练重 fit 的评价模型。",
+    "limits": "置换误差条只反映置换随机性，不是模型或泛化置信区间；相关特征会稀释重要性，打乱也会破坏联合支持；PDP 在相关输入下会用到不真实或低支持的特征组合，不能当可实施的干预。"
+  },
+  "permutation": [
+    {
+      "feature": "mean_Z",
+      "feature_zh": "平均原子序数",
+      "delta_mean": 0.3180550003626798,
+      "delta_std_ddof0": 0.07131479161250927,
+      "delta_min": 0.20651830942497662,
+      "delta_max": 0.45440845255845763,
+      "n_repeats": 10
+    },
+    {
+      "feature": "var_Z",
+      "feature_zh": "原子序数加权方差",
+      "delta_mean": 0.034670416106437396,
+      "delta_std_ddof0": 0.00453402154035928,
+      "delta_min": 0.02686765374611455,
+      "delta_max": 0.043660957422944735,
+      "n_repeats": 10
+    },
+    {
+      "feature": "mean_EN",
+      "feature_zh": "平均电负性",
+      "delta_mean": -0.13635859937888792,
+      "delta_std_ddof0": 0.028773765012020804,
+      "delta_min": -0.18744106810435157,
+      "delta_max": -0.09551314975892577,
+      "n_repeats": 10
+    },
+    {
+      "feature": "range_EN",
+      "feature_zh": "电负性极差",
+      "delta_mean": 0.0002667980748330079,
+      "delta_std_ddof0": 0.0002495667468690125,
+      "delta_min": 0.0,
+      "delta_max": 0.0006669951870825752,
+      "n_repeats": 10
+    }
+  ]
+}

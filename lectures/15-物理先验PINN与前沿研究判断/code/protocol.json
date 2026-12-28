@@ -1,0 +1,155 @@
+{
+ "version": "lec15-heat-v1",
+ "physics": {
+  "geometry": "1D homogeneous teaching strip; transverse effective model; no real material fit claimed",
+  "L_m": 0.001,
+  "t_end_s": 1.0,
+  "T_ref_K": 293.15,
+  "delta_T_K": 20.0,
+  "alpha_m2_s": 1e-07,
+  "t0_s": 1.0,
+  "equation": "u_t = alpha * u_xx",
+  "ic": "u(x,0) = 20*sin(pi*x/L)",
+  "bc_left": "u(0,t) = 0",
+  "bc_right": "u(L,t) = 0",
+  "source_term": false,
+  "convection": false,
+  "phase_change": false,
+  "alpha_definition": "alpha = k/(rho*cp)",
+  "corner_compatible": true
+ },
+ "dimensionless": {
+  "Fo": 0.1,
+  "v_scale_K": 20.0,
+  "residual_scale_K_per_s": 20.0,
+  "v_exact": "sin(pi*xi)*exp(-0.1*pi^2*tau)",
+  "pde_dimensionless": "v_tau - 0.1*v_xixi = 0"
+ },
+ "network": {
+  "architecture": [
+   2,
+   16,
+   1
+  ],
+  "activation": "tanh",
+  "n_params": 65,
+  "input_order": [
+   "xi",
+   "tau"
+  ],
+  "formula": "v = c + sum_j a_j*tanh(wx_j*xi + wt_j*tau + b_j)",
+  "init": {
+   "rng": "numpy.random.default_rng",
+   "seed": 20261515,
+   "W_shape": [
+    16,
+    2
+   ],
+   "W_std": "sqrt(2/(2+16))",
+   "a_std": "sqrt(2/(16+1))",
+   "b": 0.0,
+   "c": 0.0
+  },
+  "dtype": "float64"
+ },
+ "training": {
+  "interior": {
+   "rule": "xi=i/13, tau=j/13, i,j=1..12",
+   "n": 144
+  },
+  "ic": {
+   "rule": "xi=i/20, tau=0, i=0..20",
+   "n": 21
+  },
+  "bc": {
+   "rule": "xi in {0,1}, tau=j/20, j=0..20",
+   "per_side": 21,
+   "n": 42
+  },
+  "loss": {
+   "Lf": "mean(R^2) over 144 interior points",
+   "Lic": "mean((v-sin(pi*xi))^2) over 21 IC points",
+   "Lbc": "mean(v^2) over 42 left+right BC points (pooled mean)",
+   "total": "lf*Lf + lic*Lic + lbc*Lbc"
+  },
+  "schemes": [
+   {
+    "name": "residual_only",
+    "weights": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "balanced",
+    "weights": [
+     1.0,
+     10.0,
+     10.0
+    ]
+   },
+   {
+    "name": "physics_heavy",
+    "weights": [
+     100.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "adam": {
+   "lr": 0.003,
+   "beta1": 0.9,
+   "beta2": 0.999,
+   "eps": 1e-08,
+   "updates": 5000,
+   "batch": "full",
+   "early_stop": false,
+   "scheduler": false,
+   "clip": false,
+   "weight_decay": false
+  },
+  "log": {
+   "steps": "0,100,200,...,5000",
+   "count": 51,
+   "state": "after that step's update; step 0 is the initial state"
+  },
+  "same_initial_weights_all_schemes": true
+ },
+ "diagnostics": {
+  "interior": {
+   "rule": "xi=(i+0.5)/41, tau=(j+0.5)/21, i=0..40, j=0..20",
+   "n": 861
+  },
+  "ic": {
+   "rule": "xi=i/43, tau=0, i=1..41",
+   "n": 41
+  },
+  "bc": {
+   "rule": "xi in {0,1}, tau=j/23, j=1..21",
+   "per_side": 21,
+   "n": 42
+  },
+  "note": "fixed independent teaching diagnostic grid; no point coincides with training points; not a new sealed test"
+ },
+ "inverse": {
+  "x": "L/2",
+  "t1_s": 0.2,
+  "t2_s": 0.8,
+  "formula": "alpha = -L^2*log(u2/u1)/(pi^2*(t2-t1))"
+ },
+ "fixtures": {
+  "zero": {
+   "v": 0.0,
+   "role": "analytical failure test function; not a training result"
+  }
+ },
+ "sources": {
+  "R2": "Tongyi Zhang, An Introduction to Materials Informatics: Advanced Machine Learning, 2026; SS11.1 pp.869-872/PDF882-885; SS11.2 pp.873-879/PDF886-892",
+  "Raissi2019": "JCP 378, 686-707, DOI 10.1016/j.jcp.2018.10.045",
+  "KnowMat_local": "ChemRxiv v2, DOI 10.26434/chemrxiv-2025-l296q-v2, 9 pages, CC BY 4.0",
+  "KnowMat_formal": "Integrating Materials and Manufacturing Innovation 15, 465-474 (2026), DOI 10.1007/s40192-026-00455-4",
+  "MacLeod2020": "Science Advances 6, eaaz8867, DOI 10.1126/sciadv.aaz8867, PMC7220369, CC BY-NC 4.0"
+ }
+}

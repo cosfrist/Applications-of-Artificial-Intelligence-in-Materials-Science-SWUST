@@ -1,0 +1,11 @@
+{
+ "lambda": 0.0,
+ "objective": 0.0026775583314294434,
+ "trial": 0,
+ "tie_abs_tol": 1e-12,
+ "criterion": "四折 MSE 等权平均最小；1e-12 内按 trial 顺序",
+ "n_trials": 6,
+ "n_folds": 24,
+ "fits_cv": 24,
+ "fits_total": 25
+}

@@ -1,0 +1,28 @@
+{
+ "protocol_sha256": "5e9721e3c0a1f11a0ee91adc19633040ec0b2643582b4f3317165dbab59f2c00",
+ "training_rows": 207,
+ "diagnostic_rows": {
+  "interior": 861,
+  "ic": 41,
+  "bc": 42
+ },
+ "files": {
+  "diagnostic_bc.csv": {
+   "bytes": 2551,
+   "sha256": "00c90b1f32eb5bbd2d2e536f3f537c2f000cae107514342ed257fc8d1462a6aa"
+  },
+  "diagnostic_ic.csv": {
+   "bytes": 2342,
+   "sha256": "428a01b959076ed7ea108029604f74678c7c377579113aa0c9fa6a90facdef2b"
+  },
+  "diagnostic_interior.csv": {
+   "bytes": 73468,
+   "sha256": "6c81a9f7e76fb8df2355d5ab2cfd7395319c22160701d840ae8b72bc79ee335e"
+  },
+  "training_points.csv": {
+   "bytes": 16865,
+   "sha256": "72d3b4bd12e7d1682aecc7164bbf8a2e4042b4520175589c5bc1b4349589aabb"
+  }
+ },
+ "note": "固定教学点表；诊断点与训练点不重合，不是新封存 test"
+}

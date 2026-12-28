@@ -1,0 +1,10 @@
+split,row,formula,reason
+test,339,Te1,single_element_filtered
+test,379,Er1,single_element_filtered
+test,619,Sn1,single_element_filtered
+test,644,Re1,single_element_filtered
+val,163,Tb1,single_element_filtered
+val,177,P1,single_element_filtered
+val,397,As1,single_element_filtered
+val,423,K1,single_element_filtered
+val,479,Yb1,single_element_filtered

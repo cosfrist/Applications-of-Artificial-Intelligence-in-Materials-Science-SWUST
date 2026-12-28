@@ -1,0 +1,5 @@
+sample_id,measurement_id,candidate_id,x,T,unit,y,cost,request_tick,available_tick,same_condition
+S020,R020-1,C020,0.5,500,无量纲代理,0.58,1,0,1,1
+S020,R020-2,C020,0.5,500,无量纲代理,0.62,1,2,3,1
+S020,R020-3,C020,0.5,500,无量纲代理,0.55,1,4,5,1
+S026,R026-1,C026,0.65,530,无量纲代理,0.41,1,6,7,0

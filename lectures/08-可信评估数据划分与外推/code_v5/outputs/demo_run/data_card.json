@@ -1,0 +1,60 @@
+{
+  "dataset": "nomad_snapshot.csv",
+  "n_records": 379,
+  "n_formula": 14,
+  "label": {
+    "name": "band_gap",
+    "unit": "eV",
+    "meaning": "计算带隙（NOMAD 快照），不是实验值；未做 J/eV 换算"
+  },
+  "features": {
+    "names": [
+      "mean_Z",
+      "var_Z",
+      "mean_EN",
+      "range_EN"
+    ],
+    "element_properties": "Z 为原子序数（整数定义量）；Pauling 电负性采用继承第 4/6 讲教学表的近似值，非权威数据源；可复现本讲结果，但不能当作元素性质的权威取值。"
+  },
+  "source": {
+    "input_file": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第8讲 可信评估数据划分与外推\\code_v5\\core\\data\\nomad_snapshot.csv",
+    "input_sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3",
+    "reference_snapshot_file": "data/nomad_snapshot.csv",
+    "reference_snapshot_sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3",
+    "element_properties_file": "data/element_properties.csv",
+    "element_properties_sha256": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce",
+    "note": "input_sha256 是本次实际读入文件的指纹（用 --data 换文件时会变）；reference_snapshot_sha256 仅用于确认仓库内默认快照未被改动，二者不可混用。"
+  },
+  "provenance_limits": {
+    "source": "NOMAD 快照（历史文件名含 mp，但实际来源 NOMAD，不是 Materials Project）。",
+    "method_metadata": "泛函、截断、结构弛豫等计算元数据不完整；同式不同记录可能方法不同。",
+    "license": "快照未附完整原始许可与出处记录，本讲未核验具体授权条件；使用前请自行确认来源与授权。",
+    "aggregation": "14 个 formula 不等于 14 个独立材料；同式多条记录描述符相同，不能当独立实验重复。"
+  },
+  "protocols": {
+    "random": {
+      "seed": 2029,
+      "outer_folds": 5,
+      "folds": "array_split(permutation(379),5)"
+    },
+    "group": {
+      "seed": 2030,
+      "outer_folds": 5,
+      "unit": "formula",
+      "n_groups": 14
+    }
+  },
+  "inner": {
+    "folds": 3,
+    "seed_base": 2031,
+    "lambda_grid": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "note": "379 条已在第 6 讲展示；本讲没有新增封存独立测试集，外层折只作“外层评价折”。"
+}

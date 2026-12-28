@@ -1,0 +1,234 @@
+{
+  "schema": "lec9-v5-workflow/1",
+  "lecture": 9,
+  "title": "集成学习、核方法与模型解释",
+  "entry": "code_v5/run_v5.py",
+  "entry_version": "1.0.1",
+  "task": "两协议 5 折模型评价 + 解释诊断",
+  "mode": "full",
+  "protocol": "all",
+  "outer_fold": null,
+  "seeds": {
+    "outer_random": 2029,
+    "outer_group": 2030,
+    "inner_base": 2031,
+    "cart": 9040,
+    "refit": 9041,
+    "permutation": 9042,
+    "development": 9043
+  },
+  "seed_rules": {
+    "outer_random": "np.random.default_rng(2029).permutation(379) 后 array_split(·,5)",
+    "outer_group": "14 个 formula 排序后按 default_rng(2030).permutation(14) 分 5 折",
+    "inner_base": "外层折 k 的内层用 default_rng(2031+k)，3 折",
+    "cart": "内层 8 组 RF 候选：SeedSequence([9040, protocol_index, outer, inner, tree])",
+    "refit": "外层全训练重 fit：SeedSequence([9041, protocol_index, outer, 3, tree])",
+    "permutation": "置换重要性：SeedSequence([9042, feature_index, repeat])",
+    "development": "开发解释模型：SeedSequence([9043, 1, 0, 0, tree])"
+  },
+  "invocation": {
+    "orig_argv": [
+      "C:\\Python314\\python.exe",
+      "课件/第9讲 集成学习核方法与模型解释/code_v5/run_v5.py",
+      "--mode",
+      "full",
+      "--output-dir",
+      "tmp/ppt_v4/workbuddy/lec9_v5_public/final_run2/demo01"
+    ],
+    "command": "C:\\Python314\\python.exe \"课件/第9讲 集成学习核方法与模型解释/code_v5/run_v5.py\" --mode full --output-dir tmp/ppt_v4/workbuddy/lec9_v5_public/final_run2/demo01",
+    "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用",
+    "python": "3.14.5",
+    "utf8_mode": 1,
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "started_at_local": "2026-10-27T08:43:00+08:00",
+  "finished_at_local": "2026-10-27T08:43:18+08:00",
+  "exit_code": 0,
+  "elapsed_s": 18.712,
+  "core_elapsed_s": 18.481,
+  "versions": {
+    "python": "3.14.5",
+    "numpy": "2.4.6",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": {
+    "snapshot": {
+      "path": "code_v5/core/data/nomad_snapshot.csv",
+      "sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3"
+    },
+    "elements": {
+      "path": "code_v5/core/data/element_properties.csv",
+      "sha256": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce"
+    }
+  },
+  "code": {
+    "core": {
+      "path": "code_v5/core/lec9_models.py",
+      "sha256": "f0c0714d2471cf4f81c67d3b0c8831cbb5521c1a646698c254efc4f608c86f3d"
+    },
+    "checker": {
+      "path": "code_v5/core/student_check.py",
+      "sha256": "ef549bdedd71b392a3c964a51a06f397594cefe950eaab8347b6226984378d0d"
+    },
+    "wrapper": {
+      "path": "code_v5/run_v5.py",
+      "sha256": "3e4118318dd2ae5ba3550b3bf1db14236439b758b260e406eec47dac92f98163"
+    },
+    "check_entry": {
+      "path": "code_v5/check_v5.py",
+      "sha256": "cd1e98e7572605bf2d5a882402b5ef0f7c65e6240505eb1469a389838e470d0e"
+    }
+  },
+  "coverage": {
+    "n_records": 379,
+    "n_formula": 14,
+    "oof_rows": 2274,
+    "complete_oof": true,
+    "includes_development": true,
+    "eval_folds": {
+      "random": [
+        76,
+        76,
+        76,
+        76,
+        75
+      ],
+      "group": [
+        95,
+        76,
+        37,
+        68,
+        103
+      ]
+    },
+    "core_elapsed_s": 18.044
+  },
+  "acceptance": {
+    "status": "pending_independent_review",
+    "note": "本文件由运行入口自动生成，只记录本次执行事实；不构成验收结论。独立复算见 code_v5/check_v5.py。"
+  },
+  "outputs": {
+    "data_card.json": {
+      "bytes": 3041,
+      "sha256": "02af4239fc15ae319140c3044d16196d8b497a821ea0ff6dc05bc12f6520b5fb"
+    },
+    "development_manifest.csv": {
+      "bytes": 16194,
+      "sha256": "3309e5a53a099cc5e6a08c6004e636d333ab4c080fc3b14537b0113bd92b224d"
+    },
+    "development_model.json": {
+      "bytes": 1812,
+      "sha256": "9af72e2520f6ea42aa5b68549b76686b5af37b342de2c7783204b7626933fe72"
+    },
+    "feature_correlation.csv": {
+      "bytes": 365,
+      "sha256": "a59ac486096696c302580322c20e0bb8fb0446f48e1a432040b8a34ee4e95a6a"
+    },
+    "fold_manifest.csv": {
+      "bytes": 210185,
+      "sha256": "af67dcd16bc6ec6a89a27afc5ef395f79f932c09eb674a787312e867e41dfc07"
+    },
+    "fold_metrics.csv": {
+      "bytes": 1544,
+      "sha256": "d3c8253a537b44478b3302c1b7e067a419ea8ee253f7d0317c1a1048d88b33c8"
+    },
+    "fold_models.json": {
+      "bytes": 27556,
+      "sha256": "70512b6f66ee3b3f045e0d566006fa745a5e83d409281e4fda417d4ff142797c"
+    },
+    "formula_metrics.csv": {
+      "bytes": 3283,
+      "sha256": "fc52b84c882143ea73ba86181c1a5d2ac8c6d77646d748ebd67c079a266ca7c1"
+    },
+    "inner_cv_scores.csv": {
+      "bytes": 5378,
+      "sha256": "149dff7c0606f8dc4745efa5454e834dcc5eb6dfe7d695bc86d9a5e997ab27ea"
+    },
+    "inner_fold_manifest.csv": {
+      "bytes": 457693,
+      "sha256": "b94fc43531af2c52de2d2942edd10aa27c02dfc9f1bc9b498902b78ce972a4a2"
+    },
+    "oof_group_rf.svg": {
+      "bytes": 30764,
+      "sha256": "7bf7d1e08f9fe4e6a155dff535a2cd2293f8ab3dce9050a530a9bab697e39e16"
+    },
+    "oof_predictions.csv": {
+      "bytes": 234437,
+      "sha256": "76b189569a13c68dfff0dec55cc3338c5ca81e63d18b3356320d6bb3730fcfbc"
+    },
+    "pdp.csv": {
+      "bytes": 109,
+      "sha256": "bfef3771ec5d12fbe3a922baa3794d52d2892a4f6cbf2e57a867585e8184f04d"
+    },
+    "pdp_mean_Z.svg": {
+      "bytes": 15146,
+      "sha256": "88d573be3b3480e8fdfaf64314989583bb168746828cbe13248a00d894241b9e"
+    },
+    "permutation_importance.csv": {
+      "bytes": 2774,
+      "sha256": "c2410ccf00d1a5e1e46bfe75a6f084d9a800606cbfe700caf374ba91bcb52e87"
+    },
+    "permutation_importance.svg": {
+      "bytes": 4174,
+      "sha256": "adbf2450c4028fd979595c6f6d891c7acbac994428fa744f104b98a51390e0b8"
+    },
+    "permutation_summary.json": {
+      "bytes": 2737,
+      "sha256": "8b2ffbd16946ddbbc92f344f7d4829fdf7254b5b669fa88d519cd38f6919194a"
+    },
+    "protocol_comparison.csv": {
+      "bytes": 654,
+      "sha256": "42ad628014621daac0818605a7512d15ee932d2b577128ff9d1273050f1d66d5"
+    },
+    "protocol_macro.svg": {
+      "bytes": 3278,
+      "sha256": "a3510785e674fc8c991398250fc9e85d2978b925c8e15aadb4cb2c29a016b8f4"
+    },
+    "protocol_mae.svg": {
+      "bytes": 3288,
+      "sha256": "0eccc4dee688c21a41dc19da13c790c437a6a00725b8c7400093bb8d95114534"
+    },
+    "run_log.txt": {
+      "bytes": 1161,
+      "sha256": "386a66955d51b0ca2b48c7d5430f380295fecb6ce7f8535ca8e7d53f0a07129f"
+    },
+    "support_meanZ_varZ.svg": {
+      "bytes": 16803,
+      "sha256": "54765fa9b7b6fe06ab30e3766e524c6c73150595f28b46926d7de2c2165597fe"
+    },
+    "versions.json": {
+      "bytes": 1017,
+      "sha256": "753ae8b22ffd7a97f3daa54abc94bd7a6b2ed35d44d8f1cad40cd6c036015931"
+    },
+    "rf_audit/README.txt": {
+      "bytes": 1299,
+      "sha256": "4507ab5fcdd1803a8e4faf0767281f6ef8a765b0b953c6bc86cf2432b21e36f6"
+    },
+    "rf_audit/bootstrap_members.csv.gz": {
+      "bytes": 4677240,
+      "sha256": "542b015ecab0c46a67d9a37566bf32109dab172ca7e673a6c5abdb7c927fd61b"
+    },
+    "rf_audit/entry_index.csv": {
+      "bytes": 22266,
+      "sha256": "092d3309f3f225143ece543b87b6acc952059dd0b438cb326266834d74014d7d"
+    },
+    "rf_audit/trees.jsonl.gz": {
+      "bytes": 2032919,
+      "sha256": "a4a0fec74118921802c8b6f0408e6ed4416e47aa814443ea7bb2536513b7b60d"
+    }
+  },
+  "core_stdout_tail": [
+    "dev: group outer0/inner0 train=194 eval=90 rf=d2-l10-m2 base_MAE=0.8279",
+    "  perm mean_Z    dMAE=+0.3181 sd=0.0713 range=[+0.2065,+0.4544]",
+    "  perm var_Z     dMAE=+0.0347 sd=0.0045 range=[+0.0269,+0.0437]",
+    "  perm mean_EN   dMAE=-0.1364 sd=0.0288 range=[-0.1874,-0.0955]",
+    "  perm range_EN  dMAE=+0.0003 sd=0.0002 range=[+0.0000,+0.0007]",
+    "elapsed=18.044s"
+  ],
+  "notes": [
+    "外层评价折不是新测试集；379 条在前期已展示。",
+    "group 协议不是 LOCO/LOGO/家族外推。",
+    "single 只跑模型层；development 只跑解释诊断；full 含两者。",
+    "随机数种子按 seeds/seed_rules 固定；改种子即改协议，需重新记录。"
+  ]
+}

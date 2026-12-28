@@ -1,0 +1,22 @@
+--- before/diagnose_export.py
++++ after_bad/diagnose_export.py
+@@ -22,7 +22,7 @@
+ import lec15_core as core            # noqa: E402
+ import lec15_data as data_io         # noqa: E402
+ 
+-FIELDS = ['id', 'xi', 'tau', 'R']
++FIELDS = ['id', 'xi', 'tau', 'R', 'r_K_per_s']
+ 
+ 
+ def load_theta(path):
+@@ -39,7 +39,9 @@
+         w = csv.DictWriter(f, fieldnames=FIELDS)
+         w.writeheader()
+         for k in range(xi.size):
+-            w.writerow({'id': f'D{k + 1:04d}', 'xi': xi[k], 'tau': tau[k], 'R': R[k]})
++            w.writerow({'id': f'D{k + 1:04d}', 'xi': xi[k], 'tau': tau[k], 'R': R[k],
++                        # intentional_bad: 漏了 20/t0 尺度
++                        'r_K_per_s': R[k]})
+ 
+ 
+ def main(argv=None):

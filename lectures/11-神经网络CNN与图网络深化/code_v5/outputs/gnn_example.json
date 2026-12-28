@@ -1,0 +1,656 @@
+{
+ "base": {
+  "order": [
+   "A",
+   "B"
+  ],
+  "messages": [
+   {
+    "center": "A",
+    "neighbor": "B",
+    "center_index": 0,
+    "neighbor_index": 1,
+    "shift": -1,
+    "distance": 1.0,
+    "m": [
+     -0.9,
+     1.8
+    ]
+   },
+   {
+    "center": "A",
+    "neighbor": "B",
+    "center_index": 0,
+    "neighbor_index": 1,
+    "shift": 0,
+    "distance": 1.0,
+    "m": [
+     -0.9,
+     1.8
+    ]
+   },
+   {
+    "center": "B",
+    "neighbor": "A",
+    "center_index": 1,
+    "neighbor_index": 0,
+    "shift": 0,
+    "distance": 1.0,
+    "m": [
+     1.1,
+     0.3
+    ]
+   },
+   {
+    "center": "B",
+    "neighbor": "A",
+    "center_index": 1,
+    "neighbor_index": 0,
+    "shift": 1,
+    "distance": 1.0,
+    "m": [
+     1.1,
+     0.3
+    ]
+   }
+  ],
+  "s": {
+   "A": [
+    -1.8,
+    3.6
+   ],
+   "B": [
+    2.2,
+    0.6
+   ]
+  },
+  "h1": {
+   "A": [
+    0.0,
+    3.7
+   ],
+   "B": [
+    2.4000000000000004,
+    2.7
+   ]
+  },
+  "sum": [
+   2.4000000000000004,
+   6.4
+  ],
+  "mean": [
+   1.2000000000000002,
+   3.2
+  ],
+  "scalar": -0.51,
+  "n_edges": 4,
+  "edge_index": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shift": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "distance": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "features": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    2.0
+   ]
+  ],
+  "coords": [
+   0.0,
+   1.0
+  ],
+  "frac": [
+   0.0,
+   0.5
+  ]
+ },
+ "renumber": {
+  "order": [
+   "B",
+   "A"
+  ],
+  "messages": [
+   {
+    "center": "A",
+    "neighbor": "B",
+    "center_index": 1,
+    "neighbor_index": 0,
+    "shift": -1,
+    "distance": 1.0,
+    "m": [
+     -0.9,
+     1.8
+    ]
+   },
+   {
+    "center": "A",
+    "neighbor": "B",
+    "center_index": 1,
+    "neighbor_index": 0,
+    "shift": 0,
+    "distance": 1.0,
+    "m": [
+     -0.9,
+     1.8
+    ]
+   },
+   {
+    "center": "B",
+    "neighbor": "A",
+    "center_index": 0,
+    "neighbor_index": 1,
+    "shift": 0,
+    "distance": 1.0,
+    "m": [
+     1.1,
+     0.3
+    ]
+   },
+   {
+    "center": "B",
+    "neighbor": "A",
+    "center_index": 0,
+    "neighbor_index": 1,
+    "shift": 1,
+    "distance": 1.0,
+    "m": [
+     1.1,
+     0.3
+    ]
+   }
+  ],
+  "s": {
+   "B": [
+    2.2,
+    0.6
+   ],
+   "A": [
+    -1.8,
+    3.6
+   ]
+  },
+  "h1": {
+   "B": [
+    2.4000000000000004,
+    2.7
+   ],
+   "A": [
+    0.0,
+    3.7
+   ]
+  },
+  "sum": [
+   2.4000000000000004,
+   6.4
+  ],
+  "mean": [
+   1.2000000000000002,
+   3.2
+  ],
+  "scalar": -0.51,
+  "n_edges": 4,
+  "edge_index": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "shift": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "distance": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "features": [
+   [
+    0.0,
+    2.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "coords": [
+   1.0,
+   0.0
+  ],
+  "frac": [
+   0.5,
+   0.0
+  ]
+ },
+ "index_map": {
+  "perm_old_to_new": [
+   1,
+   0
+  ],
+  "inverse_new_to_old": [
+   1,
+   0
+  ],
+  "old_ids": [
+   "A",
+   "B"
+  ],
+  "new_ids": [
+   "B",
+   "A"
+  ],
+  "old_edge_index": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "new_edge_index": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "shift": [
+   -1,
+   0,
+   0,
+   1
+  ],
+  "distance": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "features_old": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    2.0
+   ]
+  ],
+  "features_new": [
+   [
+    0.0,
+    2.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "coords_old": [
+   0.0,
+   1.0
+  ],
+  "coords_new": [
+   1.0,
+   0.0
+  ],
+  "edge_order_note": "边顺序不变，逐行仅端点索引按 p 变换；ID 与索引是两回事"
+ },
+ "equiv": {
+  "A": true,
+  "B": true
+ },
+ "sum_same": true,
+ "mean_same": true,
+ "scalar_same": true,
+ "flat_read": {
+  "AB": 25.400000000000002,
+  "BA": 22.6,
+  "diff": 2.8000000000000007
+ },
+ "empty_edges": {
+  "sum": [
+   1.4,
+   2.2
+  ],
+  "h1": {
+   "A": [
+    1.2,
+    0.1
+   ],
+   "B": [
+    0.2,
+    2.1
+   ]
+  }
+ },
+ "isolated": {
+  "sum": [
+   1.2,
+   0.1
+  ],
+  "h1": {
+   "A": [
+    1.2,
+    0.1
+   ]
+  }
+ },
+ "invalid_cases": [
+  {
+   "case": "empty_nodes",
+   "rejected": true,
+   "reason": "节点集不能为空"
+  },
+  {
+   "case": "dup_id",
+   "rejected": true,
+   "reason": "节点 id 重复：'A'"
+  },
+  {
+   "case": "unknown_endpoint",
+   "rejected": true,
+   "reason": "边的端点不在节点集"
+  },
+  {
+   "case": "bad_shift",
+   "rejected": true,
+   "reason": "shift 必须是整数"
+  },
+  {
+   "case": "self_loop_zero",
+   "rejected": true,
+   "reason": "零像自身自环非法"
+  },
+  {
+   "case": "dup_triple",
+   "rejected": true,
+   "reason": "完全重复的三元组"
+  },
+  {
+   "case": "nan_feature",
+   "rejected": true,
+   "reason": "节点 A 的 h[0] 必须是有限数（收到 nan）"
+  },
+  {
+   "case": "bad_shape",
+   "rejected": true,
+   "reason": "节点 A 的 h 必须是长度 2 的数组"
+  },
+  {
+   "case": "nan_Wm_empty_edges",
+   "rejected": true,
+   "reason": "params.Wm[0][0] 必须是有限数（收到 nan）"
+  },
+  {
+   "case": "bool_u",
+   "rejected": true,
+   "reason": "params.u[0] 必须是数值（不接受布尔或字符串，收到 True）"
+  },
+  {
+   "case": "str_b",
+   "rejected": true,
+   "reason": "params.b[0] 必须是数值（不接受布尔或字符串，收到 '0.2'）"
+  },
+  {
+   "case": "huge_int_Ws",
+   "rejected": true,
+   "reason": "params.Ws[0][0] 超出双精度范围（收到超大整数 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000）"
+  },
+  {
+   "case": "nan_offset",
+   "rejected": true,
+   "reason": "params.offset 必须是有限数（收到 inf）"
+  },
+  {
+   "case": "bad_Wm_shape",
+   "rejected": true,
+   "reason": "params.Wm 必须是 2×2 数组"
+  },
+  {
+   "case": "str_readout",
+   "rejected": true,
+   "reason": "params.readout[0] 必须是数值（不接受布尔或字符串，收到 '0.3'）"
+  },
+  {
+   "case": "missing_offset",
+   "rejected": true,
+   "reason": "params 缺 offset"
+  },
+  {
+   "case": "not_bijection",
+   "rejected": true,
+   "reason": "perm 必须是双射"
+  },
+  {
+   "case": "wrong_len",
+   "rejected": true,
+   "reason": "perm 长度必须等于节点数"
+  },
+  {
+   "case": "bool",
+   "rejected": true,
+   "reason": "perm 必须全为整数"
+  }
+ ],
+ "n_invalid_rejected": 19,
+ "n_edges": 4,
+ "n_undirected_periodic": 2,
+ "spec_file": {
+  "name": "gnn_spec.json",
+  "sha256": "df9b94b87db0ab698041b7b7cd3e13993923f46ad9d3ce3ddcdd9f6d56b1e098",
+  "path": "code_v5/core/data/gnn_spec.json"
+ },
+ "geometry": {
+  "lattice": 2.0,
+  "cutoff": 1.1,
+  "unit": "angstrom",
+  "checks": [
+   {
+    "edge": 0,
+    "center_index": 0,
+    "neighbor_index": 1,
+    "shift": -1,
+    "distance": 1.0,
+    "abs_shifted_delta": 1.0,
+    "consistent": true
+   },
+   {
+    "edge": 1,
+    "center_index": 0,
+    "neighbor_index": 1,
+    "shift": 0,
+    "distance": 1.0,
+    "abs_shifted_delta": 1.0,
+    "consistent": true
+   },
+   {
+    "edge": 2,
+    "center_index": 1,
+    "neighbor_index": 0,
+    "shift": 0,
+    "distance": 1.0,
+    "abs_shifted_delta": 1.0,
+    "consistent": true
+   },
+   {
+    "edge": 3,
+    "center_index": 1,
+    "neighbor_index": 0,
+    "shift": 1,
+    "distance": 1.0,
+    "abs_shifted_delta": 1.0,
+    "consistent": true
+   }
+  ],
+  "all_consistent": true
+ },
+ "index_tensors": {
+  "old": {
+   "edge_index": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "shift": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "distance": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "new": {
+   "edge_index": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "shift": [
+    -1,
+    0,
+    0,
+    1
+   ],
+   "distance": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "perm_old_to_new": [
+   1,
+   0
+  ],
+  "inverse_new_to_old": [
+   1,
+   0
+  ],
+  "features_old": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    2.0
+   ]
+  ],
+  "features_new": [
+   [
+    0.0,
+    2.0
+   ],
+   [
+    1.0,
+    0.0
+   ]
+  ],
+  "coords_old": [
+   0.0,
+   1.0
+  ],
+  "coords_new": [
+   1.0,
+   0.0
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" font-family="Microsoft YaHei, SimHei, Arial, sans-serif">
+<rect width="960" height="396" fill="#FFFFFF"/>
+<text x="72" y="30" font-size="20" font-weight="bold" fill="#0E3F8C">双目标教学小例：先排 cost≤5，再非支配</text>
+<line x1="72" y1="311.1" x2="936" y2="311.1" stroke="#E6EBF2"/>
+<text x="64" y="315.1" font-size="12" fill="#3A4759" text-anchor="end">2</text>
+<line x1="72" y1="267.5" x2="936" y2="267.5" stroke="#E6EBF2"/>
+<text x="64" y="271.5" font-size="12" fill="#3A4759" text-anchor="end">3</text>
+<line x1="72" y1="223.8" x2="936" y2="223.8" stroke="#E6EBF2"/>
+<text x="64" y="227.8" font-size="12" fill="#3A4759" text-anchor="end">4</text>
+<line x1="72" y1="180.2" x2="936" y2="180.2" stroke="#E6EBF2"/>
+<text x="64" y="184.2" font-size="12" fill="#3A4759" text-anchor="end">5</text>
+<line x1="72" y1="92.9" x2="936" y2="92.9" stroke="#E6EBF2"/>
+<text x="64" y="96.9" font-size="12" fill="#3A4759" text-anchor="end">7</text>
+<line x1="111.3" y1="82" x2="111.3" y2="322" stroke="#F2F5FA"/>
+<text x="111.3" y="342" font-size="12" fill="#3A4759" text-anchor="middle">500</text>
+<line x1="307.6" y1="82" x2="307.6" y2="322" stroke="#F2F5FA"/>
+<text x="307.6" y="342" font-size="12" fill="#3A4759" text-anchor="middle">550</text>
+<line x1="504.0" y1="82" x2="504.0" y2="322" stroke="#F2F5FA"/>
+<text x="504.0" y="342" font-size="12" fill="#3A4759" text-anchor="middle">600</text>
+<line x1="700.4" y1="82" x2="700.4" y2="322" stroke="#F2F5FA"/>
+<text x="700.4" y="342" font-size="12" fill="#3A4759" text-anchor="middle">650</text>
+<line x1="896.7" y1="82" x2="896.7" y2="322" stroke="#F2F5FA"/>
+<text x="896.7" y="342" font-size="12" fill="#3A4759" text-anchor="middle">700</text>
+<line x1="72" y1="322" x2="936" y2="322" stroke="#B8C2D0"/>
+<line x1="72" y1="82" x2="72" y2="322" stroke="#B8C2D0"/>
+<text x="504.0" y="368" font-size="14" fill="#3A4759" text-anchor="middle">教学强度 / MPa</text>
+<text x="18" y="202.0" font-size="14" fill="#3A4759" transform="rotate(-90 18 202.0)" text-anchor="middle">教学成本 / 单位</text>
+<polyline points="111.3,311.1 504.0,267.5 700.4,180.2 504.0,267.5" fill="none" stroke="#2E7D32" stroke-width="0"/>
+<circle cx="111.3" cy="311.1" r="4" fill="#2E7D32"/>
+<circle cx="504.0" cy="267.5" r="4" fill="#2E7D32"/>
+<circle cx="700.4" cy="180.2" r="4" fill="#2E7D32"/>
+<circle cx="504.0" cy="267.5" r="4" fill="#2E7D32"/>
+<polyline points="307.6,223.8" fill="none" stroke="#6B7889" stroke-width="0"/>
+<circle cx="307.6" cy="223.8" r="4" fill="#6B7889"/>
+<polyline points="896.7,92.9" fill="none" stroke="#B3261E" stroke-width="0"/>
+<circle cx="896.7" cy="92.9" r="4" fill="#B3261E"/>
+<text x="111.3" y="301.1" font-size="12" fill="#2E7D32" text-anchor="middle">P1</text>
+<text x="504.0" y="257.5" font-size="12" fill="#2E7D32" text-anchor="middle">P2/P5</text>
+<text x="307.6" y="213.8" font-size="12" fill="#6B7889" text-anchor="middle">P3</text>
+<text x="700.4" y="170.2" font-size="12" fill="#2E7D32" text-anchor="middle">P4</text>
+<text x="896.7" y="82.9" font-size="12" fill="#B3261E" text-anchor="middle">P6</text>
+<text x="72" y="388" font-size="12" fill="#3A4759">P2 与 P5 目标向量相同，两个 ID 都保留并合标；P6 超出 cost≤5 只作约束示例。</text>
+<circle cx="85" cy="60" r="4" fill="#2E7D32"/>
+<text x="104" y="64" font-size="12" fill="#3A4759">可行前沿</text>
+<circle cx="199" cy="60" r="4" fill="#6B7889"/>
+<text x="218" y="64" font-size="12" fill="#3A4759">可行非前沿</text>
+<circle cx="313" cy="60" r="4" fill="#B3261E"/>
+<text x="332" y="64" font-size="12" fill="#3A4759">硬约束外 P6</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "lecture": 13,
+  "protocol_version": "lec13-gp-v1",
+  "task_path_original": "教学文件/第13讲-Codex设计与WorkBuddy制作任务书-V5.md",
+  "task_sha256": "60c0ee296720a1f143f79d135dc38704d0f6e64a48700f35cf50b0ad5eac5d71",
+  "task_bytes": 25604,
+  "protocol_sha256": "0e140767fcce49db85d02c5c3213d843664f6653da3a531bed082b59fe52a6dd",
+  "frozen_at_local": "2026-10-28T17:54:05+08:00",
+  "design_frozen_before_any_gp_run": true,
+  "task_book_packaged": false,
+  "note": "发布前元数据记录；学生包不附整份任务书，运行时只读本文件，不依赖外部项目目录。"
+}

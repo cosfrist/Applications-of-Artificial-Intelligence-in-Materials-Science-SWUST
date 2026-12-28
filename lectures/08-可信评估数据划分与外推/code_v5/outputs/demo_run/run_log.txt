@@ -1,0 +1,13 @@
+data=E:\我的坚果云\SWUST\Courses\AI在材料科学中的应用\课件\第8讲 可信评估数据划分与外推\code_v5\core\data\nomad_snapshot.csv
+output=E:\我的坚果云\SWUST\Courses\AI在材料科学中的应用\tmp\ppt_v4\workbuddy\lec8_v5_public\final_r2\.run_v5_728073d1_4ap3bnee\out
+n=379 formulas=14
+python=3.14.5 numpy=2.4.6
+protocols=random,group outer_folds=5 inner_folds=3
+lambda_grid=[0.0001, 0.001, 0.01, 0.1, 1.0, 10.0]
+comparison (pooled OOF):
+  random mean   n=379 MAE=1.3318 RMSE=1.7260 R2=-0.0099 macro=1.8162
+  random ridge  n=379 MAE=0.7580 RMSE=0.9605 R2=0.6872 macro=0.9348
+  group  mean   n=379 MAE=1.3661 RMSE=1.7926 R2=-0.0894 macro=1.8782
+  group  ridge  n=379 MAE=1.2768 RMSE=1.5259 R2=0.2107 macro=1.3021
+bootstrap: macro=1.3021 CI=[0.8369, 1.8125] B=2000
+elapsed=0.277s

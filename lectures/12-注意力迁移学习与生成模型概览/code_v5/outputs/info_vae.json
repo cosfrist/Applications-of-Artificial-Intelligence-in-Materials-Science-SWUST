@@ -1,0 +1,87 @@
+{
+ "info": {
+  "p": [
+   0.5,
+   0.5
+  ],
+  "q": [
+   0.75,
+   0.25
+  ],
+  "H_bit": 1.0,
+  "CE_bit": 1.207518749639422,
+  "KL_pq_bit": 0.20751874963942185,
+  "KL_qp_bit": 0.18872187554086717,
+  "H_plus_KL": 1.207518749639422,
+  "identity_gap": 0.0,
+  "asymmetry_gap": 0.018796874098554683,
+  "zero_case": {
+   "p": [
+    1.0,
+    0.0
+   ],
+   "q": [
+    0.9,
+    0.1
+   ],
+   "H_bit": 0.0,
+   "CE_bit": 0.15200309344504995,
+   "KL_bit": 0.15200309344505006
+  },
+  "support_conflict": {
+   "p": [
+    0.5,
+    0.5
+   ],
+   "q": [
+    1.0,
+    0.0
+   ],
+   "CE_bit": "+inf",
+   "KL_bit": "+inf",
+   "status": "math_infinite",
+   "note": "p_i>0 且 q_i=0：按定义 CE=KL=+∞；不静默加 ε，不把 q 误称非法概率"
+  },
+  "units": {
+   "entropy": "bit (log2)",
+   "note": "p_i=0 项按 0log0=0 不贡献"
+  }
+ },
+ "vae": {
+  "x": [
+   1,
+   0
+  ],
+  "decode_prob": [
+   0.8,
+   0.3
+  ],
+  "nll_terms": [
+   0.2231435513142097,
+   0.35667494393873245
+  ],
+  "recon_nll_sum": 0.5798184952529422,
+  "recon_nll_mean": 0.2899092476264711,
+  "latent": {
+   "mu": 1.0,
+   "var": 0.25,
+   "prior_mu": 0.0,
+   "prior_var": 1.0
+  },
+  "kl_sum": 0.8181471805599453,
+  "kl_per_dim_mean": 0.8181471805599453,
+  "total_sum": 1.3979656758128876,
+  "negative_elbo_single_mc_nat": 1.3979656758128876,
+  "batch_size": 1,
+  "batch_mean_negative_elbo_nat": 1.3979656758128876,
+  "feature_mean_nll_plus_kl_weighted_variant": 1.1080564281864165,
+  "beta": 1.0,
+  "conventions": {
+   "recon": "feature-sum（本页）",
+   "latent": "dim-sum",
+   "batch": "batch=1；batch-mean 与 feature-sum 总值相同",
+   "weighted_variant": "feature-mean NLL + KL 改变两项相对权重，不是 batch-mean",
+   "note": "该给定 z 只是期望的一个 MC 教学样本；单位为 nat"
+  }
+ }
+}

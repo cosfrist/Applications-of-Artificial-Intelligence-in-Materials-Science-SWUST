@@ -1,0 +1,2 @@
+request_id,candidate_id,measurement_id,status,request_tick,available_tick,value,unit,cost,source,operator_verified,note
+R001,C004,M001,available,0,1,0.52,无量纲代理,1,L14课堂回放,yes,

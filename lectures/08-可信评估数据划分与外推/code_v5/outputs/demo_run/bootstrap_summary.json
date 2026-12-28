@@ -1,0 +1,20 @@
+{
+  "protocol": "group",
+  "model": "ridge",
+  "unit": "formula",
+  "n_units": 14,
+  "B": 2000,
+  "seed": 2032,
+  "percentile_method": "numpy linear",
+  "observed_macro_formula_mae": 1.3020771943257272,
+  "boot_mean": 1.3040881357955132,
+  "ci_low_2.5": 0.8368791435826302,
+  "ci_high_97.5": 1.8125039359267616,
+  "note": "固定 OOF 误差表的成分重采样示例区间；未重训/未重调参，不保证总体 95% 覆盖",
+  "export": {
+    "by": "code_v5/run_v5.py",
+    "reason": "冻结核心在全新目录不写 summary/hist（已知导出缺陷，见 README 第 6 节）",
+    "source": "本次 bootstrap_macro.csv + 本次 group-Ridge OOF",
+    "hist": "core.svg_hist（冻结核心自带渲染器），40 个等宽箱"
+  }
+}

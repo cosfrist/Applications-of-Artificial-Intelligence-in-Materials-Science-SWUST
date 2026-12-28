@@ -1,0 +1,188 @@
+{
+  "schema": "lec8-v5-workflow/1",
+  "lecture": 8,
+  "title": "可信评估、数据划分与外推",
+  "entry": "code_v5/run_v5.py",
+  "entry_version": "1.0.1",
+  "mode": "full",
+  "protocol": "all",
+  "outer_fold": null,
+  "inner_folds": 3,
+  "seeds": {
+    "outer_random": 2029,
+    "outer_group": 2030,
+    "inner_base": 2031,
+    "bootstrap": 2032
+  },
+  "lambda_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "invocation": {
+    "argv": [
+      "课件/第8讲 可信评估数据划分与外推/code_v5/run_v5.py",
+      "--output-dir",
+      "tmp/ppt_v4/workbuddy/lec8_v5_public/final_r2/demo_run"
+    ],
+    "orig_argv": [
+      "C:\\Python314\\python.exe",
+      "课件/第8讲 可信评估数据划分与外推/code_v5/run_v5.py",
+      "--output-dir",
+      "tmp/ppt_v4/workbuddy/lec8_v5_public/final_r2/demo_run"
+    ],
+    "command": "C:\\Python314\\python.exe \"课件/第8讲 可信评估数据划分与外推/code_v5/run_v5.py\" --output-dir tmp/ppt_v4/workbuddy/lec8_v5_public/final_r2/demo_run",
+    "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用",
+    "utf8_mode": 1,
+    "python": "3.14.5",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "exit_code": 0,
+  "elapsed_s": 1.058,
+  "core_elapsed_s": 0.663,
+  "inputs": {
+    "snapshot": {
+      "path": "code_v5/core/data/nomad_snapshot.csv",
+      "bytes": 25758,
+      "sha256": "166edc1597faa6aa2bd4d4f7011a07e7a406cd61d41aad2a7e60e59bf152cfb3"
+    },
+    "elements": {
+      "path": "code_v5/core/data/element_properties.csv",
+      "bytes": 1458,
+      "sha256": "35d43a8c7f3263364a893b0ebbb50da6f31a5514a8d658d3fec1a4d7413fe3ce"
+    }
+  },
+  "code": {
+    "core": {
+      "path": "code_v5/core/lec8_nested_cv.py",
+      "bytes": 37145,
+      "sha256": "bf9da938176b8a773ce69105feba7edb89a5eedc47b413d4bf2eb920c997911d"
+    },
+    "wrapper": {
+      "path": "code_v5/run_v5.py",
+      "sha256": "31c2fe545c7fe3524ba25ecd9e69b0f0c3f1b25b1de696d7446eebac06050f9d"
+    }
+  },
+  "coverage": {
+    "n_records": 379,
+    "n_formula": 14,
+    "oof_rows": 1516,
+    "complete_oof": true,
+    "protocols": [
+      "random",
+      "group"
+    ]
+  },
+  "bootstrap": {
+    "status": "wrapper_export",
+    "source": "bootstrap_macro.csv",
+    "B": 2000,
+    "seed": 2032,
+    "percentile_method": "numpy linear",
+    "hist": {
+      "renderer": "core.svg_hist",
+      "bins": 40
+    },
+    "observed_macro_formula_mae": 1.3020771943257272,
+    "ci_low_2.5": 0.8368791435826302,
+    "ci_high_97.5": 1.8125039359267616
+  },
+  "outputs": {
+    "bootstrap_macro.csv": {
+      "bytes": 48924,
+      "sha256": "23293f2e930aada0b9298d952e1a64702759e3375a586c1d69706d45c232f52f"
+    },
+    "data_card.json": {
+      "bytes": 2500,
+      "sha256": "e8d5f18bc9aab953dd70e8552d5d731e51a22156ac3d6d895737602047538cc0"
+    },
+    "distance_error.svg": {
+      "bytes": 31505,
+      "sha256": "a34340ebbf3a6dc5ffe60b4cb86826bda15a17325b6f2d307873a20f006b527d"
+    },
+    "fold_manifest.csv": {
+      "bytes": 210185,
+      "sha256": "af67dcd16bc6ec6a89a27afc5ef395f79f932c09eb674a787312e867e41dfc07"
+    },
+    "fold_metrics.csv": {
+      "bytes": 1209,
+      "sha256": "c6e3664ee7695fb92ad8b24318f488bc1e4ae812645a2e858699b846ca0ad915"
+    },
+    "fold_models.json": {
+      "bytes": 18263,
+      "sha256": "7a04f7569aa971b353cb91b7c91f89ea27098cfe29a1719608055ca7b4c9225e"
+    },
+    "formula_mae_group_ridge.svg": {
+      "bytes": 4410,
+      "sha256": "1ded8359af26cfcaaf5a557c5961f6876baa0df0468719399a787579e78fc541"
+    },
+    "formula_metrics.csv": {
+      "bytes": 1553,
+      "sha256": "65ad0248f88de9b594a6501964d883318d0f655b6b9ed59df3d20f665533736b"
+    },
+    "inner_cv_scores.csv": {
+      "bytes": 1705,
+      "sha256": "2b78ad8875337828747a09d5abb5bba119de7f959b9c79cc5f489cf3891d32e6"
+    },
+    "inner_fold_manifest.csv": {
+      "bytes": 457693,
+      "sha256": "b94fc43531af2c52de2d2942edd10aa27c02dfc9f1bc9b498902b78ce972a4a2"
+    },
+    "oof_predictions.csv": {
+      "bytes": 173635,
+      "sha256": "464181f5e84faf41ef6dc17530f5c9e70f6a8294dce7b63c6af8639896f70efd"
+    },
+    "oof_scatter_group_mean.svg": {
+      "bytes": 31407,
+      "sha256": "091dfc7b4f7d0278c45546ce39b8539ecb38617f9a4b77aafbbf88e37bf6fc69"
+    },
+    "oof_scatter_group_ridge.svg": {
+      "bytes": 31475,
+      "sha256": "513ffd60703d964b5bd17d23e8834e281ea49eb9de37d8a912c167f1230d3278"
+    },
+    "oof_scatter_random_mean.svg": {
+      "bytes": 31402,
+      "sha256": "5e24c4bc34ea748f294785b1536f4e2138ba52dd084562c76087a75abd3c18f3"
+    },
+    "oof_scatter_random_ridge.svg": {
+      "bytes": 31477,
+      "sha256": "952207c86615b3458e6ec0e1611969d5810a1d521158b76f68378173e9a8606b"
+    },
+    "protocol_comparison.csv": {
+      "bytes": 262,
+      "sha256": "fa9132b5e9e6416aacc005136aada6579f0d168482fbaab17248f9c9253f97db"
+    },
+    "run_log.txt": {
+      "bytes": 822,
+      "sha256": "12a03cecf155485b4a61ef0c2cb0f3f04067e54c68c413d122298b9962ef8f19"
+    },
+    "versions.json": {
+      "bytes": 767,
+      "sha256": "81bbdc0dd7b27d2ab997341136ffe96d3758ec943c54e339fab617dfa58716e7"
+    },
+    "bootstrap_summary.json": {
+      "bytes": 758,
+      "sha256": "de6ccaff458b0241f5c8bf07d0a6b5b1fd06aa050b22281e14d78df33ddcffd0"
+    },
+    "bootstrap_hist.svg": {
+      "bytes": 5248,
+      "sha256": "4a90faf02a32f7a7b1d78ffeea47d2f29439dd56b41801fc851e29db219ecf03"
+    }
+  },
+  "core_stdout_tail": [
+    "  random mean   n=379 MAE=1.3318 RMSE=1.7260 R2=-0.0099 macro=1.8162",
+    "  random ridge  n=379 MAE=0.7580 RMSE=0.9605 R2=0.6872 macro=0.9348",
+    "  group  mean   n=379 MAE=1.3661 RMSE=1.7926 R2=-0.0894 macro=1.8782",
+    "  group  ridge  n=379 MAE=1.2768 RMSE=1.5259 R2=0.2107 macro=1.3021",
+    "bootstrap: macro=1.3021 CI=[0.8369, 1.8125] B=2000",
+    "elapsed=0.277s"
+  ],
+  "notes": [
+    "外层折只叫“外层评价折”；379 条在第 6 讲已展示，本讲没有新增封存测试集。",
+    "full 模式的 4 行指标来自 5 个不同训练集的 OOF 预测，不是一个全数据模型。",
+    "bootstrap 摘要由本入口从本次 bootstrap_macro.csv 与本次 group-Ridge OOF 计算；直方图调用核心自带 svg_hist；冻结核心不写 summary/hist（已知导出缺陷）。"
+  ]
+}

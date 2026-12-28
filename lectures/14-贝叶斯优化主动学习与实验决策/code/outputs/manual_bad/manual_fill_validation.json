@@ -1,0 +1,195 @@
+{
+ "rows": [
+  {
+   "request_id": "R005",
+   "candidate_id": "C004",
+   "measurement_id": "M005",
+   "status": "available",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "0.5",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R006",
+   "candidate_id": "C999",
+   "measurement_id": "M005",
+   "status": "available",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "0.5",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R007",
+   "candidate_id": "C004",
+   "measurement_id": "M006",
+   "status": "available",
+   "request_tick": 10,
+   "available_tick": 9,
+   "value": "0.5",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R008",
+   "candidate_id": "C004",
+   "measurement_id": "M007",
+   "status": "available",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "nan",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R009",
+   "candidate_id": "C004",
+   "measurement_id": "M008",
+   "status": "pending",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "0.5",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R010",
+   "candidate_id": "C004",
+   "measurement_id": "M009",
+   "status": "success",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "0.5",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R011",
+   "candidate_id": "C004",
+   "measurement_id": "M010",
+   "status": "available",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R012",
+   "candidate_id": "C004",
+   "measurement_id": "M011",
+   "status": "available",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "0.5",
+   "unit": "eV",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  }
+ ],
+ "errors": [
+  {
+   "row": 3,
+   "field": "measurement_id",
+   "message": "重复 measurement_id"
+  },
+  {
+   "row": 3,
+   "field": "candidate_id",
+   "message": "未知候选 'C999'"
+  },
+  {
+   "row": 4,
+   "field": "request_tick",
+   "message": "请求时间晚于可用时间"
+  },
+  {
+   "row": 5,
+   "field": "value",
+   "message": "非有限/非数值 'nan'"
+  },
+  {
+   "row": 6,
+   "field": "value",
+   "message": "pending 不得带 y"
+  },
+  {
+   "row": 6,
+   "field": "unit",
+   "message": "pending 不得带单位"
+  },
+  {
+   "row": 7,
+   "field": "status",
+   "message": "非法状态 'success'"
+  },
+  {
+   "row": 7,
+   "field": "value",
+   "message": "success 不得带 y"
+  },
+  {
+   "row": 7,
+   "field": "unit",
+   "message": "success 不得带单位"
+  },
+  {
+   "row": 8,
+   "field": "value",
+   "message": "available 必须有值"
+  },
+  {
+   "row": 9,
+   "field": "unit",
+   "message": "单位必须是 无量纲代理"
+  },
+  {
+   "row": 9,
+   "field": "operator_verified",
+   "message": "未通过人工核验"
+  }
+ ],
+ "valid": false,
+ "partial": true,
+ "n_rows": 8,
+ "n_errors": 12,
+ "valid_rows": [
+  {
+   "row": 2,
+   "measurement_id": "M005",
+   "candidate_id": "C004"
+  }
+ ],
+ "trainable_ids": [
+  "C004"
+ ],
+ "input": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\manual_fill_bad.csv",
+ "input_sha256": "ab1e0e406903fb49c0e0c5fbbd651832e62a08820f4bff8264f7199bc5eba583",
+ "note": "流程演示，不是新实验验证；只有 validated available 才训练"
+}

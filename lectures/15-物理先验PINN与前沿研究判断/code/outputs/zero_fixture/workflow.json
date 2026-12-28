@@ -1,0 +1,90 @@
+{
+ "command": "C:\\Python314\\python.exe \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\zero_fixture.py\" --out ../../../tmp/ppt_v4/workbuddy/lec15/formalrun2/zero_fixture",
+ "argv": [
+  "C:\\Python314\\python.exe",
+  "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\zero_fixture.py",
+  "--out",
+  "../../../tmp/ppt_v4/workbuddy/lec15/formalrun2/zero_fixture"
+ ],
+ "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code",
+ "python": "3.14.5",
+ "numpy": "2.4.6",
+ "started": "2026-10-29T15:58:32+0800",
+ "finished_at": "2026-10-29T15:58:32+0800",
+ "elapsed_s": 0.03841199993621558,
+ "inputs": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\protocol.json",
+   "rel": "protocol.json",
+   "bytes": 3653,
+   "sha256": "5e9721e3c0a1f11a0ee91adc19633040ec0b2643582b4f3317165dbab59f2c00"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\data\\diagnostic_bc.csv",
+   "rel": "data/diagnostic_bc.csv",
+   "bytes": 2551,
+   "sha256": "00c90b1f32eb5bbd2d2e536f3f537c2f000cae107514342ed257fc8d1462a6aa"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\data\\diagnostic_ic.csv",
+   "rel": "data/diagnostic_ic.csv",
+   "bytes": 2342,
+   "sha256": "428a01b959076ed7ea108029604f74678c7c377579113aa0c9fa6a90facdef2b"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\data\\diagnostic_interior.csv",
+   "rel": "data/diagnostic_interior.csv",
+   "bytes": 73468,
+   "sha256": "6c81a9f7e76fb8df2355d5ab2cfd7395319c22160701d840ae8b72bc79ee335e"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\data\\training_points.csv",
+   "rel": "data/training_points.csv",
+   "bytes": 16865,
+   "sha256": "72d3b4bd12e7d1682aecc7164bbf8a2e4042b4520175589c5bc1b4349589aabb"
+  }
+ ],
+ "code": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\zero_fixture.py",
+   "rel": "zero_fixture.py",
+   "bytes": 3811,
+   "sha256": "627bc3355c80b027b07ad972509843186b6ecc9f0c6918f8283ce11d06e86c76"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\core\\lec15_core.py",
+   "rel": "core/lec15_core.py",
+   "bytes": 34307,
+   "sha256": "14bfe9ad1699e20818a8d1b4d175da26a3e0877baa197dea4e04f2e4e305db24"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\core\\lec15_data.py",
+   "rel": "core/lec15_data.py",
+   "bytes": 8902,
+   "sha256": "1de9b658d90696435c21dab762b57e1fdcf947acb67a47b9137b3af2a1941eb0"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "zero_bc.csv",
+   "bytes": 3246,
+   "sha256": "4d488c996e82c9e50add5e7cef23e337eac33cc50b438f1195e7a5aa1b9110e4"
+  },
+  {
+   "path": "zero_ic.csv",
+   "bytes": 5406,
+   "sha256": "e068b7728ed380fd753e35125a444894c1e57700d314222b57e4fd0908218135"
+  },
+  {
+   "path": "zero_interior.csv",
+   "bytes": 132757,
+   "sha256": "c5a0b55907a237584f2e01a175bcce226d21122a05dabf07d1e8aa4d98474caf"
+  },
+  {
+   "path": "zero_metrics.json",
+   "bytes": 800,
+   "sha256": "73197ee9c831400c1c895a43f6a09f3134c5d95ca27613b864b7740aa4050a6d"
+  }
+ ],
+ "note": "解析失败函数；未训练、未改协议"
+}

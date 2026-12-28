@@ -1,0 +1,46 @@
+{
+ "command": "python.exe code/manual_fill.py --out ../../tmp/ppt_v4/workbuddy/lec14/final14/manual_bad --input code/data/manual_fill_bad.csv",
+ "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code",
+ "started": "2026-10-29T09:52:03.635322+08:00",
+ "elapsed_s": 0.027384699904359877,
+ "protocol": {
+  "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\protocol.json",
+  "sha256": "66fa330677004cb62c496c407fff979bc9c3999bf72ea0fab999e02fe7d5c2fc"
+ },
+ "inputs": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\manual_fill_bad.csv",
+   "sha256": "ab1e0e406903fb49c0e0c5fbbd651832e62a08820f4bff8264f7199bc5eba583"
+  }
+ ],
+ "code": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\manual_fill.py",
+   "sha256": "487d08bfc67c65809981f2cef971293f134cb3a8f433ac5530d06815a02556b2"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\core\\lec14_data.py",
+   "sha256": "c6796d1eb2ba5c96808d756c1ea323d91e913856b781ead5ee9043d43ad5ae1c"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "manual_fill_validated.csv",
+   "bytes": 261,
+   "sha256": "c0e051e66b258a9d4630280f10128801476eae0068c5709a6a45f0d9e08128c3"
+  },
+  {
+   "name": "manual_fill_validation.json",
+   "bytes": 4170,
+   "sha256": "0b295062f8677f4e1591bc8560ec8f78c4fd8aae5a1b3466ec897b3304553a22"
+  }
+ ],
+ "failures": [
+  {
+   "kind": "invalid_rows",
+   "n_errors": 12,
+   "partial": true
+  }
+ ],
+ "manual_changes": []
+}

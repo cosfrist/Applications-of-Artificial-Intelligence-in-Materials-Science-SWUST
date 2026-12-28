@@ -1,0 +1,20 @@
+{
+ "cases": [
+  {
+   "case": "negative_lambda",
+   "status": "failed",
+   "error": "lambda 必须是 >=0 的数值，得到 -0.5",
+   "cost": 1,
+   "eligible_for_selection": false
+  },
+  {
+   "case": "nan_label",
+   "status": "failed",
+   "error": "Ridge 系数非有限",
+   "cost": 1,
+   "eligible_for_selection": false
+  }
+ ],
+ "included_in_main_trials": false,
+ "note": "失败 trial 保留且无候选资格；不计入 24 次折拟合或 25 总拟合"
+}

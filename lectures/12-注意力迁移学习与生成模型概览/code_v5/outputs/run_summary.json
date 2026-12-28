@@ -1,0 +1,45 @@
+{
+ "schema": "lec12-run/1",
+ "dimensionless": true,
+ "versions": {
+  "python": "3.14.5",
+  "numpy": "2.4.6"
+ },
+ "elapsed_s": 0.2977153999963775,
+ "counts": {
+  "source": 160,
+  "target": 60,
+  "target_train": 24,
+  "target_val": 12,
+  "target_test": 24,
+  "schemes": 7
+ },
+ "timings": {
+  "source_A_seconds": 0.049025900079868734,
+  "source_B_seconds": 0.04436039994470775,
+  "source_total_seconds": 0.09338630002457649,
+  "per_scheme_seconds": {
+   "mean": 6.3000014051795e-05,
+   "ridge": 0.00024199998006224632,
+   "scratch": 0.028623800026252866,
+   "freeze_A": 0.030524999951012433,
+   "finetune_A": 0.02876100002322346,
+   "freeze_B": 0.030736199929378927,
+   "finetune_B": 0.027652200078591704
+  }
+ },
+ "headline": {
+  "H_bit": 1.0,
+  "CE_bit": 1.207518749639422,
+  "KL_pq_bit": 0.20751874963942185,
+  "vae_total": 1.3979656758128876,
+  "main_scheme": "finetune_A",
+  "gen_validity": 0.75
+ },
+ "not_run": [
+  "torch",
+  "CrabNet 权重",
+  "polyBERT 权重",
+  "GAN/VAE/扩散训练"
+ ]
+}

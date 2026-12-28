@@ -1,0 +1,43 @@
+{
+ "lecture": 14,
+ "title": "贝叶斯优化、主动学习与实验决策",
+ "version": "V5",
+ "task_id": "01a18408-4c3d-73c1-97a1-efaefc708ebf",
+ "task_book_packaged": false,
+ "task_book": {
+  "path": "教学文件/第14讲-Codex设计与WorkBuddy制作任务书-V5.md",
+  "sha256": "6746fd47314c976c89f0168c1bdc9a52f07844bc425eb5cf8abbc223ed407109",
+  "bytes": 31696
+ },
+ "frozen_design_private": {
+  "path": "tmp/ppt_v4/workbuddy/lec14/frozen-design.json",
+  "protocol_version": "lec14-bo-v1",
+  "frozen_at": "2026-10-29T04:11:19.797527+08:00"
+ },
+ "inherited_gp_core": {
+  "source_lecture": 13,
+  "source_path": "课件/第13讲 贝叶斯推断高斯过程与不确定性/code/core/lec13_core.py",
+  "sha256": "de7a01499037cd891c3881abd1442709047257443ef62c074778525b999b5e4e",
+  "note": "第13讲已 accepted 的数值核；第14讲独立命名复制并只追加 BO 函数，不改源文件",
+  "bytes": 21683
+ },
+ "environment": {
+  "python_reference": "3.14.5",
+  "numpy_reference": "2.4.6",
+  "optuna": "not installed; not used",
+  "network": "not required"
+ },
+ "data_identity": "薄膜工艺教学合成性能代理；无量纲 f/y；不是 PCE、eV、DFT、真实实验或 NOMAD 拼接",
+ "authoring": "WorkBuddy desktop; Codex design and independent review",
+ "pages": 56,
+ "protocol": {
+  "sha256": "66fa330677004cb62c496c407fff979bc9c3999bf72ea0fab999e02fe7d5c2fc",
+  "bytes": 9734,
+  "frozen_at": "2026-10-29T04:11:19.797527+08:00",
+  "amendment_01": {
+   "old_sha256": "2aa3179eb8de27b99c35873a07d11d2cb4adad4029b4c202ee071c4a4ec962eb",
+   "reason": "非科学参数文字勘误：tuning.fold_rule 改为 12 行/4 组、36 行/12 组",
+   "scientific_params_changed": false
+  }
+ }
+}

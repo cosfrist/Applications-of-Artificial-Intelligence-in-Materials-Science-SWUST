@@ -1,0 +1,54 @@
+{
+ "candidates": 41,
+ "feasible": 33,
+ "oracle_seed": 202614,
+ "noise_std": 0.08,
+ "tuning_seed": 20261499,
+ "tuning_rows": 60,
+ "files": {
+  "candidates.csv": {
+   "bytes": 1021,
+   "sha256": "e3fad3cec6141bc134afa4a716725f14adc9a7ead69e4e55721a759924945c49"
+  },
+  "oracle.csv": {
+   "bytes": 3166,
+   "sha256": "2636f860ebe80d13aa0db68ec7bf1283c1b307c69a0d5913d4b88cef6eaaf051"
+  },
+  "initial_designs.csv": {
+   "bytes": 312,
+   "sha256": "8e0ebe39c6322939ecb7b84ea28911487d61a3bfbdf0714c8c156a4106d33eef"
+  },
+  "pareto_points.csv": {
+   "bytes": 87,
+   "sha256": "95f62f96a661af4ec62fb6ec32d3e3ba897cbc4a5812f211f23bb464f437db2e"
+  },
+  "tuning.csv": {
+   "bytes": 2890,
+   "sha256": "ba2a11d0c489ad0f8b77700d8d4bc489a57e115e4445a4c4c8cbf9bad9c58d46"
+  },
+  "tuning_dev.csv": {
+   "bytes": 2320,
+   "sha256": "8c54adb826ec37184854c8f0e62030e31f31366e08bf1c446b71b21dcbcf1fb7"
+  },
+  "tuning_test.csv": {
+   "bytes": 588,
+   "sha256": "d663888cb0624ee5aa8bfbdfe0dcd3f762e8b01a9202067edc9561c62dc3ffe7"
+  },
+  "manual_fill_legal.csv": {
+   "bytes": 441,
+   "sha256": "d1eb0d997b3e9fc2972a770a4f9caf02ae3c26967b3acf07eab09076401c44c8"
+  },
+  "manual_fill_bad.csv": {
+   "bytes": 661,
+   "sha256": "ab1e0e406903fb49c0e0c5fbbd651832e62a08820f4bff8264f7199bc5eba583"
+  },
+  "manual_fill_mixed.csv": {
+   "bytes": 252,
+   "sha256": "359b641315f5e6dd572dda31683b0726390d69621bd13d2317b3aba0cef78eba"
+  },
+  "repeat_fixture.csv": {
+   "bytes": 319,
+   "sha256": "be077d51015d61c052796c38363e5efb7672533426a3d9fa3229f4274370ee3a"
+  }
+ }
+}

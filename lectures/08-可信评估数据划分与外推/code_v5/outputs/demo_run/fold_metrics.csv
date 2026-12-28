@@ -1,0 +1,11 @@
+﻿protocol,outer_fold,n_train,n_eval,n_train_formula,n_eval_formula,overlap_formula,chosen_lambda,mae_mean,mae_ridge,rmse_ridge,eval_groups
+random,0,303,76,14,13,AlN;AsGa;BN;Be2Si;BeO;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn,0.0100,1.2834,0.7527,1.0308,AlN;AsGa;BN;Be2Si;BeO;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn
+random,1,303,76,14,12,AlN;AsGa;BN;Be2Si;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn,0.1000,1.4021,0.6797,0.8192,AlN;AsGa;BN;Be2Si;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn
+random,2,303,76,13,11,AlN;AsGa;BN;CSi;CdS;CdTe;GaN;GaP;SZn;SeZn,0.1000,1.1626,0.7432,0.8943,AlN;AsGa;BN;Be3N2;CSi;CdS;CdTe;GaN;GaP;SZn;SeZn
+random,3,303,76,14,11,AlN;AsGa;BN;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn,0.1000,1.3804,0.7803,1.0111,AlN;AsGa;BN;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn
+random,4,304,75,14,12,AlN;AsGa;BN;BeO;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn,0.0100,1.4316,0.8351,1.0290,AlN;AsGa;BN;BeO;CSi;CdS;CdTe;GaN;GaP;InN;SZn;SeZn
+group,0,284,95,11,3,,0.0100,1.6311,1.4064,1.7636,BN;BeO;GaN
+group,1,303,76,11,3,,0.1000,0.9287,1.2521,1.5337,CSi;CdTe;InN
+group,2,342,37,11,3,,1.0000,0.6601,0.3982,0.5301,Be2Si;CdS;SZn
+group,3,311,68,11,3,,0.1000,0.9895,0.8998,0.9526,Be3N2;GaP;SeZn
+group,4,276,103,12,2,,10.0000,1.9466,1.7399,1.8065,AlN;AsGa

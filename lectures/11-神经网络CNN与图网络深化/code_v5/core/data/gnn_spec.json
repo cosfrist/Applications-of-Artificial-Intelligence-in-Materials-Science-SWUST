@@ -1,0 +1,20 @@
+{
+  "name": "chain_1d_default",
+  "dim": 1,
+  "unit": "angstrom",
+  "lattice": 2.0,
+  "cutoff": 1.1,
+  "nodes": [
+    {"id": "A", "frac": 0.0, "h": [1.0, 0.0]},
+    {"id": "B", "frac": 0.5, "h": [0.0, 2.0]}
+  ],
+  "params": {
+    "Wm": [[1.0, 0.5], [-0.5, 1.0]],
+    "u": [0.1, -0.2],
+    "Ws": [[1.0, 0.0], [0.0, 1.0]],
+    "b": [0.2, 0.1],
+    "readout": [0.3, -0.2],
+    "offset": 0.05
+  },
+  "note": "几何与 core/data/chain_1d.json（第5讲同字节副本）一致：a=2.0 Å、A 在 0.0 Å、B 在 1.0 Å、cutoff=1.1 Å。边由 0<d<cutoff 真实枚举，不手写边表；h 与 params 为本讲教学值。"
+}

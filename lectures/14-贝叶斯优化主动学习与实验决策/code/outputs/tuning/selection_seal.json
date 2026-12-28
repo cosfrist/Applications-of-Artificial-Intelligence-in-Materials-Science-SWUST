@@ -1,0 +1,25 @@
+{
+ "lambda": 0.0,
+ "objective": 0.0026775583314294434,
+ "dev_sha256": "8c54adb826ec37184854c8f0e62030e31f31366e08bf1c446b71b21dcbcf1fb7",
+ "test_sha256": "d663888cb0624ee5aa8bfbdfe0dcd3f762e8b01a9202067edc9561c62dc3ffe7",
+ "test_evaluated": false,
+ "frozen_at": "2026-10-29T09:52:02.061728+08:00",
+ "files": [
+  {
+   "name": "trials.csv",
+   "bytes": 239,
+   "sha256": "c28db0bc0697c51091551fcccc618a20c8af833feeb89d8a774f7de1f48aaed5"
+  },
+  {
+   "name": "folds.csv",
+   "bytes": 9238,
+   "sha256": "000b197e5321b4c7b225d3d5ae0d709e1b7fe501fdb56ff746e70909a031bb8f"
+  },
+  {
+   "name": "selection.json",
+   "bytes": 243,
+   "sha256": "e6ce7661218c4c2f4016e96ef22f6ed17326655d20f3cc36eb98b71a62bb7f14"
+  }
+ ]
+}

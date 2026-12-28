@@ -1,0 +1,50 @@
+{
+ "command": "C:\\Python314\\python.exe \"E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\inverse_demo.py\" --out ../../../tmp/ppt_v4/workbuddy/lec15/formalrun2/inverse",
+ "argv": [
+  "C:\\Python314\\python.exe",
+  "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\inverse_demo.py",
+  "--out",
+  "../../../tmp/ppt_v4/workbuddy/lec15/formalrun2/inverse"
+ ],
+ "cwd": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code",
+ "python": "3.14.5",
+ "numpy": "2.4.6",
+ "started": "2026-10-29T15:58:33+0800",
+ "finished_at": "2026-10-29T15:58:33+0800",
+ "elapsed_s": 0.032043199986219406,
+ "inputs": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\protocol.json",
+   "rel": "protocol.json",
+   "bytes": 3653,
+   "sha256": "5e9721e3c0a1f11a0ee91adc19633040ec0b2643582b4f3317165dbab59f2c00"
+  }
+ ],
+ "code": [
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\inverse_demo.py",
+   "rel": "inverse_demo.py",
+   "bytes": 4894,
+   "sha256": "fc88e60ee03685eed13c8843d351685d9bcb375d9f0696ae07fbaf5a6eba5594"
+  },
+  {
+   "path": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第15讲 物理先验PINN与前沿研究判断\\code\\core\\lec15_core.py",
+   "rel": "core/lec15_core.py",
+   "bytes": 34307,
+   "sha256": "14bfe9ad1699e20818a8d1b4d175da26a3e0877baa197dea4e04f2e4e305db24"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "inverse.json",
+   "bytes": 1596,
+   "sha256": "107f83b76770aa77a3a324b9d18b9a356c4dcc45cfa10d54431ec59c5927a17a"
+  },
+  {
+   "path": "inverse_cases.csv",
+   "bytes": 300,
+   "sha256": "ed3ea3fdcf3a6a3399c8b05b0c300befbf5f947dec2b8fd3fb71dce1fe4c0a6b"
+  }
+ ],
+ "note": "两点解析反演；不训练、不拟合真实材料"
+}

@@ -1,0 +1,61 @@
+{
+ "rows": [
+  {
+   "request_id": "R001",
+   "candidate_id": "C004",
+   "measurement_id": "M001",
+   "status": "available",
+   "request_tick": 0,
+   "available_tick": 1,
+   "value": "0.52",
+   "unit": "无量纲代理",
+   "cost": 1,
+   "source": "L14课堂回放",
+   "operator_verified": "yes",
+   "note": ""
+  },
+  {
+   "request_id": "R999",
+   "candidate_id": "C004",
+   "measurement_id": "M999",
+   "status": "available",
+   "request_tick": 8,
+   "available_tick": 9,
+   "value": "nan",
+   "unit": "eV",
+   "cost": 1,
+   "source": "错误样例",
+   "operator_verified": "yes",
+   "note": ""
+  }
+ ],
+ "errors": [
+  {
+   "row": 3,
+   "field": "value",
+   "message": "非有限/非数值 'nan'"
+  },
+  {
+   "row": 3,
+   "field": "unit",
+   "message": "单位必须是 无量纲代理"
+  }
+ ],
+ "valid": false,
+ "partial": true,
+ "n_rows": 2,
+ "n_errors": 2,
+ "valid_rows": [
+  {
+   "row": 2,
+   "measurement_id": "M001",
+   "candidate_id": "C004"
+  }
+ ],
+ "trainable_ids": [
+  "C004"
+ ],
+ "input": "E:\\我的坚果云\\SWUST\\Courses\\AI在材料科学中的应用\\课件\\第14讲 贝叶斯优化主动学习与实验决策\\code\\data\\manual_fill_mixed.csv",
+ "input_sha256": "359b641315f5e6dd572dda31683b0726390d69621bd13d2317b3aba0cef78eba",
+ "note": "流程演示，不是新实验验证；只有 validated available 才训练"
+}

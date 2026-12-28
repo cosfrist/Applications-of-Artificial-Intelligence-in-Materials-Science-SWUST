@@ -1,0 +1,132 @@
+{
+ "schema": "lec12-workflow/2",
+ "entry_version": "1.1.0",
+ "started_at_local": "2026-10-27 21:19:16",
+ "finished_at_local": "2026-10-27 21:19:16",
+ "elapsed_s": 0.2977153999963775,
+ "exit_code": 0,
+ "command": "python code_v5/run_v5.py --out <new-dir>",
+ "environment": {
+  "python": "3.14.5",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "inputs": [
+  {
+   "role": "attention",
+   "path": "code_v5/core/data/attention_spec.json",
+   "bytes": 484,
+   "sha256": "856933fdf2bc53239712fa8f96ad30e806b09fb19bf9d6adf42f7f40d0b9f9da"
+  },
+  {
+   "role": "transfer",
+   "path": "code_v5/core/data/transfer_spec.json",
+   "bytes": 840,
+   "sha256": "18231d0c7666192a0ecdc31479530e83583a1a11e1428d9beb6aa783703b2f85"
+  },
+  {
+   "role": "generation",
+   "path": "code_v5/core/data/generation_eval.json",
+   "bytes": 724,
+   "sha256": "7aa68c413e2c6eba84eb7eec602da09fd518e80cd26260beaf88a8f863d3648b"
+  },
+  {
+   "role": "data",
+   "path": "code_v5/core/data/transfer_data.csv",
+   "bytes": 38349,
+   "sha256": "a0846f94e1b298d8e633797043b78cb48062a44221e71247fa7d6d2f458e2aeb"
+  }
+ ],
+ "code": [
+  {
+   "path": "code_v5/run_v5.py",
+   "bytes": 14060,
+   "sha256": "7c4e2d612974444c6d3fd0da9ec98a0497388f0f373008a97d39e075f95af927"
+  },
+  {
+   "path": "code_v5/check_v5.py",
+   "bytes": 37028,
+   "sha256": "a99e6419d0d4e54bf5ea7c9d4014bdb83e0a5c2d8df39f3430d944aac0c800ed"
+  },
+  {
+   "path": "code_v5/attention_entry.py",
+   "bytes": 7672,
+   "sha256": "a2e5a421fbb210b247fca8572a1dc584ce90a49e07d003599caa5bef98ddc0af"
+  },
+  {
+   "path": "code_v5/make_data.py",
+   "bytes": 2745,
+   "sha256": "6c9c7c4dee5326d42e3a24ebe2c3a79bad64f55e6f6161f61ae756c6fbc0278e"
+  },
+  {
+   "path": "code_v5/core/lec12_core.py",
+   "bytes": 48788,
+   "sha256": "7b9739f54d911edb616e1fe968b4249bff97beb44f1e9ad987a40281b25f2b2e"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "info_vae.json",
+   "bytes": 1775,
+   "sha256": "038774e3fbba55904ee350f9b491e6f0fae7c174b0f2bc08ca4aad81d377c036"
+  },
+  {
+   "path": "attention.json",
+   "bytes": 4034,
+   "sha256": "fcc2e8807599995bd32ba63a9ea441efcb216213f9d2515576b4898e9a747e9c"
+  },
+  {
+   "path": "attention_tables.csv",
+   "bytes": 1393,
+   "sha256": "a2e1e3828ee04c65d7b2a979175581fb82c13e0d04a9613cb00d2fd65d222ebd"
+  },
+  {
+   "path": "transfer_report.json",
+   "bytes": 104231,
+   "sha256": "78dc50f559cf64a74583580cf232c6e33a02f03d55757d417242b3ad16edf277"
+  },
+  {
+   "path": "transfer_curves.csv",
+   "bytes": 178709,
+   "sha256": "33ba9a28a9cabac18e85e694dd96b61acec067ec6722cf494930ea0ede8086e0"
+  },
+  {
+   "path": "transfer_predictions.csv",
+   "bytes": 14847,
+   "sha256": "40c651f07f14d1d6bc533d2ec363ec8afdf24b6185b917f792c7558270100cf0"
+  },
+  {
+   "path": "transfer_params.json",
+   "bytes": 16356,
+   "sha256": "0892b13f7df0475182b37f98ceb9136b7761dd157757898e006fedc86ff65903"
+  },
+  {
+   "path": "generation_eval.json",
+   "bytes": 1910,
+   "sha256": "2bf34aa802eb6a8fcdb565543a764487e496e0b04b3d832944ceb67f81b16bc2"
+  },
+  {
+   "path": "run_summary.json",
+   "bytes": 996,
+   "sha256": "d5f839fcb84942d9b97421fde216e63005fd1c1cbf08313cc8c8634569fb1018"
+  }
+ ],
+ "counts": {
+  "outputs": 9,
+  "code": 5,
+  "inputs": 4
+ },
+ "failures": [],
+ "manual_changes": [
+  "教学合成数据与标签公式按任务书冻结，不按结果调整",
+  "五个神经方案 W2/b2 重置为共同初始头，只迁移 W1/b1",
+  "目标选型只用 val MAE，test 在选择冻结后一次性评价",
+  "数据只读 transfer_data.csv（220 行）并逐行校验，不在 run 内重新生成",
+  "源预训练每步 0—800 记 loss；A/B 分别计时；freeze 只计 7 参数更新",
+  "best 快照与 last 参数分开保存；25 参数全梯度做一次中心差分小诊断"
+ ],
+ "notes": [
+  "无 torch / 无外部权重 / 无网络",
+  "全部无量纲教学合成"
+ ]
+}

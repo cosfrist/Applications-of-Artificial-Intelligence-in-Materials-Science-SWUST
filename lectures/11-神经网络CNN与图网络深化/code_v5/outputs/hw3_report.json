@@ -1,0 +1,307 @@
+{
+ "schema": "lec11-hw3/1.2",
+ "revision": "457b4d4835737ecbe4dd33e53174bd818bd82143",
+ "counts": {
+  "train": 3428,
+  "val": 732,
+  "test": 736,
+  "train_multi": 3390,
+  "train_unary": 38,
+  "mat2vec_test_log": 732,
+  "onehot_test_log": 732,
+  "rf_test_log": 732,
+  "mat2vec_val_log": 727,
+  "onehot_val_log": 727
+ },
+ "coverage": {
+  "test_aligned": 732,
+  "test_total": 736,
+  "test_missing": 4,
+  "test_expected_after_filter": 732,
+  "val_aligned": 727,
+  "val_total": 732,
+  "val_missing": 5,
+  "val_expected_after_filter": 727
+ },
+ "overlap": {
+  "unique": {
+   "train": true,
+   "val": true,
+   "test": true
+  },
+  "overlap": {
+   "train-val": 0,
+   "test-train": 0,
+   "test-val": 0
+  },
+  "counts": {
+   "train": 3428,
+   "val": 732,
+   "test": 736
+  }
+ },
+ "order_check": {
+  "three_logs_same_order": true,
+  "line_order_matches": {
+   "test": 732,
+   "val": 727
+  },
+  "align_strategy": "split 内唯一 formula 映射回原始 0 基行号；日志集合必须等于过滤后集合；核 actual 与 target 容差"
+ },
+ "log_coverage": {
+  "mat2vec_test": {
+   "log_rows": 732,
+   "expected_rows": 732,
+   "coverage_match": true,
+   "missing_count": 4
+  },
+  "onehot_test": {
+   "log_rows": 732,
+   "expected_rows": 732,
+   "coverage_match": true,
+   "missing_count": 4
+  },
+  "rf_test": {
+   "log_rows": 732,
+   "expected_rows": 732,
+   "coverage_match": true,
+   "missing_count": 4
+  },
+  "mat2vec_val": {
+   "log_rows": 727,
+   "expected_rows": 727,
+   "coverage_match": true,
+   "missing_count": 5
+  },
+  "onehot_val": {
+   "log_rows": 727,
+   "expected_rows": 727,
+   "coverage_match": true,
+   "missing_count": 5
+  }
+ },
+ "missing_records": {
+  "test": [
+   {
+    "split": "test",
+    "row": 339,
+    "formula": "Te1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "test",
+    "row": 379,
+    "formula": "Er1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "test",
+    "row": 619,
+    "formula": "Sn1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "test",
+    "row": 644,
+    "formula": "Re1",
+    "reason": "single_element_filtered"
+   }
+  ],
+  "val": [
+   {
+    "split": "val",
+    "row": 163,
+    "formula": "Tb1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "val",
+    "row": 177,
+    "formula": "P1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "val",
+    "row": 397,
+    "formula": "As1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "val",
+    "row": 423,
+    "formula": "K1",
+    "reason": "single_element_filtered"
+   },
+   {
+    "split": "val",
+    "row": 479,
+    "formula": "Yb1",
+    "reason": "single_element_filtered"
+   }
+  ]
+ },
+ "filter_rule": {
+  "source": "crabnet/model.py drop_unary=True → utils/utils.py df['count']=len(_element_composition(formula)); df[df['count']!=1]",
+  "train_multi_3390": 3390,
+  "train_unary_38": 38,
+  "note": "与已核默认过滤规则一致；已发布日志的完整训练过程不可逐版追溯"
+ },
+ "metrics": {
+  "mat2vec": {
+   "n": 732,
+   "mae": 9.081957713208642,
+   "rmse": 15.652755179071871,
+   "max_abs": 105.33497265625,
+   "median_abs": 4.388066009521486
+  },
+  "onehot": {
+   "n": 732,
+   "mae": 9.430198941526985,
+   "rmse": 15.152852595825165,
+   "max_abs": 70.12462637329102,
+   "median_abs": 5.022898454284672
+  },
+  "rf": {
+   "n": 732,
+   "mae": 10.093986560461738,
+   "rmse": 16.92119908958861,
+   "max_abs": 178.81356753799884,
+   "median_abs": 5.934067363000192
+  },
+  "mean_eff3390_732": {
+   "n": 732,
+   "mae": 29.85245097845318,
+   "rmse": 40.179039118292046,
+   "max_abs": 178.9559246958702,
+   "median_abs": 25.14132530412979
+  },
+  "mean_all3428_736": {
+   "n": 736,
+   "mae": 29.99020193818252,
+   "rmse": 40.33034935422181,
+   "max_abs": 178.88215645128355,
+   "median_abs": 25.22074354871645
+  },
+  "mean_all3428_732": {
+   "n": 732,
+   "mae": 29.86776897459686,
+   "rmse": 40.177209599529824,
+   "max_abs": 178.88215645128355,
+   "median_abs": 25.21509354871645
+  }
+ },
+ "val_metrics": {
+  "mat2vec": {
+   "n": 727,
+   "mae": 9.593291370023493,
+   "rmse": 20.777010830759366,
+   "max_abs": 236.79668066406248,
+   "median_abs": 4.470635949707031
+  },
+  "onehot": {
+   "n": 727,
+   "mae": 10.181483753155863,
+   "rmse": 20.084605783187566,
+   "max_abs": 190.05821630859373,
+   "median_abs": 5.049790454101569
+  }
+ },
+ "ablation": {
+  "common_n": 732,
+  "mae_mat2vec": 9.081957713208642,
+  "mae_onehot": 9.430198941526985,
+  "d_mae": -0.3482412283183436,
+  "rmse_mat2vec": 15.652755179071871,
+  "rmse_onehot": 15.152852595825165,
+  "d_rmse": 0.49990258324670656,
+  "mat2vec_better": 402,
+  "tie": 0,
+  "onehot_better": 330
+ },
+ "top_errors": [
+  {
+   "row": 16,
+   "formula": "C1N2",
+   "target": 93.562,
+   "pred": 198.89697265625,
+   "abs_err": 105.33497265625
+  },
+  {
+   "row": 274,
+   "formula": "B1Co1Re1",
+   "target": 115.718,
+   "pred": 207.3061370849609,
+   "abs_err": 91.5881370849609
+  },
+  {
+   "row": 514,
+   "formula": "N2O1",
+   "target": 2.72299,
+   "pred": 79.54608917236328,
+   "abs_err": 76.82309917236329
+  }
+ ],
+ "mu_eff_train": 53.58107530412979,
+ "mu_all_train": 53.65484354871645,
+ "unit": "GPa（AFLOW ael_shear_modulus_vrh；官方文档与 schema UNIT 均为 GPa；不是实验值/硬度，也不是 Matbench 的 log10(GPa)）",
+ "issues": [],
+ "issue_counts": {},
+ "cpu_seconds": 0.05299610004294664,
+ "boundary": "已发布日志的离线复算；不重建历史训练预算，不声称同训练预算性能胜负；本机未运行 CrabNet，未加载预训练权重；外部预训练重叠未知。评价范围为日志可核的 732 条 test / 727 条 val，不是完整 736/732。",
+ "missing_list": [
+  {
+   "split": "test",
+   "row": 339,
+   "formula": "Te1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "test",
+   "row": 379,
+   "formula": "Er1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "test",
+   "row": 619,
+   "formula": "Sn1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "test",
+   "row": 644,
+   "formula": "Re1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "val",
+   "row": 163,
+   "formula": "Tb1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "val",
+   "row": 177,
+   "formula": "P1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "val",
+   "row": 397,
+   "formula": "As1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "val",
+   "row": 423,
+   "formula": "K1",
+   "reason": "single_element_filtered"
+  },
+  {
+   "split": "val",
+   "row": 479,
+   "formula": "Yb1",
+   "reason": "single_element_filtered"
+  }
+ ]
+}

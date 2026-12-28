@@ -1,0 +1,7 @@
+﻿space,label,dim1,dim2,dim3,dim4,unit_note
+transformed,0,-1.6584415584415544,-56.635411255411256,-0.03932467532467545,-0.051688311688311735,"raw 分支 A = X - mu，混合量纲：Z, Z^2, Pauling, Pauling"
+transformed,1,7.74761904761905,368.32984126984127,0.23085714285714287,0.32285714285714284,"raw 分支 A = X - mu，混合量纲：Z, Z^2, Pauling, Pauling"
+transformed,2,5.24761904761905,127.32984126984127,0.10085714285714253,0.12285714285714289,"raw 分支 A = X - mu，混合量纲：Z, Z^2, Pauling, Pauling"
+original,0,18.593939393939394,16.034747474747476,2.139818181818182,0.8854545454545454,"逆变换回四特征原单位：mean_Z(Z), var_Z(Z^2), mean_EN(Pauling), range_EN(Pauling)"
+original,1,28.0,441.0,2.41,1.26,"逆变换回四特征原单位：mean_Z(Z), var_Z(Z^2), mean_EN(Pauling), range_EN(Pauling)"
+original,2,25.5,200.0,2.28,1.06,"逆变换回四特征原单位：mean_Z(Z), var_Z(Z^2), mean_EN(Pauling), range_EN(Pauling)"

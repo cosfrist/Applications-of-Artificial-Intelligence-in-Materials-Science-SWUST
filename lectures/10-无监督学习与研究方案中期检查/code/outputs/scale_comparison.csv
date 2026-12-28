@@ -1,0 +1,10 @@
+﻿metric,raw,standardized,scope_and_note
+PC1 PVE,0.9868390713159471,0.5875097983605395,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+PC2 PVE,0.013146920048350533,0.2957713074137115,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+PC1+PC2 累计 PVE,0.9999859913642976,0.883281105774251,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+RSS2/TSS,1.4008635702369113e-05,0.11671889422574894,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+inertia（不可跨尺度比优劣）,447034.1819658263,495.40389130766505,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+选中起点 r,4.0,0.0,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+有效起点数,20.0,20.0,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+n_fit,379.0,379.0,records 模式，n=379 全部记录；raw 与 standardized 单位不同，只并列不判优
+"ARI(379 成员, raw vs standardized)",0.3361736818577825,,n=379 全部记录成员；簇号置换不变；无物理真值

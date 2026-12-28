@@ -1,0 +1,9 @@
+request_id,candidate_id,measurement_id,status,request_tick,available_tick,value,unit,cost,source,operator_verified,note
+R005,C004,M005,available,8,9,0.5,无量纲代理,1,错误样例,yes,
+R006,C999,M005,available,8,9,0.5,无量纲代理,1,错误样例,yes,
+R007,C004,M006,available,10,9,0.5,无量纲代理,1,错误样例,yes,
+R008,C004,M007,available,8,9,nan,无量纲代理,1,错误样例,yes,
+R009,C004,M008,pending,8,9,0.5,无量纲代理,1,错误样例,yes,
+R010,C004,M009,success,8,9,0.5,无量纲代理,1,错误样例,yes,
+R011,C004,M010,available,8,9,,无量纲代理,1,错误样例,yes,
+R012,C004,M011,available,8,9,0.5,eV,1,错误样例,no,
